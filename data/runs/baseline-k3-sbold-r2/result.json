@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "cases": [
+   "k3-sbold"
+  ],
+  "method": "BM25 top-8 x 40-line chunks"
+ },
+ "findings": [
+  {
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SwapLogic.sol",
+   "code_quote": "        uint256 balance0 = dst.balanceOf(address(this));\n        // Approve `_inAmount` for `adapter`\n        IERC20(_src).approve(_adapter, _inAmount);\n        // Execute swap\n        (bool success, bytes memory data) = _adapter.call(_swapData);\n        // Revert on failed swap\n        if (!success) revert ISBold.ExecutionFailed(data);\n        // Get balance after the swap\n        uint256 balance1 = dst.balanceOf(address(this));\n        // Get the amount received\n        uint256 amountOut = balance1 - balance0;",
+   "reason": "The deployed _execute still derives the received amount solely from the difference between the destination token balance before and after the arbitrary adapter.call. No per-swap accounting, reentrancy guard, or check that only the adapter's proceeds are counted has been added, so any reentry that increases the sBOLD contract's BOLD balance during the call can still inflate amountOut and bypass the _minOut check. The surrounding nonReentrant modifier on rebalanceSPs is not present in this library function and does not change the flagged balance-differential logic itself.",
+   "finding_id": "CS-SBOLD-001",
+   "title": "CS-SBOLD-001",
+   "audit": "chainsecurity",
+   "audit_quote": "The balance check in SwapLogic._execute(), which checks the difference in BOLD balance before and after the call to swapAdapter, can be tricked by reentering to a function that increases the BOLD balance of the sBOLD contract.",
+   "usage": {
+    "prompt_tokens": 3878,
+    "completion_tokens": 829,
+    "total_tokens": 4707,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 512
+    }
+   },
+   "latency_s": 17.5,
+   "retrieved": [
+    "contracts/libraries/logic/SwapLogic.sol:121",
+    "contracts/libraries/logic/SwapLogic.sol:1",
+    "contracts/sBold.sol:361",
+    "contracts/sBold.sol:161",
+    "contracts/libraries/logic/SwapLogic.sol:81",
+    "@openzeppelin/contracts/interfaces/IERC4626.sol:161",
+    "contracts/libraries/logic/QuoteLogic.sol:41",
+    "@openzeppelin/contracts/utils/Address.sol:1"
+   ],
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     137,
+     147
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   }
+  },
+  {
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "function _convertToShares(uint256 assets, Math.Rounding rounding) internal view override returns (uint256) {\n        return\n            assets.mulDiv(\n                10 ** decimals(),\n                _getSBoldRateWithRounding(rounding == Math.Rounding.Floor ? Math.Rounding.Ceil : Math.Rounding.Floor),\n                rounding\n            );\n    }",
+   "reason": "The deployed sBold contract overrides _convertToShares and _convertToAssets, but there is no totalAssets() override. The inherited OpenZeppelin ERC4626 totalAssets() implementation, which returns _asset.balanceOf(address(this)), remains in use.",
+   "finding_id": "CS-SBOLD-013",
+   "title": "CS-SBOLD-013",
+   "audit": "chainsecurity",
+   "audit_quote": "sBold derives from OpenZeppelin ERC4626. The totalAssets() function is not overridden in the sBOLD contract. As a result the default implementation is used, which returns the BOLD balance of the contract.",
+   "usage": {
+    "prompt_tokens": 4387,
+    "completion_tokens": 3923,
+    "total_tokens": 8310,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3727
+    }
+   },
+   "latency_s": 86.4,
+   "retrieved": [
+    "contracts/sBold.sol:1",
+    "@openzeppelin/contracts/token/ERC20/extensions/ERC4626.sol:1",
+    "contracts/base/BaseSBold.sol:1",
+    "@openzeppelin/contracts/token/ERC20/ERC20.sol:41",
+    "@openzeppelin/contracts/token/ERC20/ERC20.sol:1",
+    "contracts/sBold.sol:361",
+    "contracts/sBold.sol:401",
+    "@openzeppelin/contracts/token/ERC20/extensions/ERC4626.sol:81"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     385,
+     392
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": false
+   }
+  }
+ ]
+}

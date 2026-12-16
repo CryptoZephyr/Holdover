@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "cases": [
+   "morpho-blue"
+  ],
+  "method": "BM25 top-8 x 40-line chunks"
+ },
+ "findings": [
+  {
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "        if (marketParams.irm != address(0)) {\n            uint256 borrowRate = IIrm(marketParams.irm).borrowRate(marketParams, market[id]);\n            uint256 interest = market[id].totalBorrowAssets.wMulDown(borrowRate.wTaylorCompounded(elapsed));",
+   "reason": "The deployed _accrueInterest queries the IRM whenever elapsed != 0 and the IRM address is nonzero. It does not gate the call on totalBorrowAssets > 0, so a stateful IRM is still queried even with zero borrow assets.",
+   "finding_id": "3.2.1",
+   "title": "3.2.1",
+   "audit": "cantina-blue",
+   "audit_quote": "Morpho only queries the IRM contract when totalBorrowAssets is larger than 0. However, this is incompatible with a stateful IRM, where interest fluctuates and occurs continuously over time.",
+   "usage": {
+    "prompt_tokens": 4171,
+    "completion_tokens": 751,
+    "total_tokens": 4922,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 573
+    }
+   },
+   "latency_s": 25.5,
+   "retrieved": [
+    "src/interfaces/IMorpho.sol:81",
+    "src/interfaces/IMorpho.sol:321",
+    "src/interfaces/IMorpho.sol:121",
+    "src/interfaces/IMorphoCallbacks.sol:1",
+    "src/interfaces/IMorpho.sol:41",
+    "src/libraries/EventsLib.sol:1",
+    "src/Morpho.sol:481",
+    "src/interfaces/IMorphoCallbacks.sol:41"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     487,
+     489
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": false
+   }
+  },
+  {
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/UtilsLib.sol",
+   "code_quote": "    /// @dev Returns max(0, x - y).\n    function zeroFloorSub(uint256 x, uint256 y) internal pure returns (uint256 z) {\n        assembly {\n            z := mul(gt(x, y), sub(x, y))\n        }\n    }",
+   "reason": "The deployed UtilsLib includes zeroFloorSub, and Morpho's liquidation accounting clamps the bad-debt/repaid-asset subtractions against totalSupplyAssets and totalBorrowAssets with it, so the off-by-one underflow described in the finding is no longer possible.",
+   "finding_id": "3.5.6",
+   "title": "3.5.6",
+   "audit": "cantina-blue",
+   "audit_quote": "UtilsLib.zeroFloorSub is not utilised consistently. In particular when liquidating a position with bad debt, badDebt is subtracted from totalSupplyAssets and totalBorrowAssets and in some edge cases there could be an underflow by only 1.",
+   "usage": {
+    "prompt_tokens": 4820,
+    "completion_tokens": 7060,
+    "total_tokens": 11880,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6881
+    }
+   },
+   "latency_s": 86.8,
+   "retrieved": [
+    "src/interfaces/IMorpho.sol:81",
+    "src/interfaces/IMorpho.sol:121",
+    "src/Morpho.sol:481",
+    "src/interfaces/IMorpho.sol:201",
+    "src/libraries/SharesMathLib.sol:1",
+    "src/interfaces/IMorpho.sol:321",
+    "src/interfaces/IMorpho.sol:241",
+    "src/libraries/UtilsLib.sol:1"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     32,
+     37
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/UtilsLib.sol",
+    "verified": false
+   }
+  },
+  {
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/SafeTransferLib.sol",
+   "code_quote": "    function safeTransferFrom(IERC20 token, address from, address to, uint256 value) internal {\n        require(address(token).code.length > 0, ErrorsLib.NO_CODE);\n\n        (bool success, bytes memory returndata) =\n            address(token).call(abi.encodeCall(IERC20Internal.transferFrom, (from, to, value)));\n        require(success, ErrorsLib.TRANSFER_FROM_REVERTED);\n        require(returndata.length == 0 || abi.decode(returndata, (bool)), ErrorsLib.TRANSFER_FROM_RETURNED_FALSE);\n    }",
+   "reason": "The flagged weakness does not exist in the deployed code. Both safeTransfer and safeTransferFrom begin with require(address(token).code.length > 0, ErrorsLib.NO_CODE), so calling with a token address that has no code reverts with \"no code\" rather than silently succeeding.",
+   "finding_id": "3.1.1",
+   "title": "3.1.1",
+   "audit": "cantina-comp-blue",
+   "audit_quote": "In SafeTransferLib.sol it doesn't check if token address provided has code or not. This means calling SafeTransferFrom with a token address that does not have any code does not revert.",
+   "usage": {
+    "prompt_tokens": 4385,
+    "completion_tokens": 346,
+    "total_tokens": 4731,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 83
+    }
+   },
+   "latency_s": 14.6,
+   "retrieved": [
+    "src/libraries/SafeTransferLib.sol:1",
+    "src/interfaces/IMorpho.sol:321",
+    "src/libraries/ErrorsLib.sol:1",
+    "src/interfaces/IMorpho.sol:81",
+    "src/interfaces/IMorpho.sol:281",
+    "src/interfaces/IMorpho.sol:241",
+    "src/interfaces/IMorpho.sol:1",
+    "src/interfaces/IMorpho.sol:121"
+   ],
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     28,
+     35
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/SafeTransferLib.sol",
+    "verified": true
+   }
+  },
+  {
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/interfaces/IMorpho.sol",
+   "code_quote": "    /// @dev The borrow share price of a market with less than 1e4 assets borrowed can be decreased by manipulations, to\n    /// the point where `totalBorrowShares` is very large and borrowing overflows.",
+   "reason": "The deployed source explicitly documents that borrow share price can be manipulated when less than 1e4 assets are borrowed, inflating totalBorrowShares enough to make borrowing overflow. No mitigation preventing this is present in the retrieved deployed code, so the flagged weakness survives.",
+   "finding_id": "3.1.4",
+   "title": "3.1.4",
+   "audit": "cantina-blue",
+   "audit_quote": "First borrower of a Market can stop other users from borrowing by inflating totalBorrowShares.",
+   "usage": {
+    "prompt_tokens": 4527,
+    "completion_tokens": 6214,
+    "total_tokens": 10741,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6053
+    }
+   },
+   "latency_s": 165.4,
+   "retrieved": [
+    "src/interfaces/IMorpho.sol:121",
+    "src/interfaces/IMorpho.sol:81",
+    "src/interfaces/IMorpho.sol:161",
+    "src/Morpho.sol:361",
+    "src/Morpho.sol:481",
+    "src/Morpho.sol:401",
+    "src/Morpho.sol:521",
+    "src/interfaces/IMorphoCallbacks.sol:1"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     127,
+     128
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IMorpho.sol",
+    "verified": false
+   }
+  }
+ ]
+}

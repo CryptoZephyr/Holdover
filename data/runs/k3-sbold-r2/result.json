@@ -1,0 +1,2453 @@
+{
+ "meta": {
+  "usage": {
+   "prompt_tokens": 90678,
+   "completion_tokens": 21040,
+   "total_tokens": 111718,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 13479
+   }
+  },
+  "latency_s": 271.7,
+  "first_content_s": 187.9,
+  "model": "subq-savant-1.4",
+  "effort": "low",
+  "events": 3305,
+  "timeline": [
+   [
+    11.5,
+    100,
+    0
+   ],
+   [
+    22.4,
+    200,
+    0
+   ],
+   [
+    30.0,
+    300,
+    0
+   ],
+   [
+    38.8,
+    400,
+    0
+   ],
+   [
+    47.2,
+    500,
+    0
+   ],
+   [
+    55.2,
+    600,
+    0
+   ],
+   [
+    63.9,
+    700,
+    0
+   ],
+   [
+    73.4,
+    800,
+    0
+   ],
+   [
+    79.1,
+    900,
+    0
+   ],
+   [
+    90.0,
+    1000,
+    0
+   ],
+   [
+    101.7,
+    1100,
+    0
+   ],
+   [
+    106.0,
+    1200,
+    0
+   ],
+   [
+    115.8,
+    1300,
+    0
+   ],
+   [
+    127.1,
+    1400,
+    0
+   ],
+   [
+    134.1,
+    1500,
+    0
+   ],
+   [
+    142.5,
+    1600,
+    0
+   ],
+   [
+    149.3,
+    1700,
+    0
+   ],
+   [
+    157.1,
+    1800,
+    0
+   ],
+   [
+    165.0,
+    1900,
+    0
+   ],
+   [
+    172.8,
+    2000,
+    0
+   ],
+   [
+    180.6,
+    2100,
+    0
+   ],
+   [
+    190.0,
+    2200,
+    1151
+   ],
+   [
+    200.6,
+    2300,
+    4187
+   ],
+   [
+    207.0,
+    2400,
+    6491
+   ],
+   [
+    214.8,
+    2500,
+    8722
+   ],
+   [
+    221.4,
+    2600,
+    10914
+   ],
+   [
+    229.9,
+    2700,
+    13942
+   ],
+   [
+    236.4,
+    2800,
+    16609
+   ],
+   [
+    239.5,
+    2900,
+    18278
+   ],
+   [
+    250.0,
+    3000,
+    20483
+   ],
+   [
+    253.0,
+    3100,
+    22165
+   ],
+   [
+    263.0,
+    3200,
+    24841
+   ],
+   [
+    271.2,
+    3300,
+    27457
+   ]
+  ],
+  "cases": [
+   "k3-sbold"
+  ],
+  "prompt_chars": 331840,
+  "findings": 37,
+  "verified": 37,
+  "run_at": "2026-12-16T22:23:20Z",
+  "pass2": {
+   "usage": {
+    "prompt_tokens": 91262,
+    "completion_tokens": 17595,
+    "total_tokens": 108857,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 9569
+    }
+   },
+   "latency_s": 210.5,
+   "first_content_s": 125.3,
+   "effort": "low",
+   "events": 2971,
+   "timeline": [
+    [
+     11.9,
+     100,
+     0
+    ],
+    [
+     16.6,
+     200,
+     0
+    ],
+    [
+     28.6,
+     300,
+     0
+    ],
+    [
+     36.8,
+     400,
+     0
+    ],
+    [
+     41.7,
+     500,
+     0
+    ],
+    [
+     49.1,
+     600,
+     0
+    ],
+    [
+     53.6,
+     700,
+     0
+    ],
+    [
+     62.7,
+     800,
+     0
+    ],
+    [
+     70.1,
+     900,
+     0
+    ],
+    [
+     76.9,
+     1000,
+     0
+    ],
+    [
+     87.6,
+     1100,
+     0
+    ],
+    [
+     96.3,
+     1200,
+     0
+    ],
+    [
+     101.7,
+     1300,
+     0
+    ],
+    [
+     107.7,
+     1400,
+     0
+    ],
+    [
+     118.1,
+     1500,
+     0
+    ],
+    [
+     123.9,
+     1600,
+     0
+    ],
+    [
+     128.8,
+     1700,
+     1746
+    ],
+    [
+     138.8,
+     1800,
+     4143
+    ],
+    [
+     145.9,
+     1900,
+     6597
+    ],
+    [
+     152.5,
+     2000,
+     8721
+    ],
+    [
+     158.6,
+     2100,
+     10818
+    ],
+    [
+     164.8,
+     2200,
+     12990
+    ],
+    [
+     169.3,
+     2300,
+     14804
+    ],
+    [
+     175.9,
+     2400,
+     16989
+    ],
+    [
+     180.8,
+     2500,
+     19025
+    ],
+    [
+     187.0,
+     2600,
+     21035
+    ],
+    [
+     190.7,
+     2700,
+     22718
+    ],
+    [
+     199.0,
+     2800,
+     25271
+    ],
+    [
+     204.3,
+     2900,
+     27378
+    ]
+   ],
+   "rechecked": 25,
+   "overturned": 2,
+   "run_at": "2026-12-16T22:26:51Z",
+   "overturned_unconfirmed": 0,
+   "overturned_confirmed": 2
+  }
+ },
+ "findings": [
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-001",
+   "title": "Reentrancies From Swap()",
+   "severity": "Critical",
+   "audit_status": "Code Corrected",
+   "verdict": "CHANGED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "function swap(SwapData[] memory swapData, address receiver) public whenNotPaused nonReentrant {",
+   "audit_quote": "The balance check in SwapLogic._execute(), which checks the difference in BOLD balance before and after the call to swapAdapter, can be tricked by reentering to a function that increases the BOLD balance of the sBOLD contract.",
+   "reason": "The swap entry point and every state-modifying function are now nonReentrant and the view functions are guarded by nonReentrantReadOnly, so the reentrant and read-only paths are blocked; the balance-difference check in _execute itself is byte-for-byte unchanged.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     146,
+     146
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/base/BaseSBold.sol",
+    "code_quote": "    modifier nonReentrantReadOnly() {\n        if (_reentrancyGuardEntered()) {\n            revert ReentrancyGuardReentrantCall();\n        }\n        _;\n    }",
+    "audit_quote": "The swap() function does not guard against potential reentrancy. Since the swapAdapter is called with user provided data, it must be assumed that the caller will be able to execute untrusted code within the context of the external call to swapAdaper.",
+    "reason": "swap() is nonReentrant and every value-exposing view function (totalAssets, previews, max*, convert*, getSBoldRate, calcFragments) carries the read-only guard, closing both the state and read-only reentrancy paths."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     61,
+     66
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/BaseSBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the balance check in SwapLogic._execute(), which checks the difference in BOLD balance before and after the call to swapAdapter",
+     "status": "unchanged",
+     "file": "contracts/libraries/logic/SwapLogic.sol",
+     "code_quote": "uint256 balance1 = dst.balanceOf(address(this));\n        // Get the amount received\n        uint256 amountOut = balance1 - balance0;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       145,
+       147
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "Reentering the calcFragments() and getSBoldRate() functions within a swap",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "function calcFragments() public view nonReentrantReadOnly returns (uint256, uint256, uint256, uint256) {",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       299,
+       299
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "read-only reentrancy: only view functions are called on sBOLD itself while the system is in an inconsistent state",
+     "status": "changed",
+     "file": "contracts/base/BaseSBold.sol",
+     "code_quote": "modifier nonReentrantReadOnly() {\n        if (_reentrancyGuardEntered()) {\n            revert ReentrancyGuardReentrantCall();\n        }\n        _;\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       61,
+       66
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/base/BaseSBold.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-002",
+   "title": "swap() Calls Incorrect Function in SP to Receive Collateral",
+   "severity": "Critical",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SwapLogic.sol",
+   "code_quote": "                    // Claim collateral.\n                    IStabilityPool(sps[j].sp).withdrawFromSP(0, true);",
+   "audit_quote": "swap() calls SP.claimAllCollGains(), which in Liquity reverts if the depositor has a non-zero BOLD balance",
+   "reason": "The reverting claimAllCollGains() call is replaced by a zero-amount withdrawFromSP with the claim flag set, which transfers the yield and collateral to sBOLD.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     68,
+     69
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/logic/SwapLogic.sol",
+    "code_quote": "                    // Claim collateral.\n                    IStabilityPool(sps[j].sp).withdrawFromSP(0, true);",
+    "audit_quote": "swap() calls SP.claimAllCollGains(), which in Liquity reverts if the depositor has a non-zero BOLD balance",
+    "reason": "The reverting claimAllCollGains() call is replaced by a zero-amount withdrawFromSP with the claim flag set, which transfers the yield and collateral to sBOLD."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     68,
+     69
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "swap() calls SP.claimAllCollGains(), which in Liquity reverts if the depositor has a non-zero BOLD balance",
+     "status": "changed",
+     "file": "contracts/libraries/logic/SwapLogic.sol",
+     "code_quote": "IStabilityPool(sps[j].sp).withdrawFromSP(0, true);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       69,
+       69
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-008",
+   "title": "Collateral Value Is Not Accounted Below maxCollInBold Threshold",
+   "severity": "High",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        uint256 totalBold = boldAmount + collInBoldNet;",
+   "audit_quote": "The first return value of function calcFragments() is the amount of assets used for share pricing. It includes the amounts of BOLD deposited and earned in the Stability Pools, but it does not account for the value of the collateral up to maxCollInBold.",
+   "reason": "The full net collateral value is now added to the valuation instead of being excluded up to the maxCollInBold threshold, so new depositors can no longer mint at a discount.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     378,
+     378
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "        uint256 totalBold = boldAmount + collInBoldNet;",
+    "audit_quote": "The first return value of function calcFragments() is the amount of assets used for share pricing. It includes the amounts of BOLD deposited and earned in the Stability Pools, but it does not account for the value of the collateral up to maxCollInBold.",
+    "reason": "The full net collateral value is now added to the valuation instead of being excluded up to the maxCollInBold threshold, so new depositors can no longer mint at a discount."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     378,
+     378
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "it does not account for the value of the collateral up to maxCollInBold (collateral value ignored below the threshold)",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "uint256 collToBoldMinOut = SwapLogic.calcMinOut(collInBold, maxSlippage);\n        // Apply fees after swap\n        (uint256 collInBoldNet, , ) = SwapLogic.applyFees(collToBoldMinOut, swapFeeBps, rewardBps);\n        // Calculate total $BOLD value\n        uint256 totalBold = boldAmount + collInBoldNet;",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       374,
+       378
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-005",
+   "title": "Incorrect Quote Calculation",
+   "severity": "High",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/QuoteLogic.sol",
+   "code_quote": "        // Calculate 1 $BOLD * `n` collateral\n        return collQuote.mulDiv(10 ** Constants.ORACLE_PRICE_PRECISION, boldUnitQuote);",
+   "audit_quote": "QuoteLogic.getInBoldQuote() and sBold._calcCollValue() multiply the price of one BOLD in USD with the collateral price in USD.",
+   "reason": "boldUnitQuote is now the denominator, both in QuoteLogic.getInBoldQuote and in sBold._calcCollValue, so the collateral is correctly priced in BOLD.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     55,
+     56
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/QuoteLogic.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/logic/QuoteLogic.sol",
+    "code_quote": "        // Calculate 1 $BOLD * `n` collateral\n        return collQuote.mulDiv(10 ** Constants.ORACLE_PRICE_PRECISION, boldUnitQuote);",
+    "audit_quote": "QuoteLogic.getInBoldQuote() and sBold._calcCollValue() multiply the price of one BOLD in USD with the collateral price in USD.",
+    "reason": "boldUnitQuote is now the denominator, both in QuoteLogic.getInBoldQuote and in sBold._calcCollValue, so the collateral is correctly priced in BOLD."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     55,
+     56
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/QuoteLogic.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "QuoteLogic.getInBoldQuote() and sBold._calcCollValue() multiply the price of one BOLD in USD with the collateral price in USD",
+     "status": "changed",
+     "file": "contracts/libraries/logic/QuoteLogic.sol",
+     "code_quote": "return collQuote.mulDiv(10 ** Constants.ORACLE_PRICE_PRECISION, boldUnitQuote);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       56,
+       56
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/QuoteLogic.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "boldUnitQuote.mulDiv(collQuote, 10 ** Constants.ORACLE_PRICE_PRECISION)",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "collInBold = collValue.mulDiv(10 ** Constants.ORACLE_PRICE_PRECISION, boldUnitQuote);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       441,
+       441
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-006",
+   "title": "Stashed Collateral Not Taken Into Account",
+   "severity": "High",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SpLogic.sol",
+   "code_quote": "        // Get collateral accumulated amounts\n        uint256 collAccumulatedGains = IStabilityPool(_sp.sp).getDepositorCollGain(address(this));\n        // Get collateral accumulated stashed amounts\n        uint256 collAccumulatedStashedGains = IStabilityPool(_sp.sp).stashedColl(address(this));",
+   "audit_quote": "SpLogic._getCollBalanceSP() does not take stashed collateral into account, as it only queries the collateral gain through sp.getDepositorCollGain(addr), which does not include stashed collateral, which is returned by sp.stashedColl(addr).",
+   "reason": "stashedColl() is queried and summed into the total collateral balance alongside the pending gain and internal balance.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     118,
+     121
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/logic/SpLogic.sol",
+    "code_quote": "        // Get collateral accumulated amounts\n        uint256 collAccumulatedGains = IStabilityPool(_sp.sp).getDepositorCollGain(address(this));\n        // Get collateral accumulated stashed amounts\n        uint256 collAccumulatedStashedGains = IStabilityPool(_sp.sp).stashedColl(address(this));",
+    "audit_quote": "SpLogic._getCollBalanceSP() does not take stashed collateral into account, as it only queries the collateral gain through sp.getDepositorCollGain(addr), which does not include stashed collateral, which is returned by sp.stashedColl(addr).",
+    "reason": "stashedColl() is queried and summed into the total collateral balance alongside the pending gain and internal balance."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     118,
+     121
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "SpLogic._getCollBalanceSP() does not take stashed collateral into account, as it only queries the collateral gain through sp.getDepositorCollGain(addr)",
+     "status": "changed",
+     "file": "contracts/libraries/logic/SpLogic.sol",
+     "code_quote": "uint256 collAccumulatedStashedGains = IStabilityPool(_sp.sp).stashedColl(address(this));",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       121,
+       121
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-022",
+   "title": "provideToSP() Can Be Called With Zero Amount",
+   "severity": "Medium",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SpLogic.sol",
+   "code_quote": "            uint256 amount = assets.mulDiv(sp.weight, Constants.BPS_DENOMINATOR);\n            if (amount > 0) {",
+   "audit_quote": "The provideToSP() function in stability pools, called at line 24 of SpLogic.sol, will revert if its amount argument is zero.",
+   "reason": "The call to the Stability Pool is skipped whenever the weighted amount rounds to zero, so no zero-value provideToSP() can revert.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     22,
+     23
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/logic/SpLogic.sol",
+    "code_quote": "            uint256 amount = assets.mulDiv(sp.weight, Constants.BPS_DENOMINATOR);\n            if (amount > 0) {",
+    "audit_quote": "The provideToSP() function in stability pools, called at line 24 of SpLogic.sol, will revert if its amount argument is zero.",
+    "reason": "The call to the Stability Pool is skipped whenever the weighted amount rounds to zero, so no zero-value provideToSP() can revert."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     22,
+     23
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The provideToSP() function in stability pools, called at line 24 of SpLogic.sol, will revert if its amount argument is zero",
+     "status": "changed",
+     "file": "contracts/libraries/logic/SpLogic.sol",
+     "code_quote": "if (amount > 0) {\n                // Provide amount to SP (accumulated gains are not transferred).\n                IStabilityPool(sp.sp).provideToSP(amount, false);\n            }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       23,
+       26
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-007",
+   "title": "BOLD Yield Is Never Redeposited",
+   "severity": "Medium",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SpLogic.sol",
+   "code_quote": "        if (balanceToProvide > deadShare) {\n            // Provide the accumulated asset amount back to SPs.\n            if (shouldProvide) provideToSP(sps, balanceToProvide - deadShare);\n        }",
+   "audit_quote": "Over the lifetime of the sBold contract, more and more BOLD will end up idle in the balance of sBold instead of being invested in the Stability Pools.",
+   "reason": "After a withdrawal the surplus BOLD (claimed yield) is re-provided to the Stability Pools instead of sitting idle.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     59,
+     62
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/logic/SpLogic.sol",
+    "code_quote": "        if (balanceToProvide > deadShare) {\n            // Provide the accumulated asset amount back to SPs.\n            if (shouldProvide) provideToSP(sps, balanceToProvide - deadShare);\n        }",
+    "audit_quote": "Over the lifetime of the sBold contract, more and more BOLD will end up idle in the balance of sBold instead of being invested in the Stability Pools.",
+    "reason": "After a withdrawal the surplus BOLD (claimed yield) is re-provided to the Stability Pools instead of sitting idle."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     59,
+     62
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "result in BOLD sitting idle in the balance of sBOLD. It then does not accrue interest and there is no mechanism to re-deposit it",
+     "status": "changed",
+     "file": "contracts/libraries/logic/SpLogic.sol",
+     "code_quote": "uint256 balanceToProvide = balanceAfter - assets;\n        uint256 deadShare = 10 ** decimals();\n\n        if (balanceToProvide > deadShare) {\n            // Provide the accumulated asset amount back to SPs.\n            if (shouldProvide) provideToSP(sps, balanceToProvide - deadShare);\n        }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-003",
+   "title": "Early Return in withdrawFromSP",
+   "severity": "Medium",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SpLogic.sol",
+   "code_quote": "            if (amountCompoundedFromSp == 0 && amountPendingFromSp == 0) continue;",
+   "audit_quote": "The loop in SpLogic.withdrawFromSP() contains a return statement that is executed if one of the pro-rata amounts is equal to zero.",
+   "reason": "A continue is used for empty pools so the loop keeps processing the remaining Stability Pools.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     50,
+     50
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/logic/SpLogic.sol",
+    "code_quote": "            if (amountCompoundedFromSp == 0 && amountPendingFromSp == 0) continue;",
+    "audit_quote": "The loop in SpLogic.withdrawFromSP() contains a return statement that is executed if one of the pro-rata amounts is equal to zero.",
+    "reason": "A continue is used for empty pools so the loop keeps processing the remaining Stability Pools."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     50,
+     50
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The loop in SpLogic.withdrawFromSP() contains a return statement that is executed if one of the pro-rata amounts is equal to zero",
+     "status": "changed",
+     "file": "contracts/libraries/logic/SpLogic.sol",
+     "code_quote": "if (amountCompoundedFromSp == 0 && amountPendingFromSp == 0) continue;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       50,
+       50
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-004",
+   "title": "Inconsistent Fee Calculation",
+   "severity": "Medium",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        uint256 fee = _feeOnTotal(assets, feeBps);\n\n        uint256 shares = super.previewDeposit(assets - fee);",
+   "audit_quote": "Fees are computed inconsistently between deposit() and mint().",
+   "reason": "deposit() uses _feeOnTotal on the input while mint() uses _feeOnRaw on the share value plus fee, which is exactly the OpenZeppelin ERC4626 fee strategy, so both paths charge the same effective fee.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     56,
+     58
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "        uint256 fee = _feeOnTotal(assets, feeBps);\n\n        uint256 shares = super.previewDeposit(assets - fee);",
+    "audit_quote": "Fees are computed inconsistently between deposit() and mint().",
+    "reason": "deposit() uses _feeOnTotal on the input while mint() uses _feeOnRaw on the share value plus fee, which is exactly the OpenZeppelin ERC4626 fee strategy, so both paths charge the same effective fee."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     56,
+     58
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "in deposit() case, the fee is removed from the input by multiplying with , whereas in the mint() it is added to the output by multiplying by",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "uint256 fee = _feeOnTotal(assets, feeBps);\n\n        uint256 shares = super.previewDeposit(assets - fee);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       56,
+       58
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "mint() ... the user pays worth of assets to receive worth of shares",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "uint256 assets = super.previewMint(shares);\n\n        uint256 fee = _feeOnRaw(assets, feeBps);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       82,
+       84
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": false
+     }
+    },
+    {
+     "named_in_audit": "the same amount is sent to the fee receiver. The actual fee paid is but sBOLD sends to the fee receiver",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "if (fee > 0) SafeERC20.safeTransfer(IERC20(asset()), vault, fee);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       62,
+       62
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-009",
+   "title": "Partial Swaps Are Not Allowed",
+   "severity": "Medium",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SwapLogic.sol",
+   "code_quote": "                    uint256 currentBalance = SpLogic._getCollBalanceSP(sps[j], true).balance;\n                    uint256 balance = currentBalance < swapData[i].balance ? currentBalance : swapData[i].balance;",
+   "audit_quote": "When calling swap(), the swapAdapter is expected to swap the entire outstanding balance of the collateral. It is not possible to perform a partial swap.",
+   "reason": "The swapped amount is now capped to the caller-supplied balance (and to what is actually held), so partial and per-pool swaps are possible.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     73,
+     74
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/logic/SwapLogic.sol",
+    "code_quote": "                    uint256 currentBalance = SpLogic._getCollBalanceSP(sps[j], true).balance;\n                    uint256 balance = currentBalance < swapData[i].balance ? currentBalance : swapData[i].balance;",
+    "audit_quote": "When calling swap(), the swapAdapter is expected to swap the entire outstanding balance of the collateral. It is not possible to perform a partial swap.",
+    "reason": "The swapped amount is now capped to the caller-supplied balance (and to what is actually held), so partial and per-pool swaps are possible."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     73,
+     74
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the swapAdapter is expected to swap the entire outstanding balance of the collateral. It is not possible to perform a partial swap",
+     "status": "changed",
+     "file": "contracts/libraries/logic/SwapLogic.sol",
+     "code_quote": "uint256 balance = currentBalance < swapData[i].balance ? currentBalance : swapData[i].balance;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       74,
+       74
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-011",
+   "title": "Undiscounted Collateral Used in _maxCollInBold",
+   "severity": "Medium",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        if (collValueInBold <= maxCollInBold) return (true, collValue, collValueInBold);",
+   "audit_quote": "calcFragments() subtracts the raw valuation of the recovered collateral from the sBOLD value:",
+   "reason": "maxCollInBold is now only used as a health-check threshold; it is no longer subtracted from the total BOLD value, so the underestimation and the potential underflow are gone.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     459,
+     459
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "        if (collValueInBold <= maxCollInBold) return (true, collValue, collValueInBold);",
+    "audit_quote": "calcFragments() subtracts the raw valuation of the recovered collateral from the sBOLD value:",
+    "reason": "maxCollInBold is now only used as a health-check threshold; it is no longer subtracted from the total BOLD value, so the underestimation and the potential underflow are gone."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     459,
+     459
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "calcFragments() subtracts the raw valuation of the recovered collateral from the sBOLD value",
+     "status": "removed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "uint256 totalBold = boldAmount + collInBoldNet;\n\n        return (totalBold, boldAmount, collValue, collInBold);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       378,
+       380
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "if boldAmount is lower than the difference between collInBoldNet and collInBold, the subtraction totalBold - _maxCollInBold can revert",
+     "status": "removed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "if (collValueInBold <= maxCollInBold) return (true, collValue, collValueInBold);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       459,
+       459
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-012",
+   "title": "amountProRata Withdrawn From SP Is Too High",
+   "severity": "Medium",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SpLogic.sol",
+   "code_quote": "            // Get pending yield gain in $BOLD amount from SP\n            uint256 amountPendingFromSp = sp.getDepositorYieldGainWithPending(address(this));\n\n            if (amountCompoundedFromSp == 0 && amountPendingFromSp == 0) continue;",
+   "audit_quote": "withdrawFromSP() in SpLogic choses the withdrawal amount based on the total BOLD amount of the StabilityPool (_getBoldAssetsSP()), and the shares that are being withdrawn by the caller.",
+   "reason": "The pro-rata portion logic is gone: the function withdraws the compounded deposit plus claimed yield and then returns the surplus above the requested assets to the pools, so no excess BOLD is left idle.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     47,
+     50
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/logic/SpLogic.sol",
+    "code_quote": "            // Get pending yield gain in $BOLD amount from SP\n            uint256 amountPendingFromSp = sp.getDepositorYieldGainWithPending(address(this));\n\n            if (amountCompoundedFromSp == 0 && amountPendingFromSp == 0) continue;",
+    "audit_quote": "withdrawFromSP() in SpLogic choses the withdrawal amount based on the total BOLD amount of the StabilityPool (_getBoldAssetsSP()), and the shares that are being withdrawn by the caller.",
+    "reason": "The pro-rata portion logic is gone: the function withdraws the compounded deposit plus claimed yield and then returns the surplus above the requested assets to the pools, so no excess BOLD is left idle."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     47,
+     50
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "SP.withdrawFromSP(amountProRata, true) to be called, with the withdrawal amount set to amountProRata ... amountProRata is computed including yield",
+     "status": "changed",
+     "file": "contracts/libraries/logic/SpLogic.sol",
+     "code_quote": "uint256 amountCompoundedFromSp = sp.getCompoundedBoldDeposit(address(this));\n            // Get pending yield gain in $BOLD amount from SP\n            uint256 amountPendingFromSp = sp.getDepositorYieldGainWithPending(address(this));\n\n            if (amountCompoundedFromSp == 0 && amountPendingFromSp == 0) continue;\n            // Withdraw amount from SP (accumulated gains are transferred).\n            sp.withdrawFromSP(amountCompoundedFromSp, true);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       46,
+       52
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-013",
+   "title": "totalAssets() Is Not Overridden",
+   "severity": "Medium",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "    function totalAssets() public view virtual override nonReentrantReadOnly returns (uint256) {\n        (uint256 totalBold, , , ) = _calcFragments();\n\n        return totalBold;",
+   "audit_quote": "The totalAssets() function is not overridden in the sBOLD contract.",
+   "reason": "totalAssets() is overridden and returns the aggregated value of Stability Pool deposits, yield and net collateral rather than the raw BOLD balance.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     270,
+     273
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "    function totalAssets() public view virtual override nonReentrantReadOnly returns (uint256) {\n        (uint256 totalBold, , , ) = _calcFragments();\n\n        return totalBold;",
+    "audit_quote": "The totalAssets() function is not overridden in the sBOLD contract.",
+    "reason": "totalAssets() is overridden and returns the aggregated value of Stability Pool deposits, yield and net collateral rather than the raw BOLD balance."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     270,
+     273
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The totalAssets() function is not overridden in the sBOLD contract",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "function totalAssets() public view virtual override nonReentrantReadOnly returns (uint256) {\n        (uint256 totalBold, , , ) = _calcFragments();\n\n        return totalBold;\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       270,
+       274
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-025",
+   "title": "Incorrect Transient Storage Slot",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/helpers/TransientStorage.sol",
+   "code_quote": "    function loadCollValue() internal view returns (uint256) {\n        return COLLATERAL_VALUE_STORAGE.asUint256().tload();\n    }",
+   "audit_quote": "In TransientStorage.loadCollValue(), the constant COLLATERAL_IN_BOLD_STORAGE is used for the transient storage slot instead of COLLATERAL_VALUE_STORAGE.",
+   "reason": "loadCollValue() now reads the COLLATERAL_VALUE_STORAGE slot, matching what storeCollValues() writes.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     52,
+     54
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/helpers/TransientStorage.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/helpers/TransientStorage.sol",
+    "code_quote": "    function loadCollValue() internal view returns (uint256) {\n        return COLLATERAL_VALUE_STORAGE.asUint256().tload();\n    }",
+    "audit_quote": "In TransientStorage.loadCollValue(), the constant COLLATERAL_IN_BOLD_STORAGE is used for the transient storage slot instead of COLLATERAL_VALUE_STORAGE.",
+    "reason": "loadCollValue() now reads the COLLATERAL_VALUE_STORAGE slot, matching what storeCollValues() writes."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     52,
+     54
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/helpers/TransientStorage.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "In TransientStorage.loadCollValue(), the constant COLLATERAL_IN_BOLD_STORAGE is used for the transient storage slot instead of COLLATERAL_VALUE_STORAGE",
+     "status": "changed",
+     "file": "contracts/libraries/helpers/TransientStorage.sol",
+     "code_quote": "function loadCollValue() internal view returns (uint256) {\n        return COLLATERAL_VALUE_STORAGE.asUint256().tload();\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       52,
+       54
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/helpers/TransientStorage.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-024",
+   "title": "Dead Shares Can Be Invested",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        if (assetsInternal > deadShareAmount) {\n            SpLogic.provideToSP(sps, assetsInternal - deadShareAmount);\n        }",
+   "audit_quote": "In swap() and rebalanceSPs(), BOLD sitting in the sBold contract is resupplied to the stability pools. However, 1 BOLD (10**18) which belongs to the dead shares is by convention kept in the contract.",
+   "reason": "Both swap() and rebalanceSPs() only provide funds in excess of the dead-share amount, so the 1 BOLD reserve is never invested.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     164,
+     166
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "        if (assetsInternal > deadShareAmount) {\n            SpLogic.provideToSP(sps, assetsInternal - deadShareAmount);\n        }",
+    "audit_quote": "In swap() and rebalanceSPs(), BOLD sitting in the sBold contract is resupplied to the stability pools. However, 1 BOLD (10**18) which belongs to the dead shares is by convention kept in the contract.",
+    "reason": "Both swap() and rebalanceSPs() only provide funds in excess of the dead-share amount, so the 1 BOLD reserve is never invested."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     164,
+     166
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "If the balance of the contract is actually less than 1 BOLD, the whole balance (assetsInternal) will be redeposited to the SPs, instead of keeping it in the contract",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "if (assetsInternal > deadShareAmount) {\n            SpLogic.provideToSP(sps, assetsInternal - deadShareAmount);\n        }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       164,
+       166
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-014",
+   "title": "ERC4626 Function maxDeposit Should Reflect Pausability",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        if (!success || paused()) return 0;\n\n        return super.maxDeposit(account);",
+   "audit_quote": "Functions maxDeposit(), maxMint(), maxWithdraw(), and maxRedeem() should take into account the paused state of the system.",
+   "reason": "All four max functions return 0 when the contract is paused.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     307,
+     309
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "        if (!success || paused()) return 0;\n\n        return super.maxDeposit(account);",
+    "audit_quote": "Functions maxDeposit(), maxMint(), maxWithdraw(), and maxRedeem() should take into account the paused state of the system.",
+    "reason": "All four max functions return 0 when the contract is paused."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     307,
+     309
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "Functions maxDeposit(), maxMint(), maxWithdraw(), and maxRedeem() should take into account the paused state of the system. That is, they should return 0 if the system is paused",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "function _maxDeposit(address account) private view returns (uint256) {\n        (bool success, , ) = _checkCollHealth(false);\n\n        if (!success || paused()) return 0;\n\n        return super.maxDeposit(account);\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       304,
+       310
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-015",
+   "title": "Inconsistent Decimal Adjustments",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "                collInBold = collValue.mulDiv(10 ** Constants.ORACLE_PRICE_PRECISION, boldUnitQuote);",
+   "audit_quote": "Decimals adjustments are used inconsistently, but without consequences with the choice of tokens in use for the deployment, in the following cases:",
+   "reason": "The in-scope scaling spots now consistently use ORACLE_PRICE_PRECISION for the 18-decimal oracle output, and the no-op Decimals.scale() calls are no longer present in the deployed sources.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     441,
+     441
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "                collInBold = collValue.mulDiv(10 ** Constants.ORACLE_PRICE_PRECISION, boldUnitQuote);",
+    "audit_quote": "Decimals adjustments are used inconsistently, but without consequences with the choice of tokens in use for the deployment, in the following cases:",
+    "reason": "The in-scope scaling spots now consistently use ORACLE_PRICE_PRECISION for the 18-decimal oracle output, and the no-op Decimals.scale() calls are no longer present in the deployed sources."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     441,
+     441
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "decimals() returns the decimals of the shares, not of the underlying asset. They happen to be the same since _decimalsOffset() is set to 0",
+     "status": "changed",
+     "file": "@openzeppelin/contracts/token/ERC20/extensions/ERC4626.sol",
+     "code_quote": "function decimals() public view virtual override(IERC20Metadata, ERC20) returns (uint8) {\n        return _underlyingDecimals + _decimalsOffset();\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       106,
+       108
+      ],
+      "address_ok": true,
+      "resolved_file": "@openzeppelin/contracts/token/ERC20/extensions/ERC4626.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "Decimals.scale() is used in sBold.sol at line 257, and at line 48 of SwapLogic.sol, without any effect",
+     "status": "removed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "import {Decimals} from \"./libraries/helpers/Decimals.sol\";",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       13,
+       13
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "in BaseChainlinkOracle.sol line 48: _decimals is used instead of ORACLE_PRICE_PRECISION",
+     "status": "changed",
+     "file": "not part of the deployed artifact",
+     "code_quote": "(oracle contracts are not included in the deployed sBold source)",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    },
+    {
+     "named_in_audit": "ChainlinkLstOracle.sol line 51: divides by ORACLE_PRICE_PRECISION instead of base.decimals()",
+     "status": "changed",
+     "file": "not part of the deployed artifact",
+     "code_quote": "(oracle contracts are not included in the deployed sBold source)",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    },
+    {
+     "named_in_audit": "PythOracle.sol line 101: scale should be ORACLE_PRICE_PRECISION, and should divide by baseDecimals which is the decimals of inAmount",
+     "status": "changed",
+     "file": "not part of the deployed artifact",
+     "code_quote": "(oracle contracts are not included in the deployed sBold source)",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-016",
+   "title": "Incorrect Rounding",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        return\n            assets.mulDiv(\n                10 ** decimals(),\n                _getSBoldRateWithRounding(rounding == Math.Rounding.Floor ? Math.Rounding.Ceil : Math.Rounding.Floor),\n                rounding\n            );",
+   "audit_quote": "The _convertToAssets() function uses getSBoldRate(), which always rounds down, to compute the conversion rate. As a result, called in previewMint() with Rounding.Ceil, it may actually round down.",
+   "reason": "The rate used in the denominator is now rounded in the opposite direction to the overall rounding, so conversions always round in favor of the protocol.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     380,
+     391
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "        return\n            assets.mulDiv(\n                10 ** decimals(),\n                _getSBoldRateWithRounding(rounding == Math.Rounding.Floor ? Math.Rounding.Ceil : Math.Rounding.Floor),\n                rounding\n            );",
+    "audit_quote": "The _convertToAssets() function uses getSBoldRate(), which always rounds down, to compute the conversion rate. As a result, called in previewMint() with Rounding.Ceil, it may actually round down.",
+    "reason": "The rate used in the denominator is now rounded in the opposite direction to the overall rounding, so conversions always round in favor of the protocol."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     380,
+     391
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The _convertToAssets() function uses getSBoldRate(), which always rounds down, to compute the conversion rate",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "function _convertToAssets(uint256 shares, Math.Rounding rounding) internal view override returns (uint256) {\n        return shares.mulDiv(_getSBoldRateWithRounding(rounding), 10 ** decimals(), rounding);\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       396,
+       398
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "The rounding of the rate is in the same direction as the overall rounding, but the rate is at the denominator, so the rounding of the rate should be in the opposite direction",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "_getSBoldRateWithRounding(rounding == Math.Rounding.Floor ? Math.Rounding.Ceil : Math.Rounding.Floor),",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       389,
+       389
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-026",
+   "title": "Rounding in withdrawFromSP",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SpLogic.sol",
+   "code_quote": "        uint256 balanceAfter = bold.balanceOf(address(this));\n        uint256 balanceToProvide = balanceAfter - assets;",
+   "audit_quote": "SpLogic.withdrawFromSP() does not take rounding errors into account.The computation of portion can round down.",
+   "reason": "The pro-rata 'portion' computation no longer exists; the vault withdraws the compounded deposits and re-provides the remainder above the requested assets, so the 1-wei-short path is gone.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     55,
+     56
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/logic/SpLogic.sol",
+    "code_quote": "        uint256 balanceAfter = bold.balanceOf(address(this));\n        uint256 balanceToProvide = balanceAfter - assets;",
+    "audit_quote": "SpLogic.withdrawFromSP() does not take rounding errors into account.The computation of portion can round down.",
+    "reason": "The pro-rata 'portion' computation no longer exists; the vault withdraws the compounded deposits and re-provides the remainder above the requested assets, so the 1-wei-short path is gone."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     55,
+     56
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "SpLogic.withdrawFromSP() does not take rounding errors into account.The computation of portion can round down",
+     "status": "removed",
+     "file": "contracts/libraries/logic/SpLogic.sol",
+     "code_quote": "uint256 balanceAfter = bold.balanceOf(address(this));\n        uint256 balanceToProvide = balanceAfter - assets;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       55,
+       56
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-017",
+   "title": "Unable to Swap a Single Collateral",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SwapLogic.sol",
+   "code_quote": "        for (uint256 i = 0; i < swapData.length; i++) {\n            for (uint256 j = 0; j < sps.length; j++) {\n                if (sps[j].sp == swapData[i].sp) {",
+   "audit_quote": "When calling swap(), users are forced to provide swap instructions for all 3 collateral types. It is not possible to skip a collateral, unless its balance is 0.",
+   "reason": "The caller now supplies one entry per Stability Pool they want to swap, so collaterals can be skipped entirely.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     65,
+     67
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/logic/SwapLogic.sol",
+    "code_quote": "        for (uint256 i = 0; i < swapData.length; i++) {\n            for (uint256 j = 0; j < sps.length; j++) {\n                if (sps[j].sp == swapData[i].sp) {",
+    "audit_quote": "When calling swap(), users are forced to provide swap instructions for all 3 collateral types. It is not possible to skip a collateral, unless its balance is 0.",
+    "reason": "The caller now supplies one entry per Stability Pool they want to swap, so collaterals can be skipped entirely."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     65,
+     67
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "users are forced to provide swap instructions for all 3 collateral types. It is not possible to skip a collateral, unless its balance is 0",
+     "status": "changed",
+     "file": "contracts/libraries/logic/SwapLogic.sol",
+     "code_quote": "if (swapData.length > sps.length || swapData.length == 0) {\n            revert ISBold.InvalidDataArray();\n        }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       58,
+       60
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-018",
+   "title": "maxDeposit() Should Never Revert",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        (bool success, , ) = _checkCollHealth(false);\n\n        if (!success || paused()) return 0;",
+   "audit_quote": "Functions maxDeposit(), maxMint(), maxWithdraw(), and maxRedeem() should never revert and return 0 instead.",
+   "reason": "Oracle failures are caught (the non-reverting _checkCollHealth(false) / QuoteLogic try-catch returns success=false) and the max functions return 0 instead of bubbling the revert.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     305,
+     307
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "        (bool success, , ) = _checkCollHealth(false);\n\n        if (!success || paused()) return 0;",
+    "audit_quote": "Functions maxDeposit(), maxMint(), maxWithdraw(), and maxRedeem() should never revert and return 0 instead.",
+    "reason": "Oracle failures are caught (the non-reverting _checkCollHealth(false) / QuoteLogic try-catch returns success=false) and the max functions return 0 instead of bubbling the revert."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     305,
+     307
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "Functions maxDeposit(), maxMint(), maxWithdraw(), and maxRedeem() should never revert and return 0 instead. In the current system, they could revert because of stale or invalid oracle results",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "function _maxDeposit(address account) private view returns (uint256) {\n        (bool success, , ) = _checkCollHealth(false);\n\n        if (!success || paused()) return 0;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       304,
+       307
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "they could revert because of stale or invalid oracle results",
+     "status": "changed",
+     "file": "contracts/libraries/logic/QuoteLogic.sol",
+     "code_quote": "try oracle.getQuote(balances[i].balance, balances[i].addr) returns (uint256 amount_) {\n                amount += amount_;\n            } catch (bytes memory data) {\n                if (_revert) revert(string(data));\n\n                return (false, amount);\n            }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       27,
+       33
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/logic/QuoteLogic.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-019",
+   "title": "swap() Reverts if rewardBps Is Set to 100%",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/helpers/Constants.sol",
+   "code_quote": "    uint256 internal constant BPS_MAX_REWARD = 250;",
+   "audit_quote": "Function setReward() allows setting the portion of the swap that goes to the caller to up to 100%.",
+   "reason": "setReward() is capped at 250 bps, so the reward can never consume the whole swap proceeds.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     14,
+     14
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/helpers/Constants.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/libraries/helpers/Constants.sol",
+    "code_quote": "    uint256 internal constant BPS_MAX_REWARD = 250;",
+    "audit_quote": "Function setReward() allows setting the portion of the swap that goes to the caller to up to 100%.",
+    "reason": "setReward() is capped at 250 bps, so the reward can never consume the whole swap proceeds."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     14,
+     14
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/helpers/Constants.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "Function setReward() allows setting the portion of the swap that goes to the caller to up to 100%",
+     "status": "changed",
+     "file": "contracts/base/BaseSBold.sol",
+     "code_quote": "if (_rewardBps > Constants.BPS_MAX_REWARD) revert InvalidConfiguration();",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       109,
+       109
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/base/BaseSBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "if 100% of the swap proceeds go to the caller, no amount is left to be deposited to the Stability Pools. The SpLogic.provideToSP() function will be called with 0 as the asset parameter, causing a revert",
+     "status": "changed",
+     "file": "contracts/libraries/helpers/Constants.sol",
+     "code_quote": "uint256 internal constant BPS_MAX_REWARD = 250;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       14,
+       14
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/libraries/helpers/Constants.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-021",
+   "title": "Gas Optimizations",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "CHANGED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SwapLogic.sol",
+   "code_quote": "            for (uint256 j = 0; j < sps.length; j++) {\n                if (sps[j].sp == swapData[i].sp) {",
+   "audit_quote": "There are several spots where gas consumption can be improved.",
+   "reason": "Some items were addressed (storage packing of weight, calldata in the registry path outside scope), but the inner search loop in prepareSwap still has no break, matching the report's note that item 2 was not fully implemented.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     66,
+     67
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-027",
+   "title": "No Rebalancing Between Stability Pools",
+   "severity": "Note",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "    function rebalanceSPs(SPConfig[] calldata _sps, SwapData[] memory _swapData) external onlyOwner nonReentrant {",
+   "audit_quote": "The weights configured in sBold constructor are expected to define the capital allocation between the different pools, but they are only used when depositing BOLD in the stability pools during deposit() and mint(), and after swap().",
+   "reason": "rebalanceSPs() withdraws all assets from the current pools and re-deposits them according to the new weights, so allocation can be rebalanced.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     172,
+     172
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "    function rebalanceSPs(SPConfig[] calldata _sps, SwapData[] memory _swapData) external onlyOwner nonReentrant {",
+    "audit_quote": "The weights configured in sBold constructor are expected to define the capital allocation between the different pools, but they are only used when depositing BOLD in the stability pools during deposit() and mint(), and after swap().",
+    "reason": "rebalanceSPs() withdraws all assets from the current pools and re-deposits them according to the new weights, so allocation can be rebalanced."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     172,
+     172
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "over the lifetime of sBold this can lead to a significant discrepancy from the configured weights with no possibility of rebalancing",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "function rebalanceSPs(SPConfig[] calldata _sps, SwapData[] memory _swapData) external onlyOwner nonReentrant {",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       172,
+       172
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-023",
+   "title": "Unstated Owner Privileges",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "CHANGED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/base/BaseSBold.sol",
+   "code_quote": "if (_vault == asset() || _vault == address(this)) revert InvalidAddress();",
+   "reason": "The drain and griefing gadgets are blocked by setSwapAdapter/setVault checks and the reward/fee caps, but the owner's power to point setPriceOracle at an arbitrary oracle is unchanged (accepted owner trust).",
+   "audit_quote": "The owner can change the price oracles, such that the collateral pricing can be manipulated arbitrarily.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     86,
+     86
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/BaseSBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/base/BaseSBold.sol",
+    "code_quote": "        Common.revertZeroAddress(_swapAdapter);\n        if (_swapAdapter == asset()) revert InvalidAddress();",
+    "audit_quote": "The owner can drain sBold completely by setting swapAdapter == StabilityPool, so that _execute() can call withdrawFromSP() to withdraw all the BOLD from the stability pool, and then set swapAdapter == bold such that _execute() can call BOLD.approve(owner, uint256.max).",
+    "reason": "setSwapAdapter() rejects the BOLD token and every Stability Pool / collateral address, and setVault() rejects the asset and the vault itself, removing the drain and griefing gadgets the report listed."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     129,
+     130
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/BaseSBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The owner can drain sBold completely by setting swapAdapter == StabilityPool",
+     "status": "removed",
+     "file": "contracts/base/BaseSBold.sol",
+     "code_quote": "if (_swapAdapter == asset()) revert InvalidAddress();\n        for (uint256 i = 0; i < sps.length; i++) {\n            if (_swapAdapter == sps[i].sp || _swapAdapter == sps[i].coll) revert InvalidAddress();\n        }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       130,
+       133
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/base/BaseSBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "The owner can change the price oracles, such that the collateral pricing can be manipulated arbitrarily",
+     "status": "unchanged",
+     "file": "contracts/base/BaseSBold.sol",
+     "code_quote": "function setPriceOracle(address _priceOracle) external onlyOwner {\n        Common.revertZeroAddress(_priceOracle);\n\n        priceOracle = IPriceOracle(_priceOracle);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       74,
+       77
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/base/BaseSBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "The owner can block deposits and swaps by setting the fee receiver address to the contract's address",
+     "status": "removed",
+     "file": "contracts/base/BaseSBold.sol",
+     "code_quote": "if (_vault == asset() || _vault == address(this)) revert InvalidAddress();",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       86,
+       86
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/base/BaseSBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "The owner can block swaps: set the swapper reward to 100% and the swap fee to a non-zero value",
+     "status": "removed",
+     "file": "contracts/base/BaseSBold.sol",
+     "code_quote": "if (_rewardBps > Constants.BPS_MAX_REWARD) revert InvalidConfiguration();",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       109,
+       109
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/base/BaseSBold.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "The owner can block deposits, but allow swaps and withdrawals: set vault = bold and swapFeeBps = 0",
+     "status": "removed",
+     "file": "contracts/base/BaseSBold.sol",
+     "code_quote": "if (_vault == asset() || _vault == address(this)) revert InvalidAddress();",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       86,
+       86
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/base/BaseSBold.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-028",
+   "title": "Weights Cannot Be Modified Once Set",
+   "severity": "Note",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        // Sanitize\n        delete sps;\n        // Set new SPs.\n        _setSPs(_sps);",
+   "audit_quote": "Fixed weights for capital allocations are defined in sBold, which set the proportions with which the BOLD deposited in deposit() and mint(), or obtained through swap(), is deposited in the several stability pools.",
+   "reason": "rebalanceSPs() deletes the configured pools and re-sets them (including weights) from calldata, so the allocation is modifiable by the owner.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     191,
+     194
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/sBold.sol",
+    "code_quote": "        // Sanitize\n        delete sps;\n        // Set new SPs.\n        _setSPs(_sps);",
+    "audit_quote": "Fixed weights for capital allocations are defined in sBold, which set the proportions with which the BOLD deposited in deposit() and mint(), or obtained through swap(), is deposited in the several stability pools.",
+    "reason": "rebalanceSPs() deletes the configured pools and re-sets them (including weights) from calldata, so the allocation is modifiable by the owner."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     191,
+     194
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "sBold does not provide a way to change these proportions (fixed weights set at deployment)",
+     "status": "changed",
+     "file": "contracts/sBold.sol",
+     "code_quote": "// Sanitize\n        delete sps;\n        // Set new SPs.\n        _setSPs(_sps);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       191,
+       194
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/sBold.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-020",
+   "title": "Collateral Counted Twice if Collaterals Repeated",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SpLogic.sol",
+   "code_quote": "        uint256 collInternal = IERC20(_sp.coll).balanceOf(address(this));",
+   "audit_quote": "If BOLD is deployed with repeated collateral (WETH collateral present for 2 different branches, e.g. one with 110% LTV and one with 150% LTV), the collateral balance calculation double counts the balance of the collateral held in the contract.",
+   "reason": "_setSPs() only rejects duplicate pool addresses, and _getCollBalanceSP() adds the vault's whole collateral balance once per pool, so repeated collaterals are still double counted.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     115,
+     115
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-029",
+   "title": "Withdraw Fail Because Stability Pool Cannot Be Emptied",
+   "severity": "Low",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        if (maxWithdrawAssets > boldAmount) {\n            uint256 deadShareAmount = 10 ** decimals();\n\n            if (boldAmount < deadShareAmount) return 0;\n\n            return boldAmount - deadShareAmount;\n        }",
+   "audit_quote": "Withdraws from sBOLD that would leave a stability pool with less than 1 BOLD will revert because of this condition, which is not checked by the maxRedeem() and maxWithdraw() functions.",
+   "reason": "The max functions only reserve 1 BOLD in the vault's own balance; they do not check the Stability Pool's 1 BOLD minimum, so a withdrawal that would empty a pool still reverts.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     332,
+     338
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity",
+   "finding_id": "CS-SBOLD-030",
+   "title": "Profit Can Be Extracted Through Slippage Tolerance",
+   "severity": "Low",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SwapLogic.sol",
+   "code_quote": "            uint256 minOut = calcMinOut(swapData[i].collInBold, maxSlippage);",
+   "audit_quote": "Swapping is by default unpermissioned, and the caller of swap() is able to extract part of the value of the collateral because of the slippage tolerance (maxSlippage).",
+   "reason": "swap() is still permissionless and accepts anything above the oracle value minus maxSlippage (up to 500 bps), so the caller can still capture that spread.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     36,
+     36
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "dedaub",
+   "finding_id": "P1",
+   "title": "The protocol's operability relies on the market's BOLD liquidity",
+   "severity": "info",
+   "audit_status": "info",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        SpLogic.withdrawFromSP(sps, IERC20(asset()), decimals(), assets, true);",
+   "audit_quote": "If the vault\u2019s BOLD deposit has been entirely used in liquidations \u2014 and under extreme market conditions \u2014 there may not be sufficient on-chain BOLD liquidity to immediately convert all seized collateral back into BOLD.",
+   "reason": "Redemptions still pay out real BOLD pulled from the Stability Pools, so they still depend on BOLD liquidity being available.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     112,
+     112
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "dedaub",
+   "finding_id": "P2",
+   "title": "The protocol's inability to accurately price BOLD could have security consequences",
+   "severity": "info",
+   "audit_status": "info",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SwapLogic.sol",
+   "code_quote": "        // Get the amount received\n        uint256 amountOut = balance1 - balance0;\n        // Check if the amount received is equal or higher to the minimum\n        if (amountOut < _minOut) revert ISBold.InsufficientAmount(amountOut);",
+   "audit_quote": "However, in the event that the Pyth oracle used for the BOLD-USD price malfunctions and reports a deviation from the typical BOLD price even momentarily, anyone could force a bad swap on behalf of the vault and steal a significant portion of the available collateral.",
+   "reason": "The swap calldata is still unchecked and the only protection is the oracle-derived _minOut check on the observed BOLD balance delta.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     146,
+     149
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "dedaub",
+   "finding_id": "L1",
+   "title": "Race condition in oracle updates",
+   "severity": "LOW",
+   "audit_status": "acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        return (totalBold + 1).mulDiv(10 ** decimals(), totalSupply() + 10 ** _decimalsOffset(), rounding);",
+   "audit_quote": "This naturally makes the exchange rate of the shares sensitive to oracle updates and the following scenario could arise:",
+   "reason": "Share pricing still reads spot oracle quotes with no time-weighted averaging, so depositing just before a favorable oracle update remains possible.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     406,
+     406
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "dedaub",
+   "finding_id": "N1",
+   "title": "Owner is a trusted party",
+   "severity": "info",
+   "audit_status": "info",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SwapLogic.sol",
+   "code_quote": "        (bool success, bytes memory data) = _adapter.call(_swapData);",
+   "audit_quote": "Set an arbitrary swap adapter, allowing to use the following snippet as a gadget for arbitrary code execution",
+   "reason": "The owner can still replace the price oracle and the swap adapter (only BOLD, SPs and collateral addresses are excluded), and the adapter call remains an arbitrary external call.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     141,
+     141
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "dedaub",
+   "finding_id": "A1",
+   "title": "Code optimisations when checking for duplicate SPs",
+   "severity": "info",
+   "audit_status": "info",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/base/BaseSBold.sol",
+   "code_quote": "            for (uint256 j = 0; j < _sps.length; j++) {",
+   "audit_quote": "This can be optimised, reducing gas costs when _sps has no duplicates, by iterating only up to i instead of up to _sps.length (on line 186).",
+   "reason": "The duplicate check still iterates over the whole input array for every element.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     186,
+     186
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/BaseSBold.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "dedaub",
+   "finding_id": "A2",
+   "title": "Code optimisation in prepareSwap",
+   "severity": "info",
+   "audit_status": "info",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SwapLogic.sol",
+   "code_quote": "        for (uint256 i = 0; i < swapData.length; i++) {\n            for (uint256 j = 0; j < sps.length; j++) {",
+   "audit_quote": "In prepareSwap, for each swapData[i] the corresponding stability pool is discovered by looping over sps. Once the right pool is found the search can be terminated with a break statement, which continues iteration in the outer loop.",
+   "reason": "The inner loop still runs to completion after a match; no break was added.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     65,
+     66
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "dedaub",
+   "finding_id": "A3",
+   "title": "Counter-intuitive handling of dead shares",
+   "severity": "info",
+   "audit_status": "info",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "        uint256 assetsInternal = ERC20(bold).balanceOf(address(this));\n        uint256 deadShareAmount = 10 ** decimals();\n\n        if (assetsInternal > deadShareAmount) {",
+   "audit_quote": "The vault attempts to always maintain a 1e18 BOLD value corresponding to each of its shares. However, this is not strictly necessary, since even when the vault\u2019s BOLD deposits are depleted, the protocol still accounts for the value of all seized collateral.",
+   "reason": "The 1e18 dead-share reserve logic is unchanged in swap(), rebalanceSPs() and _maxWithdraw().",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     161,
+     164
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "dedaub",
+   "finding_id": "A4",
+   "title": "Compiler bugs",
+   "severity": "info",
+   "audit_status": "info",
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "pragma solidity ^0.8.0;",
+   "audit_quote": "The code is compiled with Solidity 0.8.24. Version 0.8.24, in particular, has no known bugs.",
+   "reason": "The deployed contract is still compiled with solc 0.8.24; the advisory records no known compiler bugs, so there is nothing to remediate.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     2,
+     2
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
+  }
+ ]
+}

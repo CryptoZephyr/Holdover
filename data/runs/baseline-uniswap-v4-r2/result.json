@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "cases": [
+   "uniswap-v4"
+  ],
+  "method": "BM25 top-8 x 40-line chunks"
+ },
+ "findings": [
+  {
+   "verdict": "STILL LIVE",
+   "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+   "file": "lib/v4-core/src/interfaces/IPoolManager.sol",
+   "code_quote": "    /// @notice Updates the pools lp fees for the a pool that has enabled dynamic lp fees.\n    /// @dev A swap fee totaling MAX_SWAP_FEE (100%) makes exact output swaps impossible since the input is entirely consumed by the fee\n    /// @param key The key of the pool to update dynamic LP fees for\n    /// @param newDynamicLPFee The new dynamic pool LP fee\n    function updateDynamicLPFee(PoolKey memory key, uint24 newDynamicLPFee) external;",
+   "reason": "The deployed IPoolManager declares updateDynamicLPFee with no accompanying event, and the only fee-update event in the deployed interfaces is ProtocolFeeUpdated (IProtocolFees, for protocol fees). No event for dynamic LP fee changes appears anywhere in the retrieved deployed source, so the flagged weakness survives.",
+   "finding_id": "Spearbit dynamic LP fee event",
+   "title": "Spearbit dynamic LP fee event",
+   "audit": "spearbit-core",
+   "audit_quote": "No event is emitted when the dynamic LP fee is updated in updateDynamicLPFee.",
+   "usage": {
+    "prompt_tokens": 3977,
+    "completion_tokens": 1261,
+    "total_tokens": 5238,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1034
+    }
+   },
+   "latency_s": 36.2,
+   "retrieved": [
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:1",
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:1",
+    "lib/v4-core/src/libraries/LPFeeLibrary.sol:1",
+    "lib/v4-core/src/libraries/LPFeeLibrary.sol:41",
+    "lib/v4-core/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol:1",
+    "lib/v4-core/src/interfaces/IPoolManager.sol:201",
+    "lib/v4-core/src/interfaces/IPoolManager.sol:201",
+    "lib/v4-core/src/PoolManager.sol:121"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     227,
+     231
+    ],
+    "address_ok": true,
+    "resolved_file": "lib/v4-core/src/interfaces/IPoolManager.sol",
+    "verified": false
+   }
+  },
+  {
+   "verdict": "STILL LIVE",
+   "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+   "file": "lib/v4-core/src/interfaces/IProtocolFees.sol",
+   "code_quote": "    /// @notice Emitted when the protocol fee controller address is updated in setProtocolFeeController.\n    event ProtocolFeeControllerUpdated(address indexed protocolFeeController);\n\n    /// @notice Emitted when the protocol fee is updated for a pool.\n    event ProtocolFeeUpdated(PoolId indexed id, uint24 protocolFee);\n...\n    function collectProtocolFees(address recipient, Currency currency, uint256 amount)\n        external\n        returns (uint256 amountCollected);",
+   "reason": "The deployed IProtocolFees interface declares only ProtocolFeeControllerUpdated and ProtocolFeeUpdated events; collectProtocolFees returns amountCollected but has no associated event declaration, so fee collection remains unlogged on-chain as flagged.",
+   "finding_id": "Spearbit collectProtocolFees event",
+   "title": "Spearbit collectProtocolFees event",
+   "audit": "spearbit-core",
+   "audit_quote": "collectProtocolFees does not emit an event when protocol fees are collected.",
+   "usage": {
+    "prompt_tokens": 3184,
+    "completion_tokens": 487,
+    "total_tokens": 3671,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 278
+    }
+   },
+   "latency_s": 17.0,
+   "retrieved": [
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:1",
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:1",
+    "lib/v4-core/src/PoolManager.sol:201",
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:41",
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:41",
+    "lib/permit2/src/interfaces/IAllowanceTransfer.sol:1",
+    "lib/v4-core/src/libraries/Pool.sol:361",
+    "lib/v4-core/src/types/Slot0.sol:1"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  }
+ ]
+}

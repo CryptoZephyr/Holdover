@@ -99,6 +99,22 @@ All runs are saved in `data/runs`. Pass 1 used low reasoning effort, except Unis
 - The first baseline attempt was cut by a connection reset and re-run.
 - On this case, the audit's own status labels would also have given the right answer for every item, so the score shows agreement with the audit, not a catch the audit missed.
 
+### Repeat run
+
+Savant's answers vary from run to run, so every protocol was run a second time with the same frozen method, labels and scorer, at the same reasoning effort as run 1. Both runs are reported. Neither is picked as the better one. Run 2 results are in `data/runs/*-r2` and `data/scores-r2.json`.
+
+| Set | Pass 1 (run 1 / run 2) | Pass 1 + holdover pass (run 1 / run 2) | Retrieval baseline (run 1 / run 2) |
+|---|---|---|---|
+| Tuned (4) | 3/4 · 3/4 | 4/4 · 4/4 | 2/4 · 2/4 |
+| Held-out (7) | 6/7 · 7/7 | 6/7 · 7/7 | 7/7 · 7/7 |
+| Cross-file (4) | 4/4 · 4/4 | 4/4 · 4/4 | 3/4 · 3/4 |
+| All 15 | 13/15 · 14/15 | 14/15 · 15/15 | 12/15 · 12/15 |
+
+- K3 CS-SBOLD-001 held in run 2. Pass 1 again said FIXED, and the holdover pass again said CHANGED with verified quotes. In run 2, its main code quote is the reentrancy guard (`sBold.sol` line 146), not the surviving balance check in `SwapLogic.sol`. The verdict is stable, but the evidence it picks varies.
+- The only label that flipped between runs is Morpho 3.5.6: CHANGED in run 1, FIXED (the label) in run 2.
+- Coverage varies too. Uniswap run 2 judged 165 findings, against 291 in run 1. That's the same input, so one run doesn't reliably list every finding in a large audit set.
+- Run 2 needed one automatic retry each for Morpho and Permit2 after connection resets.
+
 What this shows, plainly:
 - On the held-out set, the retrieval baseline did as well as or better than full context (7/7 against 6/7). These findings each sit in one place in the code, so the top-8 chunks hold the answer. Full context earned its keep only on the K3 case, where the fix (a guard in one file) and the surviving weakness (a check in another file) are far apart. With this little data, Holdover doesn't beat retrieval on accuracy in general.
 - What full context adds is coverage. One request lists and judges every finding in every audit (448 findings across four protocols), including findings nobody thought to ask about. The baseline only answers the questions you give it, one finding at a time.

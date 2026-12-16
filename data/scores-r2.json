@@ -1,0 +1,471 @@
+{
+ "tuned": {
+  "full": {
+   "correct": 4,
+   "total": 4,
+   "rows": [
+    {
+     "case": "k3-sbold",
+     "set": "tuned",
+     "finding": "CS-SBOLD-001",
+     "expected": "CHANGED",
+     "got": "CHANGED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "k3-sbold",
+     "set": "tuned",
+     "finding": "CS-SBOLD-013",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "uniswap-v4",
+     "set": "tuned",
+     "finding": "Spearbit dynamic LP fee event",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "uniswap-v4",
+     "set": "tuned",
+     "finding": "Spearbit collectProtocolFees event",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": false
+    }
+   ]
+  },
+  "pass1": {
+   "correct": 3,
+   "total": 4,
+   "rows": [
+    {
+     "case": "k3-sbold",
+     "set": "tuned",
+     "finding": "CS-SBOLD-001",
+     "expected": "CHANGED",
+     "got": "FIXED",
+     "correct": false,
+     "verified": true
+    },
+    {
+     "case": "k3-sbold",
+     "set": "tuned",
+     "finding": "CS-SBOLD-013",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "uniswap-v4",
+     "set": "tuned",
+     "finding": "Spearbit dynamic LP fee event",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "uniswap-v4",
+     "set": "tuned",
+     "finding": "Spearbit collectProtocolFees event",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": false
+    }
+   ]
+  },
+  "baseline": {
+   "correct": 2,
+   "total": 4,
+   "rows": [
+    {
+     "case": "k3-sbold",
+     "set": "tuned",
+     "finding": "CS-SBOLD-001",
+     "expected": "CHANGED",
+     "got": "STILL LIVE",
+     "correct": false,
+     "verified": true
+    },
+    {
+     "case": "k3-sbold",
+     "set": "tuned",
+     "finding": "CS-SBOLD-013",
+     "expected": "FIXED",
+     "got": "STILL LIVE",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "uniswap-v4",
+     "set": "tuned",
+     "finding": "Spearbit dynamic LP fee event",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": false
+    },
+    {
+     "case": "uniswap-v4",
+     "set": "tuned",
+     "finding": "Spearbit collectProtocolFees event",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": false
+    }
+   ]
+  }
+ },
+ "heldout": {
+  "full": {
+   "correct": 7,
+   "total": 7,
+   "rows": [
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.2.1",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.5.6",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.1.1",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.1.4",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": false
+    },
+    {
+     "case": "permit2",
+     "set": "heldout",
+     "finding": "5.1",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "permit2",
+     "set": "heldout",
+     "finding": "6.1",
+     "expected": "NOT IN DEPLOYED CODE",
+     "got": "NOT IN DEPLOYED CODE",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "permit2",
+     "set": "heldout",
+     "finding": "6.2",
+     "expected": "NOT IN DEPLOYED CODE",
+     "got": "NOT IN DEPLOYED CODE",
+     "correct": true,
+     "verified": true
+    }
+   ]
+  },
+  "pass1": {
+   "correct": 7,
+   "total": 7,
+   "rows": [
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.2.1",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.5.6",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.1.1",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.1.4",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": false
+    },
+    {
+     "case": "permit2",
+     "set": "heldout",
+     "finding": "5.1",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "permit2",
+     "set": "heldout",
+     "finding": "6.1",
+     "expected": "NOT IN DEPLOYED CODE",
+     "got": "NOT IN DEPLOYED CODE",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "permit2",
+     "set": "heldout",
+     "finding": "6.2",
+     "expected": "NOT IN DEPLOYED CODE",
+     "got": "NOT IN DEPLOYED CODE",
+     "correct": true,
+     "verified": true
+    }
+   ]
+  },
+  "baseline": {
+   "correct": 7,
+   "total": 7,
+   "rows": [
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.2.1",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": false
+    },
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.5.6",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": false
+    },
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.1.1",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "morpho-blue",
+     "set": "heldout",
+     "finding": "3.1.4",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": false
+    },
+    {
+     "case": "permit2",
+     "set": "heldout",
+     "finding": "5.1",
+     "expected": "STILL LIVE",
+     "got": "STILL LIVE",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "permit2",
+     "set": "heldout",
+     "finding": "6.1",
+     "expected": "NOT IN DEPLOYED CODE",
+     "got": "NOT IN DEPLOYED CODE",
+     "correct": true,
+     "verified": false
+    },
+    {
+     "case": "permit2",
+     "set": "heldout",
+     "finding": "6.2",
+     "expected": "NOT IN DEPLOYED CODE",
+     "got": "NOT IN DEPLOYED CODE",
+     "correct": true,
+     "verified": false
+    }
+   ]
+  },
+  "false_flips": {
+   "fixed_labels": 3,
+   "flipped": []
+  }
+ },
+ "heldout-crossfile": {
+  "full": {
+   "correct": 4,
+   "total": 4,
+   "rows": [
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-019",
+     "expected": "CHANGED",
+     "got": "CHANGED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-010",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-030",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-008",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    }
+   ]
+  },
+  "pass1": {
+   "correct": 4,
+   "total": 4,
+   "rows": [
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-019",
+     "expected": "CHANGED",
+     "got": "CHANGED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-010",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-030",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-008",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
+    }
+   ]
+  },
+  "baseline": {
+   "correct": 3,
+   "total": 4,
+   "rows": [
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-019",
+     "expected": "CHANGED",
+     "got": "CHANGED",
+     "correct": true,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-010",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-030",
+     "expected": "FIXED",
+     "got": "FIXED",
+     "correct": true,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-008",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    }
+   ]
+  }
+ }
+}

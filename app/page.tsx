@@ -95,6 +95,13 @@ export default function Page() {
         );
       })}
 
+      <h3>Repeat run</h3>
+      <p className="muted">
+        Every protocol was run twice with the same frozen method. Scores over all 15 labelled findings: Holdover (pass 1 + holdover pass) 14/15 in run 1
+        and 15/15 in run 2, pass 1 alone 13/15 and 14/15, retrieval baseline 12/15 both times. K3 CS-SBOLD-001 came back CHANGED in both runs.
+        Details are in the README.
+      </p>
+
       <div className="tabs">{runs.map(({ id, c }) => <a key={id} href={`#${id}`}>{c.name}</a>)}</div>
 
       {runs.map(({ id, c, run }) => {

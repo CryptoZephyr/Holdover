@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "cases": [
+   "permit2"
+  ],
+  "method": "BM25 top-8 x 40-line chunks"
+ },
+ "findings": [
+  {
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    /// @dev The packed allowance also holds a nonce, which will stay unchanged in approve\n    /// @dev Setting amount to type(uint160).max sets an unlimited approval\n    function approve(address token, address spender, uint160 amount, uint48 expiration) external;",
+   "reason": "The deployed interface exposes only an absolute approve(token, spender, amount, expiration) setter and no increaseAllowance/decreaseAllowance-style relative update. Since approve overwrites the current allowance, a spender can still consume the old allowance before the new approval is mined, so the ERC-20-style approval race remains.",
+   "finding_id": "5.1",
+   "title": "5.1",
+   "audit": "chainsecurity-permit2",
+   "audit_quote": "Since there is no direct way to increase and decrease allowance relative to its current value, the function AllowanceTransfer.approve() has a race condition similar to one of ERC-20 approvals.",
+   "usage": {
+    "prompt_tokens": 2774,
+    "completion_tokens": 761,
+    "total_tokens": 3535,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 581
+    }
+   },
+   "latency_s": 21.6,
+   "retrieved": [
+    "src/interfaces/IAllowanceTransfer.sol:81",
+    "src/interfaces/IAllowanceTransfer.sol:121",
+    "src/AllowanceTransfer.sol:81",
+    "src/Permit2.sol:1",
+    "src/interfaces/IAllowanceTransfer.sol:1",
+    "src/PermitErrors.sol:1",
+    "lib/solmate/src/tokens/ERC20.sol:81",
+    "src/AllowanceTransfer.sol:121"
+   ],
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     121,
+     123
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/Permit2.sol",
+   "code_quote": "contract Permit2 is SignatureTransfer, AllowanceTransfer {\n// Permit2 unifies the two contracts so users have maximal flexibility for their approval.\n}",
+   "reason": "The retrieved deployed Permit2 source contains no Permit2Lib and no permit2 or transferFrom2 functions. The deployed interfaces expose allowance-transfer amounts as uint160 and signature-transfer permission amounts as uint256, so the flagged uint256-to-uint160 cast is not present in this deployment.",
+   "finding_id": "6.1",
+   "title": "6.1",
+   "audit": "chainsecurity-permit2",
+   "audit_quote": "The functions permit2 and transferFrom2 of Permit2Lib both take uint256 amount as an argument; the uint256 amount will be cast to uint160 for the Permit2 call.",
+   "usage": {
+    "prompt_tokens": 3816,
+    "completion_tokens": 3329,
+    "total_tokens": 7145,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3183
+    }
+   },
+   "latency_s": 83.9,
+   "retrieved": [
+    "lib/solmate/src/utils/SafeTransferLib.sol:41",
+    "lib/solmate/src/utils/SafeTransferLib.sol:81",
+    "src/interfaces/ISignatureTransfer.sol:1",
+    "src/Permit2.sol:1",
+    "src/EIP712.sol:1",
+    "src/interfaces/IAllowanceTransfer.sol:1",
+    "lib/solmate/src/utils/SafeTransferLib.sol:1",
+    "src/interfaces/IAllowanceTransfer.sol:121"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/Permit2Lib.sol",
+   "code_quote": "",
+   "reason": "The retrieved deployed Permit2 source contains no Permit2Lib.permit2(). The domain-separator code shown in EIP712.sol uses an internal view call to DOMAIN_SEPARATOR(), not an external CALL, so the specific Permit2Lib CALL/reentrancy site is not present in this deployment.",
+   "finding_id": "6.2",
+   "title": "6.2",
+   "audit": "chainsecurity-permit2",
+   "audit_quote": "Permit2Lib.permit2() queries the domain separator with CALL, allowing the state to change in sub-calls as well as reentrancy.",
+   "usage": {
+    "prompt_tokens": 3292,
+    "completion_tokens": 8240,
+    "total_tokens": 11532,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8115
+    }
+   },
+   "latency_s": 211.3,
+   "retrieved": [
+    "src/EIP712.sol:1",
+    "src/Permit2.sol:1",
+    "lib/solmate/src/utils/SafeTransferLib.sol:41",
+    "lib/solmate/src/utils/SafeTransferLib.sol:81",
+    "lib/solmate/src/utils/SafeTransferLib.sol:1",
+    "src/interfaces/ISignatureTransfer.sol:41",
+    "lib/solmate/src/tokens/ERC20.sol:1",
+    "lib/solmate/src/utils/SafeTransferLib.sol:121"
+   ],
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  }
+ ]
+}

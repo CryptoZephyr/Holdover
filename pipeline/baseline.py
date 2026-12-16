@@ -43,11 +43,11 @@ def bm25(query, docs, k1=1.5, b=0.75):
     return sorted(range(len(docs)), key=lambda i: -scores[i])[:K]
 
 
-def main(case_id):
+def main(case_id, out_name=None):
     corpus = json.load(open(os.path.join(DATA, case_id, "corpus.json")))
     gts = [g for g in json.load(open(os.path.join(HERE, "ground_truth.json"))) if g["case"] == case_id]
     ch = chunks(corpus)
-    out_dir = os.path.join(DATA, "runs", f"baseline-{case_id}"); os.makedirs(out_dir, exist_ok=True)
+    out_dir = os.path.join(DATA, "runs", out_name or f"baseline-{case_id}"); os.makedirs(out_dir, exist_ok=True)
     findings = []
     for n, g in enumerate(gts):
         top = [ch[i] for i in bm25(g["query"], ch)]
@@ -67,4 +67,4 @@ def main(case_id):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
