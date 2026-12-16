@@ -1,0 +1,5607 @@
+{
+ "meta": {
+  "usage": {
+   "prompt_tokens": 45123,
+   "completion_tokens": 33638,
+   "total_tokens": 78761,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 21939
+   }
+  },
+  "latency_s": 990.8,
+  "first_content_s": 592.8,
+  "model": "subq-savant-1.4",
+  "effort": "low",
+  "events": 33639,
+  "timeline": [
+   [
+    4.3,
+    100,
+    0
+   ],
+   [
+    6.7,
+    200,
+    0
+   ],
+   [
+    9.0,
+    300,
+    0
+   ],
+   [
+    12.0,
+    400,
+    0
+   ],
+   [
+    14.8,
+    500,
+    0
+   ],
+   [
+    17.9,
+    600,
+    0
+   ],
+   [
+    20.4,
+    700,
+    0
+   ],
+   [
+    23.6,
+    800,
+    0
+   ],
+   [
+    26.2,
+    900,
+    0
+   ],
+   [
+    28.5,
+    1000,
+    0
+   ],
+   [
+    31.0,
+    1100,
+    0
+   ],
+   [
+    33.2,
+    1200,
+    0
+   ],
+   [
+    35.6,
+    1300,
+    0
+   ],
+   [
+    38.2,
+    1400,
+    0
+   ],
+   [
+    40.8,
+    1500,
+    0
+   ],
+   [
+    43.6,
+    1600,
+    0
+   ],
+   [
+    45.8,
+    1700,
+    0
+   ],
+   [
+    48.1,
+    1800,
+    0
+   ],
+   [
+    51.1,
+    1900,
+    0
+   ],
+   [
+    55.4,
+    2000,
+    0
+   ],
+   [
+    57.8,
+    2100,
+    0
+   ],
+   [
+    61.1,
+    2200,
+    0
+   ],
+   [
+    63.9,
+    2300,
+    0
+   ],
+   [
+    67.3,
+    2400,
+    0
+   ],
+   [
+    70.0,
+    2500,
+    0
+   ],
+   [
+    72.9,
+    2600,
+    0
+   ],
+   [
+    75.4,
+    2700,
+    0
+   ],
+   [
+    79.0,
+    2800,
+    0
+   ],
+   [
+    81.1,
+    2900,
+    0
+   ],
+   [
+    86.8,
+    3000,
+    0
+   ],
+   [
+    89.4,
+    3100,
+    0
+   ],
+   [
+    92.1,
+    3200,
+    0
+   ],
+   [
+    94.8,
+    3300,
+    0
+   ],
+   [
+    97.5,
+    3400,
+    0
+   ],
+   [
+    99.8,
+    3500,
+    0
+   ],
+   [
+    102.1,
+    3600,
+    0
+   ],
+   [
+    105.3,
+    3700,
+    0
+   ],
+   [
+    108.7,
+    3800,
+    0
+   ],
+   [
+    111.7,
+    3900,
+    0
+   ],
+   [
+    114.7,
+    4000,
+    0
+   ],
+   [
+    117.0,
+    4100,
+    0
+   ],
+   [
+    120.9,
+    4200,
+    0
+   ],
+   [
+    124.4,
+    4300,
+    0
+   ],
+   [
+    126.6,
+    4400,
+    0
+   ],
+   [
+    129.4,
+    4500,
+    0
+   ],
+   [
+    132.3,
+    4600,
+    0
+   ],
+   [
+    134.7,
+    4700,
+    0
+   ],
+   [
+    137.4,
+    4800,
+    0
+   ],
+   [
+    141.3,
+    4900,
+    0
+   ],
+   [
+    143.3,
+    5000,
+    0
+   ],
+   [
+    145.7,
+    5100,
+    0
+   ],
+   [
+    148.4,
+    5200,
+    0
+   ],
+   [
+    150.8,
+    5300,
+    0
+   ],
+   [
+    153.5,
+    5400,
+    0
+   ],
+   [
+    155.8,
+    5500,
+    0
+   ],
+   [
+    158.4,
+    5600,
+    0
+   ],
+   [
+    160.7,
+    5700,
+    0
+   ],
+   [
+    163.5,
+    5800,
+    0
+   ],
+   [
+    166.2,
+    5900,
+    0
+   ],
+   [
+    168.8,
+    6000,
+    0
+   ],
+   [
+    171.1,
+    6100,
+    0
+   ],
+   [
+    173.9,
+    6200,
+    0
+   ],
+   [
+    176.3,
+    6300,
+    0
+   ],
+   [
+    178.8,
+    6400,
+    0
+   ],
+   [
+    181.7,
+    6500,
+    0
+   ],
+   [
+    186.5,
+    6600,
+    0
+   ],
+   [
+    189.4,
+    6700,
+    0
+   ],
+   [
+    192.2,
+    6800,
+    0
+   ],
+   [
+    194.4,
+    6900,
+    0
+   ],
+   [
+    197.5,
+    7000,
+    0
+   ],
+   [
+    200.6,
+    7100,
+    0
+   ],
+   [
+    203.7,
+    7200,
+    0
+   ],
+   [
+    207.4,
+    7300,
+    0
+   ],
+   [
+    209.7,
+    7400,
+    0
+   ],
+   [
+    213.2,
+    7500,
+    0
+   ],
+   [
+    215.7,
+    7600,
+    0
+   ],
+   [
+    218.3,
+    7700,
+    0
+   ],
+   [
+    221.3,
+    7800,
+    0
+   ],
+   [
+    224.2,
+    7900,
+    0
+   ],
+   [
+    227.9,
+    8000,
+    0
+   ],
+   [
+    231.1,
+    8100,
+    0
+   ],
+   [
+    234.2,
+    8200,
+    0
+   ],
+   [
+    237.0,
+    8300,
+    0
+   ],
+   [
+    239.9,
+    8400,
+    0
+   ],
+   [
+    242.2,
+    8500,
+    0
+   ],
+   [
+    245.0,
+    8600,
+    0
+   ],
+   [
+    247.3,
+    8700,
+    0
+   ],
+   [
+    249.6,
+    8800,
+    0
+   ],
+   [
+    252.3,
+    8900,
+    0
+   ],
+   [
+    255.1,
+    9000,
+    0
+   ],
+   [
+    257.5,
+    9100,
+    0
+   ],
+   [
+    259.9,
+    9200,
+    0
+   ],
+   [
+    262.4,
+    9300,
+    0
+   ],
+   [
+    265.1,
+    9400,
+    0
+   ],
+   [
+    268.5,
+    9500,
+    0
+   ],
+   [
+    270.9,
+    9600,
+    0
+   ],
+   [
+    273.5,
+    9700,
+    0
+   ],
+   [
+    277.1,
+    9800,
+    0
+   ],
+   [
+    279.4,
+    9900,
+    0
+   ],
+   [
+    283.3,
+    10000,
+    0
+   ],
+   [
+    285.5,
+    10100,
+    0
+   ],
+   [
+    289.2,
+    10200,
+    0
+   ],
+   [
+    292.1,
+    10300,
+    0
+   ],
+   [
+    295.2,
+    10400,
+    0
+   ],
+   [
+    297.6,
+    10500,
+    0
+   ],
+   [
+    300.7,
+    10600,
+    0
+   ],
+   [
+    303.3,
+    10700,
+    0
+   ],
+   [
+    306.2,
+    10800,
+    0
+   ],
+   [
+    309.0,
+    10900,
+    0
+   ],
+   [
+    311.4,
+    11000,
+    0
+   ],
+   [
+    313.9,
+    11100,
+    0
+   ],
+   [
+    316.6,
+    11200,
+    0
+   ],
+   [
+    319.0,
+    11300,
+    0
+   ],
+   [
+    322.3,
+    11400,
+    0
+   ],
+   [
+    324.8,
+    11500,
+    0
+   ],
+   [
+    328.2,
+    11600,
+    0
+   ],
+   [
+    330.5,
+    11700,
+    0
+   ],
+   [
+    332.7,
+    11800,
+    0
+   ],
+   [
+    334.9,
+    11900,
+    0
+   ],
+   [
+    337.0,
+    12000,
+    0
+   ],
+   [
+    339.0,
+    12100,
+    0
+   ],
+   [
+    341.1,
+    12200,
+    0
+   ],
+   [
+    343.1,
+    12300,
+    0
+   ],
+   [
+    345.1,
+    12400,
+    0
+   ],
+   [
+    347.5,
+    12500,
+    0
+   ],
+   [
+    349.7,
+    12600,
+    0
+   ],
+   [
+    352.0,
+    12700,
+    0
+   ],
+   [
+    354.7,
+    12800,
+    0
+   ],
+   [
+    356.8,
+    12900,
+    0
+   ],
+   [
+    358.8,
+    13000,
+    0
+   ],
+   [
+    361.4,
+    13100,
+    0
+   ],
+   [
+    363.6,
+    13200,
+    0
+   ],
+   [
+    365.7,
+    13300,
+    0
+   ],
+   [
+    367.8,
+    13400,
+    0
+   ],
+   [
+    369.8,
+    13500,
+    0
+   ],
+   [
+    372.4,
+    13600,
+    0
+   ],
+   [
+    375.8,
+    13700,
+    0
+   ],
+   [
+    379.3,
+    13800,
+    0
+   ],
+   [
+    381.5,
+    13900,
+    0
+   ],
+   [
+    383.8,
+    14000,
+    0
+   ],
+   [
+    386.1,
+    14100,
+    0
+   ],
+   [
+    388.3,
+    14200,
+    0
+   ],
+   [
+    390.4,
+    14300,
+    0
+   ],
+   [
+    393.9,
+    14400,
+    0
+   ],
+   [
+    396.1,
+    14500,
+    0
+   ],
+   [
+    398.6,
+    14600,
+    0
+   ],
+   [
+    401.0,
+    14700,
+    0
+   ],
+   [
+    403.0,
+    14800,
+    0
+   ],
+   [
+    405.3,
+    14900,
+    0
+   ],
+   [
+    407.8,
+    15000,
+    0
+   ],
+   [
+    410.5,
+    15100,
+    0
+   ],
+   [
+    413.4,
+    15200,
+    0
+   ],
+   [
+    415.5,
+    15300,
+    0
+   ],
+   [
+    418.2,
+    15400,
+    0
+   ],
+   [
+    421.5,
+    15500,
+    0
+   ],
+   [
+    423.6,
+    15600,
+    0
+   ],
+   [
+    426.5,
+    15700,
+    0
+   ],
+   [
+    428.6,
+    15800,
+    0
+   ],
+   [
+    430.6,
+    15900,
+    0
+   ],
+   [
+    433.9,
+    16000,
+    0
+   ],
+   [
+    436.8,
+    16100,
+    0
+   ],
+   [
+    439.1,
+    16200,
+    0
+   ],
+   [
+    442.4,
+    16300,
+    0
+   ],
+   [
+    445.5,
+    16400,
+    0
+   ],
+   [
+    448.1,
+    16500,
+    0
+   ],
+   [
+    450.3,
+    16600,
+    0
+   ],
+   [
+    452.7,
+    16700,
+    0
+   ],
+   [
+    454.8,
+    16800,
+    0
+   ],
+   [
+    458.2,
+    16900,
+    0
+   ],
+   [
+    460.2,
+    17000,
+    0
+   ],
+   [
+    462.5,
+    17100,
+    0
+   ],
+   [
+    464.9,
+    17200,
+    0
+   ],
+   [
+    467.0,
+    17300,
+    0
+   ],
+   [
+    469.0,
+    17400,
+    0
+   ],
+   [
+    471.2,
+    17500,
+    0
+   ],
+   [
+    473.5,
+    17600,
+    0
+   ],
+   [
+    475.6,
+    17700,
+    0
+   ],
+   [
+    478.9,
+    17800,
+    0
+   ],
+   [
+    481.2,
+    17900,
+    0
+   ],
+   [
+    484.6,
+    18000,
+    0
+   ],
+   [
+    486.9,
+    18100,
+    0
+   ],
+   [
+    490.0,
+    18200,
+    0
+   ],
+   [
+    492.3,
+    18300,
+    0
+   ],
+   [
+    494.8,
+    18400,
+    0
+   ],
+   [
+    499.2,
+    18500,
+    0
+   ],
+   [
+    501.5,
+    18600,
+    0
+   ],
+   [
+    503.5,
+    18700,
+    0
+   ],
+   [
+    505.7,
+    18800,
+    0
+   ],
+   [
+    507.7,
+    18900,
+    0
+   ],
+   [
+    511.0,
+    19000,
+    0
+   ],
+   [
+    512.9,
+    19100,
+    0
+   ],
+   [
+    516.9,
+    19200,
+    0
+   ],
+   [
+    519.5,
+    19300,
+    0
+   ],
+   [
+    521.5,
+    19400,
+    0
+   ],
+   [
+    523.9,
+    19500,
+    0
+   ],
+   [
+    525.8,
+    19600,
+    0
+   ],
+   [
+    528.3,
+    19700,
+    0
+   ],
+   [
+    531.2,
+    19800,
+    0
+   ],
+   [
+    533.3,
+    19900,
+    0
+   ],
+   [
+    535.3,
+    20000,
+    0
+   ],
+   [
+    537.4,
+    20100,
+    0
+   ],
+   [
+    539.4,
+    20200,
+    0
+   ],
+   [
+    542.0,
+    20300,
+    0
+   ],
+   [
+    544.3,
+    20400,
+    0
+   ],
+   [
+    547.0,
+    20500,
+    0
+   ],
+   [
+    549.3,
+    20600,
+    0
+   ],
+   [
+    551.8,
+    20700,
+    0
+   ],
+   [
+    554.0,
+    20800,
+    0
+   ],
+   [
+    557.3,
+    20900,
+    0
+   ],
+   [
+    561.2,
+    21000,
+    0
+   ],
+   [
+    563.8,
+    21100,
+    0
+   ],
+   [
+    569.1,
+    21200,
+    0
+   ],
+   [
+    571.6,
+    21300,
+    0
+   ],
+   [
+    574.6,
+    21400,
+    0
+   ],
+   [
+    578.4,
+    21500,
+    0
+   ],
+   [
+    581.2,
+    21600,
+    0
+   ],
+   [
+    584.1,
+    21700,
+    0
+   ],
+   [
+    586.9,
+    21800,
+    0
+   ],
+   [
+    591.4,
+    21900,
+    0
+   ],
+   [
+    593.7,
+    22000,
+    188
+   ],
+   [
+    596.0,
+    22100,
+    542
+   ],
+   [
+    600.0,
+    22200,
+    869
+   ],
+   [
+    602.5,
+    22300,
+    1304
+   ],
+   [
+    605.0,
+    22400,
+    1654
+   ],
+   [
+    610.0,
+    22500,
+    2085
+   ],
+   [
+    613.0,
+    22600,
+    2403
+   ],
+   [
+    616.5,
+    22700,
+    2836
+   ],
+   [
+    619.9,
+    22800,
+    3141
+   ],
+   [
+    622.4,
+    22900,
+    3517
+   ],
+   [
+    626.8,
+    23000,
+    3862
+   ],
+   [
+    629.6,
+    23100,
+    4166
+   ],
+   [
+    633.9,
+    23200,
+    4527
+   ],
+   [
+    635.9,
+    23300,
+    4829
+   ],
+   [
+    639.5,
+    23400,
+    5181
+   ],
+   [
+    642.9,
+    23500,
+    5533
+   ],
+   [
+    645.3,
+    23600,
+    5870
+   ],
+   [
+    647.7,
+    23700,
+    6254
+   ],
+   [
+    651.4,
+    23800,
+    6587
+   ],
+   [
+    654.1,
+    23900,
+    7022
+   ],
+   [
+    658.1,
+    24000,
+    7350
+   ],
+   [
+    661.8,
+    24100,
+    7793
+   ],
+   [
+    663.9,
+    24200,
+    8126
+   ],
+   [
+    667.2,
+    24300,
+    8518
+   ],
+   [
+    670.8,
+    24400,
+    8830
+   ],
+   [
+    674.6,
+    24500,
+    9249
+   ],
+   [
+    677.5,
+    24600,
+    9589
+   ],
+   [
+    680.8,
+    24700,
+    9912
+   ],
+   [
+    683.6,
+    24800,
+    10289
+   ],
+   [
+    686.2,
+    24900,
+    10706
+   ],
+   [
+    689.2,
+    25000,
+    11007
+   ],
+   [
+    691.9,
+    25100,
+    11356
+   ],
+   [
+    695.7,
+    25200,
+    11760
+   ],
+   [
+    697.9,
+    25300,
+    12121
+   ],
+   [
+    700.7,
+    25400,
+    12463
+   ],
+   [
+    703.7,
+    25500,
+    12841
+   ],
+   [
+    706.6,
+    25600,
+    13172
+   ],
+   [
+    709.6,
+    25700,
+    13479
+   ],
+   [
+    712.8,
+    25800,
+    13912
+   ],
+   [
+    715.3,
+    25900,
+    14244
+   ],
+   [
+    717.9,
+    26000,
+    14606
+   ],
+   [
+    720.4,
+    26100,
+    14952
+   ],
+   [
+    723.6,
+    26200,
+    15267
+   ],
+   [
+    726.5,
+    26300,
+    15603
+   ],
+   [
+    730.3,
+    26400,
+    15971
+   ],
+   [
+    734.2,
+    26500,
+    16386
+   ],
+   [
+    737.1,
+    26600,
+    16739
+   ],
+   [
+    739.5,
+    26700,
+    17052
+   ],
+   [
+    743.6,
+    26800,
+    17415
+   ],
+   [
+    747.5,
+    26900,
+    17741
+   ],
+   [
+    751.0,
+    27000,
+    18127
+   ],
+   [
+    753.6,
+    27100,
+    18482
+   ],
+   [
+    756.7,
+    27200,
+    18895
+   ],
+   [
+    758.9,
+    27300,
+    19256
+   ],
+   [
+    763.6,
+    27400,
+    19687
+   ],
+   [
+    767.4,
+    27500,
+    19990
+   ],
+   [
+    773.9,
+    27600,
+    20328
+   ],
+   [
+    777.9,
+    27700,
+    20663
+   ],
+   [
+    782.0,
+    27800,
+    21094
+   ],
+   [
+    785.0,
+    27900,
+    21423
+   ],
+   [
+    789.0,
+    28000,
+    21839
+   ],
+   [
+    792.4,
+    28100,
+    22171
+   ],
+   [
+    796.1,
+    28200,
+    22630
+   ],
+   [
+    799.0,
+    28300,
+    22926
+   ],
+   [
+    801.8,
+    28400,
+    23383
+   ],
+   [
+    806.0,
+    28500,
+    23760
+   ],
+   [
+    811.0,
+    28600,
+    24154
+   ],
+   [
+    813.9,
+    28700,
+    24587
+   ],
+   [
+    817.7,
+    28800,
+    24898
+   ],
+   [
+    821.3,
+    28900,
+    25264
+   ],
+   [
+    825.3,
+    29000,
+    25668
+   ],
+   [
+    828.9,
+    29100,
+    26083
+   ],
+   [
+    833.5,
+    29200,
+    26503
+   ],
+   [
+    837.2,
+    29300,
+    26856
+   ],
+   [
+    840.8,
+    29400,
+    27329
+   ],
+   [
+    845.2,
+    29500,
+    27665
+   ],
+   [
+    850.8,
+    29600,
+    28151
+   ],
+   [
+    855.4,
+    29700,
+    28476
+   ],
+   [
+    858.6,
+    29800,
+    28984
+   ],
+   [
+    862.0,
+    29900,
+    29338
+   ],
+   [
+    867.5,
+    30000,
+    29778
+   ],
+   [
+    871.9,
+    30100,
+    30208
+   ],
+   [
+    874.9,
+    30200,
+    30584
+   ],
+   [
+    878.4,
+    30300,
+    30915
+   ],
+   [
+    882.9,
+    30400,
+    31326
+   ],
+   [
+    886.2,
+    30500,
+    31637
+   ],
+   [
+    889.6,
+    30600,
+    32038
+   ],
+   [
+    892.9,
+    30700,
+    32380
+   ],
+   [
+    896.6,
+    30800,
+    32741
+   ],
+   [
+    900.1,
+    30900,
+    33118
+   ],
+   [
+    904.3,
+    31000,
+    33462
+   ],
+   [
+    907.9,
+    31100,
+    33838
+   ],
+   [
+    911.4,
+    31200,
+    34205
+   ],
+   [
+    914.0,
+    31300,
+    34589
+   ],
+   [
+    916.8,
+    31400,
+    35050
+   ],
+   [
+    921.0,
+    31500,
+    35405
+   ],
+   [
+    924.6,
+    31600,
+    35727
+   ],
+   [
+    927.4,
+    31700,
+    36145
+   ],
+   [
+    930.0,
+    31800,
+    36497
+   ],
+   [
+    933.2,
+    31900,
+    36932
+   ],
+   [
+    936.7,
+    32000,
+    37292
+   ],
+   [
+    940.6,
+    32100,
+    37640
+   ],
+   [
+    944.7,
+    32200,
+    38096
+   ],
+   [
+    947.2,
+    32300,
+    38413
+   ],
+   [
+    950.3,
+    32400,
+    38808
+   ],
+   [
+    953.4,
+    32500,
+    39174
+   ],
+   [
+    956.4,
+    32600,
+    39604
+   ],
+   [
+    959.2,
+    32700,
+    40053
+   ],
+   [
+    962.7,
+    32800,
+    40395
+   ],
+   [
+    967.1,
+    32900,
+    40750
+   ],
+   [
+    970.1,
+    33000,
+    41115
+   ],
+   [
+    973.0,
+    33100,
+    41454
+   ],
+   [
+    975.7,
+    33200,
+    41900
+   ],
+   [
+    978.6,
+    33300,
+    42221
+   ],
+   [
+    981.2,
+    33400,
+    42621
+   ],
+   [
+    984.7,
+    33500,
+    43009
+   ],
+   [
+    987.6,
+    33600,
+    43382
+   ]
+  ],
+  "cases": [
+   "permit2"
+  ],
+  "prompt_chars": 132524,
+  "findings": 65,
+  "verified": 50,
+  "run_at": "2026-12-16T19:45:03Z",
+  "pass2": {
+   "usage": {
+    "prompt_tokens": 45941,
+    "completion_tokens": 20326,
+    "total_tokens": 66267,
+    "prompt_tokens_details": {
+     "cached_tokens": 44672
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 12694
+    }
+   },
+   "latency_s": 602.8,
+   "first_content_s": 383.5,
+   "effort": "low",
+   "events": 20327,
+   "timeline": [
+    [
+     3.7,
+     100,
+     0
+    ],
+    [
+     7.0,
+     200,
+     0
+    ],
+    [
+     9.5,
+     300,
+     0
+    ],
+    [
+     12.0,
+     400,
+     0
+    ],
+    [
+     14.5,
+     500,
+     0
+    ],
+    [
+     17.1,
+     600,
+     0
+    ],
+    [
+     20.1,
+     700,
+     0
+    ],
+    [
+     24.7,
+     800,
+     0
+    ],
+    [
+     27.2,
+     900,
+     0
+    ],
+    [
+     29.8,
+     1000,
+     0
+    ],
+    [
+     32.6,
+     1100,
+     0
+    ],
+    [
+     36.7,
+     1200,
+     0
+    ],
+    [
+     39.3,
+     1300,
+     0
+    ],
+    [
+     41.9,
+     1400,
+     0
+    ],
+    [
+     44.2,
+     1500,
+     0
+    ],
+    [
+     48.3,
+     1600,
+     0
+    ],
+    [
+     51.0,
+     1700,
+     0
+    ],
+    [
+     54.0,
+     1800,
+     0
+    ],
+    [
+     56.8,
+     1900,
+     0
+    ],
+    [
+     59.3,
+     2000,
+     0
+    ],
+    [
+     62.0,
+     2100,
+     0
+    ],
+    [
+     64.6,
+     2200,
+     0
+    ],
+    [
+     67.8,
+     2300,
+     0
+    ],
+    [
+     70.6,
+     2400,
+     0
+    ],
+    [
+     73.1,
+     2500,
+     0
+    ],
+    [
+     76.1,
+     2600,
+     0
+    ],
+    [
+     79.1,
+     2700,
+     0
+    ],
+    [
+     82.0,
+     2800,
+     0
+    ],
+    [
+     85.0,
+     2900,
+     0
+    ],
+    [
+     88.6,
+     3000,
+     0
+    ],
+    [
+     91.9,
+     3100,
+     0
+    ],
+    [
+     94.5,
+     3200,
+     0
+    ],
+    [
+     97.2,
+     3300,
+     0
+    ],
+    [
+     100.2,
+     3400,
+     0
+    ],
+    [
+     103.1,
+     3500,
+     0
+    ],
+    [
+     105.7,
+     3600,
+     0
+    ],
+    [
+     108.4,
+     3700,
+     0
+    ],
+    [
+     111.8,
+     3800,
+     0
+    ],
+    [
+     114.2,
+     3900,
+     0
+    ],
+    [
+     116.6,
+     4000,
+     0
+    ],
+    [
+     119.7,
+     4100,
+     0
+    ],
+    [
+     122.9,
+     4200,
+     0
+    ],
+    [
+     126.9,
+     4300,
+     0
+    ],
+    [
+     129.8,
+     4400,
+     0
+    ],
+    [
+     133.9,
+     4500,
+     0
+    ],
+    [
+     138.0,
+     4600,
+     0
+    ],
+    [
+     140.5,
+     4700,
+     0
+    ],
+    [
+     144.0,
+     4800,
+     0
+    ],
+    [
+     147.2,
+     4900,
+     0
+    ],
+    [
+     150.5,
+     5000,
+     0
+    ],
+    [
+     153.1,
+     5100,
+     0
+    ],
+    [
+     155.6,
+     5200,
+     0
+    ],
+    [
+     158.5,
+     5300,
+     0
+    ],
+    [
+     161.1,
+     5400,
+     0
+    ],
+    [
+     164.2,
+     5500,
+     0
+    ],
+    [
+     167.3,
+     5600,
+     0
+    ],
+    [
+     170.3,
+     5700,
+     0
+    ],
+    [
+     173.4,
+     5800,
+     0
+    ],
+    [
+     176.0,
+     5900,
+     0
+    ],
+    [
+     178.7,
+     6000,
+     0
+    ],
+    [
+     181.8,
+     6100,
+     0
+    ],
+    [
+     184.3,
+     6200,
+     0
+    ],
+    [
+     187.3,
+     6300,
+     0
+    ],
+    [
+     191.7,
+     6400,
+     0
+    ],
+    [
+     193.8,
+     6500,
+     0
+    ],
+    [
+     197.0,
+     6600,
+     0
+    ],
+    [
+     199.4,
+     6700,
+     0
+    ],
+    [
+     202.1,
+     6800,
+     0
+    ],
+    [
+     205.5,
+     6900,
+     0
+    ],
+    [
+     208.4,
+     7000,
+     0
+    ],
+    [
+     211.1,
+     7100,
+     0
+    ],
+    [
+     214.5,
+     7200,
+     0
+    ],
+    [
+     217.0,
+     7300,
+     0
+    ],
+    [
+     219.5,
+     7400,
+     0
+    ],
+    [
+     222.1,
+     7500,
+     0
+    ],
+    [
+     224.8,
+     7600,
+     0
+    ],
+    [
+     228.5,
+     7700,
+     0
+    ],
+    [
+     231.2,
+     7800,
+     0
+    ],
+    [
+     234.0,
+     7900,
+     0
+    ],
+    [
+     237.5,
+     8000,
+     0
+    ],
+    [
+     240.5,
+     8100,
+     0
+    ],
+    [
+     243.6,
+     8200,
+     0
+    ],
+    [
+     247.9,
+     8300,
+     0
+    ],
+    [
+     250.7,
+     8400,
+     0
+    ],
+    [
+     255.3,
+     8500,
+     0
+    ],
+    [
+     258.4,
+     8600,
+     0
+    ],
+    [
+     263.0,
+     8700,
+     0
+    ],
+    [
+     265.9,
+     8800,
+     0
+    ],
+    [
+     268.5,
+     8900,
+     0
+    ],
+    [
+     273.6,
+     9000,
+     0
+    ],
+    [
+     276.2,
+     9100,
+     0
+    ],
+    [
+     279.2,
+     9200,
+     0
+    ],
+    [
+     283.3,
+     9300,
+     0
+    ],
+    [
+     287.1,
+     9400,
+     0
+    ],
+    [
+     289.8,
+     9500,
+     0
+    ],
+    [
+     292.9,
+     9600,
+     0
+    ],
+    [
+     296.4,
+     9700,
+     0
+    ],
+    [
+     299.5,
+     9800,
+     0
+    ],
+    [
+     302.1,
+     9900,
+     0
+    ],
+    [
+     305.8,
+     10000,
+     0
+    ],
+    [
+     310.3,
+     10100,
+     0
+    ],
+    [
+     313.5,
+     10200,
+     0
+    ],
+    [
+     316.1,
+     10300,
+     0
+    ],
+    [
+     319.3,
+     10400,
+     0
+    ],
+    [
+     322.1,
+     10500,
+     0
+    ],
+    [
+     325.5,
+     10600,
+     0
+    ],
+    [
+     329.6,
+     10700,
+     0
+    ],
+    [
+     332.2,
+     10800,
+     0
+    ],
+    [
+     334.8,
+     10900,
+     0
+    ],
+    [
+     337.7,
+     11000,
+     0
+    ],
+    [
+     340.5,
+     11100,
+     0
+    ],
+    [
+     342.9,
+     11200,
+     0
+    ],
+    [
+     346.4,
+     11300,
+     0
+    ],
+    [
+     349.2,
+     11400,
+     0
+    ],
+    [
+     351.4,
+     11500,
+     0
+    ],
+    [
+     354.1,
+     11600,
+     0
+    ],
+    [
+     356.3,
+     11700,
+     0
+    ],
+    [
+     358.8,
+     11800,
+     0
+    ],
+    [
+     361.2,
+     11900,
+     0
+    ],
+    [
+     364.7,
+     12000,
+     0
+    ],
+    [
+     367.3,
+     12100,
+     0
+    ],
+    [
+     370.3,
+     12200,
+     0
+    ],
+    [
+     372.7,
+     12300,
+     0
+    ],
+    [
+     375.0,
+     12400,
+     0
+    ],
+    [
+     377.5,
+     12500,
+     0
+    ],
+    [
+     380.1,
+     12600,
+     0
+    ],
+    [
+     383.5,
+     12700,
+     15
+    ],
+    [
+     386.5,
+     12800,
+     375
+    ],
+    [
+     388.9,
+     12900,
+     763
+    ],
+    [
+     392.2,
+     13000,
+     1128
+    ],
+    [
+     394.5,
+     13100,
+     1484
+    ],
+    [
+     397.3,
+     13200,
+     1883
+    ],
+    [
+     400.0,
+     13300,
+     2202
+    ],
+    [
+     402.9,
+     13400,
+     2625
+    ],
+    [
+     405.6,
+     13500,
+     2937
+    ],
+    [
+     408.7,
+     13600,
+     3339
+    ],
+    [
+     412.1,
+     13700,
+     3659
+    ],
+    [
+     416.3,
+     13800,
+     3979
+    ],
+    [
+     418.8,
+     13900,
+     4255
+    ],
+    [
+     421.3,
+     14000,
+     4604
+    ],
+    [
+     424.1,
+     14100,
+     4973
+    ],
+    [
+     426.7,
+     14200,
+     5400
+    ],
+    [
+     429.0,
+     14300,
+     5744
+    ],
+    [
+     431.3,
+     14400,
+     6039
+    ],
+    [
+     434.0,
+     14500,
+     6420
+    ],
+    [
+     436.5,
+     14600,
+     6698
+    ],
+    [
+     438.8,
+     14700,
+     7081
+    ],
+    [
+     441.6,
+     14800,
+     7340
+    ],
+    [
+     444.5,
+     14900,
+     7686
+    ],
+    [
+     447.1,
+     15000,
+     8014
+    ],
+    [
+     449.9,
+     15100,
+     8382
+    ],
+    [
+     453.0,
+     15200,
+     8709
+    ],
+    [
+     455.5,
+     15300,
+     9071
+    ],
+    [
+     458.5,
+     15400,
+     9448
+    ],
+    [
+     461.6,
+     15500,
+     9875
+    ],
+    [
+     464.7,
+     15600,
+     10190
+    ],
+    [
+     469.1,
+     15700,
+     10565
+    ],
+    [
+     472.0,
+     15800,
+     10857
+    ],
+    [
+     474.5,
+     15900,
+     11227
+    ],
+    [
+     478.2,
+     16000,
+     11572
+    ],
+    [
+     480.5,
+     16100,
+     11887
+    ],
+    [
+     482.8,
+     16200,
+     12214
+    ],
+    [
+     485.3,
+     16300,
+     12596
+    ],
+    [
+     488.5,
+     16400,
+     12866
+    ],
+    [
+     491.3,
+     16500,
+     13128
+    ],
+    [
+     493.8,
+     16600,
+     13385
+    ],
+    [
+     496.7,
+     16700,
+     13702
+    ],
+    [
+     499.4,
+     16800,
+     14005
+    ],
+    [
+     501.8,
+     16900,
+     14377
+    ],
+    [
+     505.1,
+     17000,
+     14725
+    ],
+    [
+     507.6,
+     17100,
+     15101
+    ],
+    [
+     511.5,
+     17200,
+     15469
+    ],
+    [
+     514.6,
+     17300,
+     15908
+    ],
+    [
+     517.2,
+     17400,
+     16296
+    ],
+    [
+     519.9,
+     17500,
+     16691
+    ],
+    [
+     523.7,
+     17600,
+     17074
+    ],
+    [
+     526.2,
+     17700,
+     17416
+    ],
+    [
+     529.2,
+     17800,
+     17786
+    ],
+    [
+     531.7,
+     17900,
+     18208
+    ],
+    [
+     534.0,
+     18000,
+     18535
+    ],
+    [
+     536.6,
+     18100,
+     18944
+    ],
+    [
+     540.1,
+     18200,
+     19300
+    ],
+    [
+     542.8,
+     18300,
+     19705
+    ],
+    [
+     545.1,
+     18400,
+     20096
+    ],
+    [
+     548.4,
+     18500,
+     20480
+    ],
+    [
+     551.5,
+     18600,
+     20837
+    ],
+    [
+     553.8,
+     18700,
+     21225
+    ],
+    [
+     556.3,
+     18800,
+     21578
+    ],
+    [
+     559.8,
+     18900,
+     21961
+    ],
+    [
+     563.6,
+     19000,
+     22292
+    ],
+    [
+     567.3,
+     19100,
+     22698
+    ],
+    [
+     570.2,
+     19200,
+     23024
+    ],
+    [
+     572.9,
+     19300,
+     23419
+    ],
+    [
+     575.5,
+     19400,
+     23788
+    ],
+    [
+     578.1,
+     19500,
+     24183
+    ],
+    [
+     580.8,
+     19600,
+     24515
+    ],
+    [
+     584.4,
+     19700,
+     24902
+    ],
+    [
+     586.8,
+     19800,
+     25276
+    ],
+    [
+     590.2,
+     19900,
+     25693
+    ],
+    [
+     592.9,
+     20000,
+     26068
+    ],
+    [
+     595.5,
+     20100,
+     26474
+    ],
+    [
+     598.8,
+     20200,
+     26815
+    ],
+    [
+     602.3,
+     20300,
+     27232
+    ]
+   ],
+   "rechecked": 35,
+   "overturned": 1,
+   "run_at": "2026-12-16T19:55:06Z",
+   "overturned_unconfirmed": 1,
+   "overturned_confirmed": 0
+  }
+ },
+ "findings": [
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-1",
+   "title": "Exact compiler version",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "pragma solidity 0.8.17;",
+   "audit_quote": "Specifying a particular compiler version makes it harder to migrate to newer versions.",
+   "reason": "The deployed SignatureTransfer.sol still pins the compiler to exactly 0.8.17 rather than using a caret range.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     2,
+     2
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-2",
+   "title": "Undocumented nonceBitmap semantics",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/ISignatureTransfer.sol",
+   "code_quote": "    /// @notice A map from token owner address and a caller specified word index to a bitmap. Used to set bits in the bitmap to prevent against signature replay protection\n    /// @dev Uses unordered nonces so that permit messages do not need to be spent in a certain order\n    /// @dev The mapping is indexed first by the token owner, then by an index specified in the nonce\n    /// @dev It returns a uint256 bitmap\n    /// @dev The index, or wordPosition is capped at type(uint248).max",
+   "audit_quote": "The semantics of the keys and values in this mapping is unclear.",
+   "reason": "The deployed interface now documents the key order, return value, and nonce bitmap semantics.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     60,
+     64
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/ISignatureTransfer.sol",
+    "code_quote": "    /// @notice A map from token owner address and a caller specified word index to a bitmap. Used to set bits in the bitmap to prevent against signature replay protection\n    /// @dev Uses unordered nonces so that permit messages do not need to be spent in a certain order\n    /// @dev The mapping is indexed first by the token owner, then by an index specified in the nonce\n    /// @dev It returns a uint256 bitmap\n    /// @dev The index, or wordPosition is capped at type(uint248).max",
+    "audit_quote": "The semantics of the keys and values in this mapping is unclear.",
+    "reason": "The deployed interface now documents the key order, return value, and nonce bitmap semantics."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     60,
+     64
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The semantics of the keys and values in this mapping is unclear.",
+     "status": "changed",
+     "file": "src/SignatureTransfer.sol",
+     "code_quote": "/// @inheritdoc ISignatureTransfer\nmapping(address => mapping(uint256 => uint256)) public nonceBitmap;",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       18,
+       19
+      ],
+      "address_ok": true,
+      "resolved_file": "src/SignatureTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-3",
+   "title": "Undocumented zero-recipient fallback",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "        ERC20(permit.permitted.token).safeTransferFrom(owner, transferDetails.to, requestedAmount);",
+   "audit_quote": "The logic, that sends funds to the spender in case the destination address is zero, is not documented. This logic looks like an unnecessary overcomplication.",
+   "reason": "The deployed single-transfer path transfers directly to transferDetails.to with no zero-address fallback to the spender.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     67,
+     67
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/SignatureTransfer.sol",
+    "code_quote": "        ERC20(permit.permitted.token).safeTransferFrom(owner, transferDetails.to, requestedAmount);",
+    "audit_quote": "The logic, that sends funds to the spender in case the destination address is zero, is not documented. This logic looks like an unnecessary overcomplication.",
+    "reason": "The deployed single-transfer path transfers directly to transferDetails.to with no zero-address fallback to the spender."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     67,
+     67
+    ],
+    "address_ok": true,
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The logic, that sends funds to the spender in case the destination address is zero, is not documented.",
+     "status": "removed",
+     "file": "src/SignatureTransfer.sol",
+     "code_quote": "ERC20(permit.permitted.token).safeTransferFrom(owner, transferDetails.to, requestedAmount);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       67,
+       67
+      ],
+      "address_ok": true,
+      "resolved_file": "src/SignatureTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-4",
+   "title": "Inconsistent zero-destination handling",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "                    ERC20(permitted.token).safeTransferFrom(owner, transferDetails[i].to, requestedAmount);",
+   "audit_quote": "The logic of handling zero destination address is different for single and batch transfers.",
+   "reason": "The deployed batch path also transfers directly to transferDetails[i].to, so both paths use the same recipient logic.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     123,
+     123
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/SignatureTransfer.sol",
+    "code_quote": "                    ERC20(permitted.token).safeTransferFrom(owner, transferDetails[i].to, requestedAmount);",
+    "audit_quote": "The logic of handling zero destination address is different for single and batch transfers.",
+    "reason": "The deployed batch path also transfers directly to transferDetails[i].to, so both paths use the same recipient logic."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     123,
+     123
+    ],
+    "address_ok": true,
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The logic of handling zero destination address is different for single and batch transfers.",
+     "status": "removed",
+     "file": "src/SignatureTransfer.sol",
+     "code_quote": "ERC20(permit.permitted.token).safeTransferFrom(owner, transferDetails.to, requestedAmount);\nERC20(permitted.token).safeTransferFrom(owner, transferDetails[i].to, requestedAmount);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-5",
+   "title": "Narrow return types in bitmapPositions",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "CHANGED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "    function bitmapPositions(uint256 nonce) private pure returns (uint256 wordPos, uint256 bitPos) {\n        wordPos = uint248(nonce >> 8);\n        bitPos = uint8(nonce);",
+   "audit_quote": "In Solidity, types narrower than 256 bits are less efficient in many cases than 256-bit types.",
+   "reason": "The return types were widened to uint256, but the implementation still narrows through uint248 and uint8 casts.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     142,
+     144
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-6",
+   "title": "Redundant bitwise AND",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "        bitPos = uint8(nonce);",
+   "audit_quote": "The bitwise AND operator here is redundant, as conversion to \u201cuint8\u201d would drop the higher bits.",
+   "reason": "The deployed code uses a direct uint8 conversion without the redundant `& 255`.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     144,
+     144
+    ],
+    "address_ok": true,
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": false
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/SignatureTransfer.sol",
+    "code_quote": "        bitPos = uint8(nonce);",
+    "audit_quote": "The bitwise AND operator here is redundant, as conversion to \u201cuint8\u201d would drop the higher bits.",
+    "reason": "The deployed code uses a direct uint8 conversion without the redundant `& 255`."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     144,
+     144
+    ],
+    "address_ok": true,
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The bitwise AND operator here is redundant, as conversion to uint8 would drop the higher bits.",
+     "status": "changed",
+     "file": "src/SignatureTransfer.sol",
+     "code_quote": "bitPos = uint8(nonce);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       144,
+       144
+      ],
+      "address_ok": true,
+      "resolved_file": "src/SignatureTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-7",
+   "title": "Mapping slot address calculated twice",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "        uint256 flipped = nonceBitmap[from][wordPos] ^= bit;",
+   "audit_quote": "The mapping slot address is calculated twice.",
+   "reason": "The deployed code reads and writes the bitmap entry in one XOR-assignment expression.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     153,
+     153
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/SignatureTransfer.sol",
+    "code_quote": "        uint256 flipped = nonceBitmap[from][wordPos] ^= bit;",
+    "audit_quote": "The mapping slot address is calculated twice.",
+    "reason": "The deployed code reads and writes the bitmap entry in one XOR-assignment expression."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     153,
+     153
+    ],
+    "address_ok": true,
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The mapping slot address is calculated twice.",
+     "status": "changed",
+     "file": "src/SignatureTransfer.sol",
+     "code_quote": "uint256 flipped = nonceBitmap[from][wordPos] ^= bit;",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       153,
+       153
+      ],
+      "address_ok": true,
+      "resolved_file": "src/SignatureTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-8",
+   "title": "Bitmap flip optimization",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "        uint256 bit = 1 << bitPos;\n        uint256 flipped = nonceBitmap[from][wordPos] ^= bit;\n\n        if (flipped & bit == 0) revert InvalidNonce();",
+   "audit_quote": "This code could be optimized as: uint256 bit = 1 \u00ab bitPos; uint256 flipped = nonceBitmap[from][wordPos] ^= bit; if (flipped & bit == 0) revert InvalidNonce();",
+   "reason": "The deployed code implements the suggested single XOR read/write and checks the flipped bit.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     152,
+     155
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/SignatureTransfer.sol",
+    "code_quote": "        uint256 bit = 1 << bitPos;\n        uint256 flipped = nonceBitmap[from][wordPos] ^= bit;\n\n        if (flipped & bit == 0) revert InvalidNonce();",
+    "audit_quote": "This code could be optimized as: uint256 bit = 1 \u00ab bitPos; uint256 flipped = nonceBitmap[from][wordPos] ^= bit; if (flipped & bit == 0) revert InvalidNonce();",
+    "reason": "The deployed code implements the suggested single XOR read/write and checks the flipped bit."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     152,
+     155
+    ],
+    "address_ok": true,
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "This code could be optimized",
+     "status": "changed",
+     "file": "src/SignatureTransfer.sol",
+     "code_quote": "uint256 bit = 1 << bitPos;\nuint256 flipped = nonceBitmap[from][wordPos] ^= bit;\nif (flipped & bit == 0) revert InvalidNonce();",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       152,
+       155
+      ],
+      "address_ok": true,
+      "resolved_file": "src/SignatureTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-9",
+   "title": "encodePacked non-injectivity",
+   "severity": "Moderate",
+   "audit_status": "FIXED",
+   "verdict": "CHANGED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/PermitHash.sol",
+   "code_quote": "                keccak256(abi.encodePacked(permitHashes)),",
+   "audit_quote": "The \u2018encodePacked\u2018 function is not injective and thus may produce colliding outputs for distinct inputs, thus yielding a hash collision.",
+   "reason": "The deployed code still uses abi.encodePacked for hash arrays, although the inputs changed from token/amount arrays to bytes32 hash arrays.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     52,
+     52
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/libraries/PermitHash.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-10",
+   "title": "Witness type string separator ambiguity",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "CHANGED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/PermitHash.sol",
+   "code_quote": "        bytes32 typeHash = keccak256(abi.encodePacked(_PERMIT_TRANSFER_FROM_WITNESS_TYPEHASH_STUB, witnessTypeString));",
+   "audit_quote": "A separator string between the witness type name and the witness type doesn\u2019t guarantee unambiguity, as a witness type name may contain \u201cwitness) \u201c as a substring.",
+   "reason": "The two witness parameters were merged into one witnessTypeString, but the user-controlled string is still packed directly after the stub.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     90,
+     90
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/PermitHash.sol",
+    "verified": false
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-11",
+   "title": "Empty block without comment",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/Permit2.sol",
+   "code_quote": "contract Permit2 is SignatureTransfer, AllowanceTransfer {\n// Permit2 unifies the two contracts so users have maximal flexibility with their approval.\n}",
+   "audit_quote": "It is a good practice to put a comment into an empty block to explain why the block is empty.",
+   "reason": "The deployed Permit2 contract now contains an explanatory comment in the otherwise empty body.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     9,
+     11
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/Permit2.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/Permit2.sol",
+    "code_quote": "contract Permit2 is SignatureTransfer, AllowanceTransfer {\n// Permit2 unifies the two contracts so users have maximal flexibility with their approval.\n}",
+    "audit_quote": "It is a good practice to put a comment into an empty block to explain why the block is empty.",
+    "reason": "The deployed Permit2 contract now contains an explanatory comment in the otherwise empty body."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     9,
+     11
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Permit2.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "It is a good practice to put a comment into an empty block to explain why the block is empty.",
+     "status": "changed",
+     "file": "src/Permit2.sol",
+     "code_quote": "contract Permit2 is SignatureTransfer, AllowanceTransfer {\n// Permit2 unifies the two contracts so users have maximal flexibility with their approval.\n}",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       9,
+       11
+      ],
+      "address_ok": true,
+      "resolved_file": "src/Permit2.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-12",
+   "title": "No length check for parallel permit arrays",
+   "severity": "Moderate",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "        if (numPermitted != transferDetails.length) revert LengthMismatch();",
+   "audit_quote": "There is no check to ensure that \u201cpermitData.tokens\u201d, \u201cpermitData.amounts\u201d, and \u201cpermitData.expirations\u201d arrays are of the same length. In case, the other arrays are longer than \u201cpermitData.tokens\u201d the remaining elements are silently ignored.",
+   "reason": "The deployed batch signature-transfer path explicitly checks that the permitted and transfer-detail array lengths match; allowance permits now use nested structs.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     109,
+     109
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/SignatureTransfer.sol",
+    "code_quote": "        if (numPermitted != transferDetails.length) revert LengthMismatch();",
+    "audit_quote": "There is no check to ensure that \u201cpermitData.tokens\u201d, \u201cpermitData.amounts\u201d, and \u201cpermitData.expirations\u201d arrays are of the same length. In case, the other arrays are longer than \u201cpermitData.tokens\u201d the remaining elements are silently ignored.",
+    "reason": "The deployed batch signature-transfer path explicitly checks that the permitted and transfer-detail array lengths match; allowance permits now use nested structs."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     109,
+     109
+    ],
+    "address_ok": true,
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "There is no check to ensure that permitData.tokens, permitData.amounts, and permitData.expirations arrays are of the same length.",
+     "status": "removed",
+     "file": "src/AllowanceTransfer.sol",
+     "code_quote": "uint256 length = permitBatch.details.length;\nfor (uint256 i = 0; i < length; ++i) {",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       51,
+       52
+      ],
+      "address_ok": true,
+      "resolved_file": "src/AllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-13",
+   "title": "Empty batch indexing",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/AllowanceTransfer.sol",
+   "code_quote": "        address spender = permitBatch.spender;\n        unchecked {\n            uint256 length = permitBatch.details.length;\n            for (uint256 i = 0; i < length; ++i) {\n                _updateApproval(permitBatch.details[i], owner, spender);",
+   "audit_quote": "This will throw in case the batch is empty.",
+   "reason": "The deployed allowance batch permit loops over the actual length and no longer indexes element zero unconditionally.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     49,
+     53
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/AllowanceTransfer.sol",
+    "code_quote": "        address spender = permitBatch.spender;\n        unchecked {\n            uint256 length = permitBatch.details.length;\n            for (uint256 i = 0; i < length; ++i) {\n                _updateApproval(permitBatch.details[i], owner, spender);",
+    "audit_quote": "This will throw in case the batch is empty.",
+    "reason": "The deployed allowance batch permit loops over the actual length and no longer indexes element zero unconditionally."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     49,
+     53
+    ],
+    "address_ok": true,
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "This will throw in case the batch is empty.",
+     "status": "removed",
+     "file": "src/AllowanceTransfer.sol",
+     "code_quote": "uint256 length = permitBatch.details.length;\nfor (uint256 i = 0; i < length; ++i) {",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       51,
+       52
+      ],
+      "address_ok": true,
+      "resolved_file": "src/AllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-14",
+   "title": "Nonce checked only for first batch permit",
+   "severity": "Moderate",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/AllowanceTransfer.sol",
+   "code_quote": "        if (allowed.nonce != nonce) revert InvalidNonce();\n\n        allowed.updateAll(amount, expiration, nonce);",
+   "audit_quote": "The nonce is validated and updated only for the first permit in a batch. This is error-prone and doesn\u2019t guarantee transaction ordering.",
+   "reason": "_updateApproval is called per permit detail and validates and increments each affected allowance nonce.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     138,
+     140
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/AllowanceTransfer.sol",
+    "code_quote": "        if (allowed.nonce != nonce) revert InvalidNonce();\n\n        allowed.updateAll(amount, expiration, nonce);",
+    "audit_quote": "The nonce is validated and updated only for the first permit in a batch. This is error-prone and doesn\u2019t guarantee transaction ordering.",
+    "reason": "_updateApproval is called per permit detail and validates and increments each affected allowance nonce."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     138,
+     140
+    ],
+    "address_ok": true,
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The nonce is validated and updated only for the first permit in a batch.",
+     "status": "changed",
+     "file": "src/AllowanceTransfer.sol",
+     "code_quote": "for (uint256 i = 0; i < length; ++i) {\n    _updateApproval(permitBatch.details[i], owner, spender);\n}",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       52,
+       54
+      ],
+      "address_ok": true,
+      "resolved_file": "src/AllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-15",
+   "title": "Missing event for first batch permit",
+   "severity": "Moderate",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/AllowanceTransfer.sol",
+   "code_quote": "        emit Permit(owner, token, spender, amount, expiration, nonce);",
+   "audit_quote": "The \u201cApproval\u201d event is not emitted for the first permit in a batch.",
+   "reason": "Each permit detail now emits a Permit event from _updateApproval.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     141,
+     141
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/AllowanceTransfer.sol",
+    "code_quote": "        emit Permit(owner, token, spender, amount, expiration, nonce);",
+    "audit_quote": "The \u201cApproval\u201d event is not emitted for the first permit in a batch.",
+    "reason": "Each permit detail now emits a Permit event from _updateApproval."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     141,
+     141
+    ],
+    "address_ok": true,
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The Approval event is not emitted for the first permit in a batch.",
+     "status": "changed",
+     "file": "src/AllowanceTransfer.sol",
+     "code_quote": "emit Permit(owner, token, spender, amount, expiration, nonce);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       141,
+       141
+      ],
+      "address_ok": true,
+      "resolved_file": "src/AllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-16",
+   "title": "Duplicate storage read of allowed.amount",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/AllowanceTransfer.sol",
+   "code_quote": "                    allowed.amount = uint160(maxAmount) - amount;",
+   "audit_quote": "The \u201callowed.amount\u201d value is read from the storage twice.",
+   "reason": "The deployed code reuses the already-read maxAmount local variable when reducing the allowance.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     87,
+     87
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/AllowanceTransfer.sol",
+    "code_quote": "                    allowed.amount = uint160(maxAmount) - amount;",
+    "audit_quote": "The \u201callowed.amount\u201d value is read from the storage twice.",
+    "reason": "The deployed code reuses the already-read maxAmount local variable when reducing the allowance."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     87,
+     87
+    ],
+    "address_ok": true,
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The allowed.amount value is read from the storage twice.",
+     "status": "changed",
+     "file": "src/AllowanceTransfer.sol",
+     "code_quote": "uint256 maxAmount = allowed.amount;\nif (maxAmount != type(uint160).max) {\n    allowed.amount = uint160(maxAmount) - amount;",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-17",
+   "title": "Undocumented unlimited allowance sentinel",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    /// @dev Setting amount to type(uint160).max sets an unlimited approval",
+   "audit_quote": "The logic that treats type(uint160).max allowance and unlimited is not documented and looks like an unnecessary overcomplication.",
+   "reason": "The deployed interface now documents that type(uint160).max means an unlimited approval.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     78,
+     78
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "    /// @dev Setting amount to type(uint160).max sets an unlimited approval",
+    "audit_quote": "The logic that treats type(uint160).max allowance and unlimited is not documented and looks like an unnecessary overcomplication.",
+    "reason": "The deployed interface now documents that type(uint160).max means an unlimited approval."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     78,
+     78
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The logic that treats type(uint160).max allowance and unlimited is not documented and looks like an unnecessary overcomplication.",
+     "status": "changed",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "/// @dev Setting amount to type(uint160).max sets an unlimited approval",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       78,
+       78
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-18",
+   "title": "lockdown emits no event",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/AllowanceTransfer.sol",
+   "code_quote": "                emit Lockdown(owner, token, spender);",
+   "audit_quote": "This function should emit some event.",
+   "reason": "The deployed lockdown function emits a Lockdown event for each revoked token/spender pair.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     107,
+     107
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/AllowanceTransfer.sol",
+    "code_quote": "                emit Lockdown(owner, token, spender);",
+    "audit_quote": "This function should emit some event.",
+    "reason": "The deployed lockdown function emits a Lockdown event for each revoked token/spender pair."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     107,
+     107
+    ],
+    "address_ok": true,
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "This function should emit some event.",
+     "status": "changed",
+     "file": "src/AllowanceTransfer.sol",
+     "code_quote": "emit Lockdown(owner, token, spender);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       107,
+       107
+      ],
+      "address_ok": true,
+      "resolved_file": "src/AllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-19",
+   "title": "Repeated msg.sender calculation in loop",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/AllowanceTransfer.sol",
+   "code_quote": "        address owner = msg.sender;\n        // Revoke allowances for each pair of spenders and tokens.\n        unchecked {\n            uint256 length = approvals.length;\n            for (uint256 i = 0; i < length; ++i) {\n                address token = approvals[i].token;\n                address spender = approvals[i].spender;",
+   "audit_quote": "The expression \u201callowances[msg.sender]\u201d is calculated on every loop iteration.",
+   "reason": "The deployed lockdown function stores msg.sender in owner before the loop.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     98,
+     104
+    ],
+    "address_ok": true,
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": false
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/AllowanceTransfer.sol",
+    "code_quote": "        address owner = msg.sender;\n        // Revoke allowances for each pair of spenders and tokens.\n        unchecked {\n            uint256 length = approvals.length;\n            for (uint256 i = 0; i < length; ++i) {\n                address token = approvals[i].token;\n                address spender = approvals[i].spender;",
+    "audit_quote": "The expression \u201callowances[msg.sender]\u201d is calculated on every loop iteration.",
+    "reason": "The deployed lockdown function stores msg.sender in owner before the loop."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     98,
+     104
+    ],
+    "address_ok": true,
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The expression allowance[msg.sender] is calculated on every loop iteration.",
+     "status": "changed",
+     "file": "src/AllowanceTransfer.sol",
+     "code_quote": "address owner = msg.sender;\nallowance[owner][token][spender].amount = 0;",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-20",
+   "title": "Nonce overflow in invalidateNonces",
+   "severity": "Moderate",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/AllowanceTransfer.sol",
+   "code_quote": "        unchecked {\n            uint48 delta = newNonce - oldNonce;\n            if (delta > type(uint16).max) revert ExcessiveInvalidation();\n        }\n\n        allowance[msg.sender][token][spender].nonce = newNonce;",
+   "audit_quote": "Overflow is indeed possible. One just needs to invalidate 65535 nonces 65538 times.",
+   "reason": "The deployed function sets the desired nonce directly and limits the delta instead of adding an unchecked amount to the old nonce.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     119,
+     124
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/AllowanceTransfer.sol",
+    "code_quote": "        unchecked {\n            uint48 delta = newNonce - oldNonce;\n            if (delta > type(uint16).max) revert ExcessiveInvalidation();\n        }\n\n        allowance[msg.sender][token][spender].nonce = newNonce;",
+    "audit_quote": "Overflow is indeed possible. One just needs to invalidate 65535 nonces 65538 times.",
+    "reason": "The deployed function sets the desired nonce directly and limits the delta instead of adding an unchecked amount to the old nonce."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     119,
+     124
+    ],
+    "address_ok": true,
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "Overflow is indeed possible. One just needs to invalidate 65535 nonces 65538 times.",
+     "status": "changed",
+     "file": "src/AllowanceTransfer.sol",
+     "code_quote": "function invalidateNonces(address token, address spender, uint48 newNonce) external {\n    uint48 oldNonce = allowance[msg.sender][token][spender].nonce;\n    if (newNonce <= oldNonce) revert InvalidNonce();\n    unchecked {\n        uint48 delta = newNonce - oldNonce;\n        if (delta > type(uint16).max) revert ExcessiveInvalidation();\n    }\n    allowance[msg.sender][token][spender].nonce = newNonce;",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-21",
+   "title": "EIP712 contract name inflexibility",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/EIP712.sol",
+   "code_quote": "    bytes32 private constant _HASHED_NAME = keccak256(\"Permit2\");",
+   "audit_quote": "The contract is named \u201cEIP712\u201d while the hash is calculated from the name \u201cPermit2\u201d, which make the implementation nonflexible.",
+   "reason": "The deployed EIP712 base still hardcodes the hashed name Permit2; the team chose not to change this.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     15,
+     15
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/EIP712.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-22",
+   "title": "Errors lack useful parameters",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "CHANGED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/PermitErrors.sol",
+   "code_quote": "error SignatureExpired(uint256 signatureDeadline);\n\n/// @notice Thrown when validating that the inputted nonce has not been used\nerror InvalidNonce();",
+   "audit_quote": "These errors could be made more useful by adding some parameters into them, such as the signature expiration time, expected nonce etc.",
+   "reason": "SignatureExpired now carries the deadline, but InvalidNonce still has no parameters.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     8,
+     11
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/PermitErrors.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-23",
+   "title": "Hardcoded DAI domain separator",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/Permit2Lib.sol",
+   "code_quote": "",
+   "audit_quote": "Solidity compiler is smart enough to calculate constant hash expressions at compile time.",
+   "reason": "Permit2Lib is not part of the deployed source provided for the Permit2 address, so this hardcoded DAI separator is not in the deployed code.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-24",
+   "title": "Hardcoded mainnet addresses in library",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/Permit2Lib.sol",
+   "code_quote": "",
+   "audit_quote": "Hardcoding mainnet addresses is a bad practice, as it makes it harder to test the code.",
+   "reason": "Permit2Lib is not included in the deployed source provided, so the hardcoded Permit2 address is not in the deployed code.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "verified": false
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-26",
+   "title": "Unchecked uint160 conversion",
+   "severity": "Critical",
+   "audit_status": "FIXED",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/Permit2Lib.sol",
+   "code_quote": "",
+   "audit_quote": "Unchecked overflow is possible when converting \u201camount\u201d to \u201cuint160\u201d.",
+   "reason": "The affected conversion was in Permit2Lib, which is not part of the deployed Permit2 source provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "verified": false
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-27",
+   "title": "Non-32-byte return data treated as success",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "lib/solmate/src/utils/SafeTransferLib.sol",
+   "code_quote": "            success := and(\n                // Set success to whether the call reverted, if not we check it either\n                // returned exactly 1 (can't just be non-zero data), or had no return data.\n                or(and(eq(mload(0), 1), gt(returndatasize(), 31)), iszero(returndatasize())),",
+   "audit_quote": "Any return data size other than 32 should be treated as unsuccessful, as it breaks the function contract.",
+   "reason": "The deployed SafeTransferLib still accepts any return data size greater than 31 when the first word is 1, rather than requiring exactly 32 bytes.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     50,
+     53
+    ],
+    "address_ok": true,
+    "resolved_file": "lib/solmate/src/utils/SafeTransferLib.sol",
+    "verified": false
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-28",
+   "title": "InvalidSigner lacks recovered signer",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/SignatureVerification.sol",
+   "code_quote": "    error InvalidSigner();",
+   "audit_quote": "This error could be made more useful by adding the actual recovered signer into it as a parameter.",
+   "reason": "The deployed error still has no parameter for the recovered signer.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     14,
+     14
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/libraries/SignatureVerification.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-29",
+   "title": "No signature length check",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/SignatureVerification.sol",
+   "code_quote": "            } else if (signature.length == 64) {\n                // EIP-2098\n                bytes32 vs;\n                (r, vs) = abi.decode(signature, (bytes32, bytes32));\n                s = vs & UPPER_BIT_MASK;\n                v = uint8(uint256(vs >> 255)) + 27;\n            } else {\n                revert InvalidSignatureLength();",
+   "audit_quote": "There is no signature length check.",
+   "reason": "The deployed verifier explicitly branches on 65- and 64-byte signatures and reverts for other lengths.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     30,
+     37
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/libraries/SignatureVerification.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/libraries/SignatureVerification.sol",
+    "code_quote": "            } else if (signature.length == 64) {\n                // EIP-2098\n                bytes32 vs;\n                (r, vs) = abi.decode(signature, (bytes32, bytes32));\n                s = vs & UPPER_BIT_MASK;\n                v = uint8(uint256(vs >> 255)) + 27;\n            } else {\n                revert InvalidSignatureLength();",
+    "audit_quote": "There is no signature length check.",
+    "reason": "The deployed verifier explicitly branches on 65- and 64-byte signatures and reverts for other lengths."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     30,
+     37
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/SignatureVerification.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "There is no signature length check.",
+     "status": "changed",
+     "file": "src/libraries/SignatureVerification.sol",
+     "code_quote": "if (signature.length == 65) {\n    (r, s) = abi.decode(signature, (bytes32, bytes32));\n    v = uint8(signature[64]);\n} else if (signature.length == 64) {\n    // EIP-2098\n    bytes32 vs;\n    (r, vs) = abi.decode(signature, (bytes32, bytes32));\n    s = vs & UPPER_BIT_MASK;\n    v = uint8(uint256(vs >> 255)) + 27;\n} else {\n    revert InvalidSignatureLength();\n}",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       27,
+       38
+      ],
+      "address_ok": true,
+      "resolved_file": "src/libraries/SignatureVerification.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-30",
+   "title": "Nonce increment overflow",
+   "severity": "Moderate",
+   "audit_status": "FIXED",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/Allowance.sol",
+   "code_quote": "        uint48 storedNonce;\n        unchecked {\n            storedNonce = nonce + 1;\n        }",
+   "audit_quote": "Overflow is possible here.",
+   "reason": "The deployed code still performs an unchecked uint48 nonce increment; widening the nonce type only makes overflow less likely.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     19,
+     22
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/Allowance.sol",
+    "verified": false
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-31",
+   "title": "Same storage slot read and written twice",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/Allowance.sol",
+   "code_quote": "        // If the inputted expiration is 0, the allowance only lasts the duration of the block.\n        allowed.expiration = expiration == 0 ? uint48(block.timestamp) : expiration;\n        allowed.amount = amount;",
+   "audit_quote": "This code could read and write the same storage slot twice.",
+   "reason": "The deployed function still writes expiration and amount as separate field assignments to the same packed slot.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     39,
+     41
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/libraries/Allowance.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-32",
+   "title": "IERC1271 missing magic value constant",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IERC1271.sol",
+   "code_quote": "interface IERC1271 {\n    /// @dev Should return whether the signature provided is valid for the provided data\n    /// @param hash      Hash of the data to be signed\n    /// @param signature Signature byte array associated with _data\n    /// @return magicValue The bytes4 magic value 0x1626ba7e\n    function isValidSignature(bytes32 hash, bytes memory signature) external view returns (bytes4 magicValue);",
+   "audit_quote": "This interface should contain the magic value constant.",
+   "reason": "The deployed interface documents the magic value but still does not define it as a constant.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     4,
+     9
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IERC1271.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-33",
+   "title": "Undocumented return value",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IERC1271.sol",
+   "code_quote": "    /// @return magicValue The bytes4 magic value 0x1626ba7e",
+   "audit_quote": "The returned value is not documented.",
+   "reason": "The deployed interface now documents the returned magicValue.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     8,
+     8
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IERC1271.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IERC1271.sol",
+    "code_quote": "    /// @return magicValue The bytes4 magic value 0x1626ba7e",
+    "audit_quote": "The returned value is not documented.",
+    "reason": "The deployed interface now documents the returned magicValue."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     8,
+     8
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IERC1271.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The returned value is not documented.",
+     "status": "changed",
+     "file": "src/interfaces/IERC1271.sol",
+     "code_quote": "/// @return magicValue The bytes4 magic value 0x1626ba7e",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       8,
+       8
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IERC1271.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-34",
+   "title": "Token field typed as address",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/ISignatureTransfer.sol",
+   "code_quote": "        address token;",
+   "audit_quote": "The type of this field should be \u201cIERC20\u201d.",
+   "reason": "The deployed TokenPermissions struct still types the token field as address.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     24,
+     24
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-35",
+   "title": "Redundant spender fields",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/ISignatureTransfer.sol",
+   "code_quote": "    struct PermitTransferFrom {\n        TokenPermissions permitted;\n        // a unique value for every token owner's signature to prevent signature replays\n        uint256 nonce;\n        // deadline on the permit signature\n        uint256 deadline;\n    }",
+   "audit_quote": "These fields are redundant as their values always equal to \u201cmsg.sender\u201d.",
+   "reason": "The deployed permit structs no longer contain spender fields; msg.sender is used implicitly.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     30,
+     36
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/ISignatureTransfer.sol",
+    "code_quote": "    struct PermitTransferFrom {\n        TokenPermissions permitted;\n        // a unique value for every token owner's signature to prevent signature replays\n        uint256 nonce;\n        // deadline on the permit signature\n        uint256 deadline;\n    }",
+    "audit_quote": "These fields are redundant as their values always equal to \u201cmsg.sender\u201d.",
+    "reason": "The deployed permit structs no longer contain spender fields; msg.sender is used implicitly."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     30,
+     36
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "These fields are redundant as their values always equal to msg.sender.",
+     "status": "removed",
+     "file": "src/interfaces/ISignatureTransfer.sol",
+     "code_quote": "struct PermitTransferFrom {\n    TokenPermissions permitted;\n    uint256 nonce;\n    uint256 deadline;\n}",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-36",
+   "title": "Tokens array typed as address[]",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "CHANGED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/ISignatureTransfer.sol",
+   "code_quote": "    struct TokenPermissions {\n        // ERC20 token address\n        address token;\n        // the maximum amount that can be spent\n        uint256 amount;\n    }",
+   "audit_quote": "The type of this field should be \u201cIERC20[]\u201d.",
+   "reason": "The parallel address array was replaced by a TokenPermissions struct array, but the token field is still an address.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     22,
+     27
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-37",
+   "title": "Parallel arrays instead of struct array",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "CHANGED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "        uint256 numPermitted = permit.permitted.length;\n\n        if (block.timestamp > permit.deadline) revert SignatureExpired(permit.deadline);\n        if (numPermitted != transferDetails.length) revert LengthMismatch();",
+   "audit_quote": "It would be more efficient to use a single array of structs with two fields, rather than two parallel arrays. This would also make a length check unnecessary.",
+   "reason": "The permitted side now uses a struct array, but batch transfers still carry a second transferDetails array and therefore still need the length check.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     106,
+     109
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-38",
+   "title": "Unclear nonceBitmap comment",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/ISignatureTransfer.sol",
+   "code_quote": "    /// @notice A map from token owner address and a caller specified word index to a bitmap. Used to set bits in the bitmap to prevent against signature replay protection\n    /// @dev Uses unordered nonces so that permit messages do not need to be spent in a certain order\n    /// @dev The mapping is indexed first by the token owner, then by an index specified in the nonce\n    /// @dev It returns a uint256 bitmap\n    /// @dev The index, or wordPosition is capped at type(uint248).max",
+   "audit_quote": "This comment doesn\u2019t explain what this function actually does.",
+   "reason": "The deployed interface now explains the bitmap's purpose, indexing, return value, and nonce cap.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     60,
+     64
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/ISignatureTransfer.sol",
+    "code_quote": "    /// @notice A map from token owner address and a caller specified word index to a bitmap. Used to set bits in the bitmap to prevent against signature replay protection\n    /// @dev Uses unordered nonces so that permit messages do not need to be spent in a certain order\n    /// @dev The mapping is indexed first by the token owner, then by an index specified in the nonce\n    /// @dev It returns a uint256 bitmap\n    /// @dev The index, or wordPosition is capped at type(uint248).max",
+    "audit_quote": "This comment doesn\u2019t explain what this function actually does.",
+    "reason": "The deployed interface now explains the bitmap's purpose, indexing, return value, and nonce cap."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     60,
+     64
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "This comment doesn't explain what this function actually does.",
+     "status": "changed",
+     "file": "src/interfaces/ISignatureTransfer.sol",
+     "code_quote": "/// @notice A map from token owner address and a caller specified word index to a bitmap. Used to set bits in the bitmap to prevent against signature replay protection",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       60,
+       60
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-39",
+   "title": "Unclear nonceBitmap arguments and return",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/ISignatureTransfer.sol",
+   "code_quote": "    /// @notice A map from token owner address and a caller specified word index to a bitmap. Used to set bits in the bitmap to prevent against signature replay protection\n    /// @dev Uses unordered nonces so that permit messages do not need to be spent in a certain order\n    /// @dev The mapping is indexed first by the token owner, then by an index specified in the nonce\n    /// @dev It returns a uint256 bitmap\n    /// @dev The index, or wordPosition is capped at type(uint248).max\n    function nonceBitmap(address, uint256) external view returns (uint256);",
+   "audit_quote": "The semantics of the arguments and the returned value are unclear.",
+   "reason": "The deployed interface documents the key order, return type, and nonce bitmap semantics.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     60,
+     65
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/ISignatureTransfer.sol",
+    "code_quote": "    /// @notice A map from token owner address and a caller specified word index to a bitmap. Used to set bits in the bitmap to prevent against signature replay protection\n    /// @dev Uses unordered nonces so that permit messages do not need to be spent in a certain order\n    /// @dev The mapping is indexed first by the token owner, then by an index specified in the nonce\n    /// @dev It returns a uint256 bitmap\n    /// @dev The index, or wordPosition is capped at type(uint248).max\n    function nonceBitmap(address, uint256) external view returns (uint256);",
+    "audit_quote": "The semantics of the arguments and the returned value are unclear.",
+    "reason": "The deployed interface documents the key order, return type, and nonce bitmap semantics."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     60,
+     65
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The semantics of the arguments and the returned value are unclear.",
+     "status": "changed",
+     "file": "src/interfaces/ISignatureTransfer.sol",
+     "code_quote": "/// @dev The mapping is indexed first by the token owner, then by an index specified in the nonce\n/// @dev It returns a uint256 bitmap\nfunction nonceBitmap(address, uint256) external view returns (uint256);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-40",
+   "title": "nonceBitmap missing view",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/ISignatureTransfer.sol",
+   "code_quote": "    function nonceBitmap(address, uint256) external view returns (uint256);",
+   "audit_quote": "This function should be declared as \u201cview\u201d.",
+   "reason": "The deployed interface declares nonceBitmap as view.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     65,
+     65
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/ISignatureTransfer.sol",
+    "code_quote": "    function nonceBitmap(address, uint256) external view returns (uint256);",
+    "audit_quote": "This function should be declared as \u201cview\u201d.",
+    "reason": "The deployed interface declares nonceBitmap as view."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     65,
+     65
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "This function should be declared as view.",
+     "status": "changed",
+     "file": "src/interfaces/ISignatureTransfer.sol",
+     "code_quote": "function nonceBitmap(address, uint256) external view returns (uint256);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       65,
+       65
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-41",
+   "title": "Undocumented signed-vs-requested amount behavior",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/ISignatureTransfer.sol",
+   "code_quote": "    /// @notice Specifies the recipient address and amount for batched transfers.\n    /// @dev Recipients and amounts correspond to the index of the signed token permissions array.\n    /// @dev Reverts if the requested amount is greater than the permitted signed amount.",
+   "audit_quote": "It is unclear what happens when the signed amount is bigger than the requested amount.",
+   "reason": "The deployed documentation states that only a requested amount greater than the permitted amount reverts, implying the requested amount is transferred otherwise.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     38,
+     40
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": false
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/ISignatureTransfer.sol",
+    "code_quote": "    /// @notice Specifies the recipient address and amount for batched transfers.\n    /// @dev Recipients and amounts correspond to the index of the signed token permissions array.\n    /// @dev Reverts if the requested amount is greater than the permitted signed amount.",
+    "audit_quote": "It is unclear what happens when the signed amount is bigger than the requested amount.",
+    "reason": "The deployed documentation states that only a requested amount greater than the permitted amount reverts, implying the requested amount is transferred otherwise."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     38,
+     40
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "It is unclear what happens when the signed amount is bigger than the requested amount.",
+     "status": "changed",
+     "file": "src/interfaces/ISignatureTransfer.sol",
+     "code_quote": "/// @dev Reverts if the requested amount is greater than the permitted signed amount",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       40,
+       40
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-42",
+   "title": "Redundant paired arguments",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/ISignatureTransfer.sol",
+   "code_quote": "    function permitWitnessTransferFrom(\n        PermitTransferFrom memory permit,\n        SignatureTransferDetails calldata transferDetails,\n        address owner,\n        bytes32 witness,\n        string calldata witnessTypeString,",
+   "audit_quote": "One of the arguments in each pair seems redundant.",
+   "reason": "The witness pair is reduced to one witnessTypeString, and the transfer details are represented as a struct with distinct recipient and amount fields.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     90,
+     95
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/ISignatureTransfer.sol",
+    "code_quote": "    function permitWitnessTransferFrom(\n        PermitTransferFrom memory permit,\n        SignatureTransferDetails calldata transferDetails,\n        address owner,\n        bytes32 witness,\n        string calldata witnessTypeString,",
+    "audit_quote": "One of the arguments in each pair seems redundant.",
+    "reason": "The witness pair is reduced to one witnessTypeString, and the transfer details are represented as a struct with distinct recipient and amount fields."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     90,
+     95
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "One of the arguments in each pair seems redundant.",
+     "status": "removed",
+     "file": "src/SignatureTransfer.sol",
+     "code_quote": "string calldata witnessTypeString,",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       37,
+       37
+      ],
+      "address_ok": true,
+      "resolved_file": "src/SignatureTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-43",
+   "title": "One permit per transfer recipient",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "        if (numPermitted != transferDetails.length) revert LengthMismatch();",
+   "audit_quote": "This assume a separate permit item for each transfer, which is suboptimal in case amounts of the same token are transferred to several recipients.",
+   "reason": "The deployed batch function still requires exactly one transfer detail per permitted item, so a single token permit cannot release multiple transfers.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     109,
+     109
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-44",
+   "title": "Undocumented arguments",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/ISignatureTransfer.sol",
+   "code_quote": "    /// @param permit The permit data signed over by the owner\n    /// @param owner The owner of the tokens to transfer\n    /// @param transferDetails The spender's requested transfer details for the permitted token\n    /// @param witness Extra data to include when checking the user signature\n    /// @param witnessTypeString The EIP-712 type definition for remaining string stub of the typehash\n    /// @param signature The signature to verify",
+   "audit_quote": "These arguments are not documented.",
+   "reason": "The deployed witness permit function documents each of its arguments.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     84,
+     89
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/ISignatureTransfer.sol",
+    "code_quote": "    /// @param permit The permit data signed over by the owner\n    /// @param owner The owner of the tokens to transfer\n    /// @param transferDetails The spender's requested transfer details for the permitted token\n    /// @param witness Extra data to include when checking the user signature\n    /// @param witnessTypeString The EIP-712 type definition for remaining string stub of the typehash\n    /// @param signature The signature to verify",
+    "audit_quote": "These arguments are not documented.",
+    "reason": "The deployed witness permit function documents each of its arguments."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     84,
+     89
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "These arguments are not documented.",
+     "status": "changed",
+     "file": "src/interfaces/ISignatureTransfer.sol",
+     "code_quote": "struct SignatureTransferDetails {\n    // recipient address\n    address to;\n    // spender requested amount\n    uint256 requestedAmount;\n}",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       41,
+       46
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/ISignatureTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-45",
+   "title": "Confusing IAllowanceTransfer name",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "/// @title AllowanceTransfer\n/// @notice Handles ERC20 token permissions through signature based allowance setting and ERC20 token transfers by checking allowed amounts\n/// @dev Requires user's token approval on the Permit2 contract",
+   "audit_quote": "The name is confusing. It seems that it represents a particular transfer, rather than a contract that facilitates multiple transfers.",
+   "reason": "The name is unchanged, but the deployed interface documentation now clarifies that it handles allowance setting and transfers for multiple tokens.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     6,
+     8
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "/// @title AllowanceTransfer\n/// @notice Handles ERC20 token permissions through signature based allowance setting and ERC20 token transfers by checking allowed amounts\n/// @dev Requires user's token approval on the Permit2 contract",
+    "audit_quote": "The name is confusing. It seems that it represents a particular transfer, rather than a contract that facilitates multiple transfers.",
+    "reason": "The name is unchanged, but the deployed interface documentation now clarifies that it handles allowance setting and transfers for multiple tokens."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     6,
+     8
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The name is confusing.",
+     "status": "unchanged",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "interface IAllowanceTransfer is IEIP712 {",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       9,
+       9
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ],
+   "challenge_unconfirmed": {
+    "verdict": "STILL LIVE",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "interface IAllowanceTransfer is IEIP712 {",
+    "reason": "Documentation was added, but the interface name itself is unchanged."
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-46",
+   "title": "Allowance errors lack parameters",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "CHANGED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    /// @notice Thrown when an allowance on a token has expired.\n    /// @param deadline The timestamp at which the allowed amount is no longer valid\n    error AllowanceExpired(uint256 deadline);\n\n    /// @notice Thrown when an allowance on a token has been depleted.\n    /// @param amount The maximum amount allowed\n    error InsufficientAllowance(uint256 amount);\n\n    /// @notice Thrown when too many nonces are invalidated.\n    error ExcessiveInvalidation();",
+   "audit_quote": "These errors could be made more helpful by including additional parameters it them, such as the allowance expiration timestamp, the current and desired allowances, and the excessive invalidation amount.",
+   "reason": "AllowanceExpired and InsufficientAllowance now carry data, but ExcessiveInvalidation still does not include the excessive invalidation amount.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     10,
+     19
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-47",
+   "title": "Interface missing getters",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    function allowance(address user, address token, address spender)\n        external\n        view\n        returns (uint160 amount, uint48 expiration, uint48 nonce);",
+   "audit_quote": "The interface is missing getter functions for current allowances, nonces, etc.",
+   "reason": "The deployed interface exposes an allowance getter returning amount, expiration, and nonce.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     111,
+     114
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "    function allowance(address user, address token, address spender)\n        external\n        view\n        returns (uint160 amount, uint48 expiration, uint48 nonce);",
+    "audit_quote": "The interface is missing getter functions for current allowances, nonces, etc.",
+    "reason": "The deployed interface exposes an allowance getter returning amount, expiration, and nonce."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     111,
+     114
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The interface is missing getter functions for current allowances, nonces, etc.",
+     "status": "changed",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "function allowance(address user, address token, address spender)\n    external\n    view\n    returns (uint160 amount, uint48 expiration, uint48 nonce);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       111,
+       114
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-48",
+   "title": "Event named as a verb",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    /// @notice Emits an event when the owner successfully invalidates an ordered nonce.\n    event NonceInvalidation(\n        address indexed owner, address indexed token, address indexed spender, uint48 newNonce, uint48 oldNonce\n    );",
+   "audit_quote": "Events are usually named via nouns, such as \u201cInvalidations\u201d or \u201cNonceInvalidation\u201d.",
+   "reason": "The deployed event is named NonceInvalidation rather than InvalidateNonces.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     21,
+     24
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "    /// @notice Emits an event when the owner successfully invalidates an ordered nonce.\n    event NonceInvalidation(\n        address indexed owner, address indexed token, address indexed spender, uint48 newNonce, uint48 oldNonce\n    );",
+    "audit_quote": "Events are usually named via nouns, such as \u201cInvalidations\u201d or \u201cNonceInvalidation\u201d.",
+    "reason": "The deployed event is named NonceInvalidation rather than InvalidateNonces."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     21,
+     24
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "Events are usually named via nouns, such as Invalidation or NonceInvalidation.",
+     "status": "changed",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "event NonceInvalidation(",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       22,
+       22
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-49",
+   "title": "Indexed numeric nonce parameter",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    event NonceInvalidation(\n        address indexed owner, address indexed token, address indexed spender, uint48 newNonce, uint48 oldNonce\n    );",
+   "audit_quote": "The \u201ctoNonce\u201d parameter is numerical. Usually, numerical parameters are not indexed.",
+   "reason": "The deployed event indexes owner, token, and spender, while the numeric nonce fields are not indexed.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     22,
+     24
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "    event NonceInvalidation(\n        address indexed owner, address indexed token, address indexed spender, uint48 newNonce, uint48 oldNonce\n    );",
+    "audit_quote": "The \u201ctoNonce\u201d parameter is numerical. Usually, numerical parameters are not indexed.",
+    "reason": "The deployed event indexes owner, token, and spender, while the numeric nonce fields are not indexed."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     22,
+     24
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The toNonce parameter is numerical. Usually, numerical parameters are not indexed.",
+     "status": "changed",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "event NonceInvalidation(\n    address indexed owner, address indexed token, address indexed spender, uint48 newNonce, uint48 oldNonce\n);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       22,
+       24
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-50",
+   "title": "Token and spender not indexed",
+   "severity": "Major",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    event NonceInvalidation(\n        address indexed owner, address indexed token, address indexed spender, uint48 newNonce, uint48 oldNonce\n    );",
+   "audit_quote": "The \u201ctoken\u201d and \u201cspender\u201d parameters should be indexed.",
+   "reason": "The deployed NonceInvalidation event indexes both token and spender.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     22,
+     24
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "    event NonceInvalidation(\n        address indexed owner, address indexed token, address indexed spender, uint48 newNonce, uint48 oldNonce\n    );",
+    "audit_quote": "The \u201ctoken\u201d and \u201cspender\u201d parameters should be indexed.",
+    "reason": "The deployed NonceInvalidation event indexes both token and spender."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     22,
+     24
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The token and spender parameters should be indexed.",
+     "status": "changed",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "event NonceInvalidation(\n    address indexed owner, address indexed token, address indexed spender, uint48 newNonce, uint48 oldNonce\n);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       22,
+       24
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-51",
+   "title": "Token parameter typed as address",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    event Approval(\n        address indexed owner, address indexed token, address indexed spender, uint160 amount, uint48 expiration\n    );",
+   "audit_quote": "The type of the \u201ctoken\u201d parameters should be \u201cIERC20\u201d.",
+   "reason": "The deployed event still declares token as address.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     27,
+     29
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-52",
+   "title": "Approval event missing expiration",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    event Approval(\n        address indexed owner, address indexed token, address indexed spender, uint160 amount, uint48 expiration\n    );",
+   "audit_quote": "This event should include the \u201cexpiration\u201d parameter.",
+   "reason": "The deployed Approval event includes uint48 expiration.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     27,
+     29
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "    event Approval(\n        address indexed owner, address indexed token, address indexed spender, uint160 amount, uint48 expiration\n    );",
+    "audit_quote": "This event should include the \u201cexpiration\u201d parameter.",
+    "reason": "The deployed Approval event includes uint48 expiration."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     27,
+     29
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "This event should include the expiration parameter.",
+     "status": "changed",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "event Approval(\n    address indexed owner, address indexed token, address indexed spender, uint160 amount, uint48 expiration\n);",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       27,
+       29
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-53",
+   "title": "Token field typed as address",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "        address token;",
+   "audit_quote": "The type of this field should be \u201cIERC20\u201d.",
+   "reason": "The deployed PermitDetails struct still declares token as address.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     47,
+     47
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-54",
+   "title": "Mismatched expiration timestamp widths",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "        // the maximum amount allowed to spend\n        uint160 amount;\n        // timestamp at which a spender's token allowances become invalid\n        uint48 expiration;\n        // an incrementing value indexed per owner,token,and spender for each signature",
+   "audit_quote": "An allowance expiration timestamp uses a narrower type than a signature expiration timestamp. This is weird, as verifying a signature when allowance is already expired doesn\u2019t make sense.",
+   "reason": "The deployed allowance expiration remains uint48 while the permit signature deadline is uint256.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     48,
+     52
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-55",
+   "title": "Unclear nonce uniqueness",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "        // an incrementing value indexed per owner,token,and spender for each signature",
+   "audit_quote": "It is unclear, how unique a nonce should be. Should it be globally unique, or unique for a particular token owner, or what?",
+   "reason": "The deployed comment explains that the nonce is indexed per owner, token, and spender.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     52,
+     52
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "        // an incrementing value indexed per owner,token,and spender for each signature",
+    "audit_quote": "It is unclear, how unique a nonce should be. Should it be globally unique, or unique for a particular token owner, or what?",
+    "reason": "The deployed comment explains that the nonce is indexed per owner, token, and spender."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     52,
+     52
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "It is unclear, how unique a nonce should be.",
+     "status": "changed",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "// an incrementing value indexed per owner,token,and spender for each signature\nuint48 nonce;",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       52,
+       53
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-56",
+   "title": "Tokens array typed as address[]",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "CHANGED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    struct PermitBatch {\n        // the permit data for multiple token allowances\n        PermitDetails[] details;",
+   "audit_quote": "The type of this field should be \u201cIERC20[]\u201d.",
+   "reason": "The address[] tokens field was replaced by PermitDetails[], but PermitDetails.token is still an address.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     67,
+     69
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-57",
+   "title": "Three parallel arrays",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    struct PermitBatch {\n        // the permit data for multiple token allowances\n        PermitDetails[] details;",
+   "audit_quote": "It would be more efficient to have a single array of structs with three fields, rather than three parallel arrays. This would also make length checks unnecessary.",
+   "reason": "The deployed PermitBatch uses a single PermitDetails[] array instead of parallel token, amount, and expiration arrays.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     67,
+     69
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "    struct PermitBatch {\n        // the permit data for multiple token allowances\n        PermitDetails[] details;",
+    "audit_quote": "It would be more efficient to have a single array of structs with three fields, rather than three parallel arrays. This would also make length checks unnecessary.",
+    "reason": "The deployed PermitBatch uses a single PermitDetails[] array instead of parallel token, amount, and expiration arrays."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     67,
+     69
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "It would be more efficient to have a single array of structs with three fields, rather than three parallel arrays.",
+     "status": "removed",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "PermitDetails[] details;",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": true,
+      "lines": [
+       69,
+       69
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-58",
+   "title": "Token arguments typed as address",
+   "severity": "Info",
+   "audit_status": "INFO",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    function approve(address token, address spender, uint160 amount, uint48 expiration) external;",
+   "audit_quote": "The type of the \u201ctoken\u201d arguments should be \u201cIERC20\u201d.",
+   "reason": "The deployed approve function still takes token as address.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     123,
+     123
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-59",
+   "title": "Undocumented arguments",
+   "severity": "Minor",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/interfaces/IAllowanceTransfer.sol",
+   "code_quote": "    /// @notice Transfer approved tokens from one address to another\n    /// @param from The address to transfer from\n    /// @param to The address of the recipient\n    /// @param amount The amount of the token to transfer\n    /// @param token The token address to transfer\n    /// @dev Requires the from address to have approved at least the desired amount\n    /// of tokens to msg.sender.\n    function transferFrom(address from, address to, uint160 amount, address token) external;",
+   "audit_quote": "Some arguments are not documented.",
+   "reason": "The deployed transferFrom interface function documents all of its arguments.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     139,
+     146
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/interfaces/IAllowanceTransfer.sol",
+    "code_quote": "    /// @notice Transfer approved tokens from one address to another\n    /// @param from The address to transfer from\n    /// @param to The address of the recipient\n    /// @param amount The amount of the token to transfer\n    /// @param token The token address to transfer\n    /// @dev Requires the from address to have approved at least the desired amount\n    /// of tokens to msg.sender.\n    function transferFrom(address from, address to, uint160 amount, address token) external;",
+    "audit_quote": "Some arguments are not documented.",
+    "reason": "The deployed transferFrom interface function documents all of its arguments."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     139,
+     146
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IAllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "Some arguments are not documented.",
+     "status": "changed",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "/// @param from The address to transfer from\n/// @param to The address of the recipient\n/// @param amount The amount of the token to transfer\n/// @param token The token address to transfer\nfunction transferFrom(address from, address to, uint160 amount, address token) external;",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "abdk-permit2",
+   "finding_id": "CVF-60",
+   "title": "Nonce invalidation depends on current nonce",
+   "severity": "Moderate",
+   "audit_status": "FIXED",
+   "verdict": "FIXED",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/AllowanceTransfer.sol",
+   "code_quote": "    function invalidateNonces(address token, address spender, uint48 newNonce) external {\n        uint48 oldNonce = allowance[msg.sender][token][spender].nonce;\n\n        if (newNonce <= oldNonce) revert InvalidNonce();",
+   "audit_quote": "The particular set of nonces invalidated by a call to this function depends on the current nonce, which makes front-run attacks possible.",
+   "reason": "The deployed function takes the desired new nonce explicitly and rejects it unless it is above the current nonce.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     113,
+     116
+    ],
+    "address_ok": true,
+    "audit_match": "ignoring spacing",
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/AllowanceTransfer.sol",
+    "code_quote": "    function invalidateNonces(address token, address spender, uint48 newNonce) external {\n        uint48 oldNonce = allowance[msg.sender][token][spender].nonce;\n\n        if (newNonce <= oldNonce) revert InvalidNonce();",
+    "audit_quote": "The particular set of nonces invalidated by a call to this function depends on the current nonce, which makes front-run attacks possible.",
+    "reason": "The deployed function takes the desired new nonce explicitly and rejects it unless it is above the current nonce."
+   },
+   "pass1_check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     113,
+     116
+    ],
+    "address_ok": true,
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": false
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The particular set of nonces invalidated by a call to this function depends on the current nonce, which makes front-run attacks possible.",
+     "status": "changed",
+     "file": "src/interfaces/IAllowanceTransfer.sol",
+     "code_quote": "/// @param newNonce The new nonce to set. Invalidates all nonces less than it.\nfunction invalidateNonces(address token, address spender, uint48 newNonce) external;",
+     "check": {
+      "audit_quote_ok": false,
+      "code_quote_ok": false,
+      "lines": null,
+      "address_ok": true,
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-permit2",
+   "finding_id": "5.1",
+   "title": "Race condition on approvals",
+   "severity": "Medium",
+   "audit_status": "Risk Accepted",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/AllowanceTransfer.sol",
+   "code_quote": "    function approve(address token, address spender, uint160 amount, uint48 expiration) external {\n        PackedAllowance storage allowed = allowance[msg.sender][token][spender];\n        allowed.updateAmountAndExpiration(amount, expiration);\n        emit Approval(msg.sender, token, spender, amount, expiration);\n    }",
+   "audit_quote": "Since there is no direct way to increase and decrease allowance relative to its current value, the function AllowanceTransfer.approve() has a race condition similar to one of ERC-20 approvals.",
+   "reason": "The deployed approve function still overwrites the allowance with an absolute amount, with no relative increase/decrease operation; the team accepted this risk.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     26,
+     30
+    ],
+    "address_ok": true,
+    "resolved_file": "src/AllowanceTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-permit2",
+   "finding_id": "6.1",
+   "title": "Permit2Lib argument casting",
+   "severity": "High",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/Permit2Lib.sol",
+   "code_quote": "",
+   "audit_quote": "The functions permit2 and transferFrom2 of Permit2Lib both take uint256 amount as an argument. The lib will first attempt to call the token directly and falls back to the call to Permit2 if it fails.",
+   "reason": "Permit2Lib is not part of the deployed source provided for the Permit2 address, so this casting path is not in the deployed code.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-permit2",
+   "finding_id": "6.2",
+   "title": "CALL to DOMAIN_SEPARATOR()",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/Permit2Lib.sol",
+   "code_quote": "",
+   "audit_quote": "However, Permit2Lib.permit2() queries the domain separator with CALL, allowing the state to change in sub-calls as well as reentrancy.",
+   "reason": "Permit2Lib is not included in the deployed source provided, so this CALL-based domain-separator query is not in the deployed code.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-permit2",
+   "finding_id": "7.1",
+   "title": "Overflow theoretically possible for AllowanceTransfer.nonces",
+   "severity": "Note",
+   "audit_status": "Note",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/Allowance.sol",
+   "code_quote": "        uint48 storedNonce;\n        unchecked {\n            storedNonce = nonce + 1;\n        }",
+   "audit_quote": "Nonces are incremented with unchecked arithmetic. This means that incrementing them may lead to overflows, allowing for replay attacks.",
+   "reason": "The deployed code still increments the nonce with unchecked arithmetic; the wider uint48 type only makes overflow less practical.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     19,
+     22
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/Allowance.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-permit2",
+   "finding_id": "7.2",
+   "title": "Signature malleability if misused",
+   "severity": "Note",
+   "audit_status": "Note",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/libraries/SignatureVerification.sol",
+   "code_quote": "            } else if (signature.length == 64) {\n                // EIP-2098\n                bytes32 vs;\n                (r, vs) = abi.decode(signature, (bytes32, bytes32));\n                s = vs & UPPER_BIT_MASK;\n                v = uint8(uint256(vs >> 255)) + 27;",
+   "audit_quote": "In the Version 2 of the code the SignatureVerification.verify function accepts EIP-2098 compact 64 byte signature in addition to the traditional 65 byte signature format. If the replay protection mechanism is implemented using the signature itself, an attack can be performed.",
+   "reason": "The deployed verifier still accepts compact signatures and performs no s-value range check; Permit2 itself avoids the misuse by using nonces.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     30,
+     35
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/SignatureVerification.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-permit2",
+   "finding_id": "7.3",
+   "title": "invalidateUnorderedNonces possible arguments",
+   "severity": "Note",
+   "audit_status": "Note",
+   "verdict": "STILL LIVE",
+   "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+   "file": "src/SignatureTransfer.sol",
+   "code_quote": "    function invalidateUnorderedNonces(uint256 wordPos, uint256 mask) external {\n        nonceBitmap[msg.sender][wordPos] |= mask;",
+   "audit_quote": "SignatureTransfer.invalidateUnorderedNonces can invalidate nonces with wordPos values up to uint256.max. However _useUnorderedNonce can only invalidate up to uint248.max.",
+   "reason": "The deployed invalidator still accepts a full uint256 wordPos, while nonce use derives wordPos through uint248(nonce >> 8).",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     130,
+     131
+    ],
+    "address_ok": true,
+    "resolved_file": "src/SignatureTransfer.sol",
+    "verified": true
+   }
+  }
+ ]
+}

@@ -46,32 +46,55 @@ The prompts, holdover pass and verification gate were frozen at commit `4e0f72e`
 
 ## Results
 
-| | K3 Capital sBOLD | Uniswap v4 |
-|---|---|---|
-| Pass 1 input | 90,678 tokens | 267,198 tokens |
-| Pass 1 time | 358 s (low effort) | 1,125 s (high effort) |
-| Findings judged | 37 | 291 |
-| Quotes verified verbatim | 36 of 37 | 236 of 291 |
-| Final verdicts | 11 STILL LIVE, 4 CHANGED, 22 FIXED | 91 STILL LIVE, 27 CHANGED, 149 FIXED, 24 not deployed |
-| Holdover pass | 24 FIXED re-checked, 2 overturned | 155 FIXED re-checked, 6 overturned, 2 blocked by the verification gate |
+All runs are saved in `data/runs`. Pass 1 used low reasoning effort, except Uniswap, which used high.
 
-Ground truth (4 hand-checked findings):
+| | K3 Capital sBOLD | Uniswap v4 | Morpho Blue | Permit2 |
+|---|---|---|---|---|
+| Set | tuned | tuned | held-out | held-out |
+| Pass 1 input | 90,678 tokens | 267,198 tokens | 64,937 tokens | 45,123 tokens |
+| Pass 1 time | 358 s | 1,125 s | 800 s | 991 s |
+| Findings judged | 37 | 291 | 55 | 65 |
+| Quotes verified | 36 | 239 | 44 | 50 |
+| Holdover pass | 24 re-checked, 2 overturned | 155 re-checked, 8 overturned, 2 blocked by the gate | 8 re-checked, 0 overturned | 35 re-checked, 1 overturned, blocked by the gate |
+
+### Ground truth
+
+**Tuned set** (4 findings; the holdover pass was designed here):
 
 | Finding | Expected | Pass 1 | Pass 1 + holdover pass | Retrieval baseline |
 |---|---|---|---|---|
 | K3 CS-SBOLD-001 | CHANGED | FIXED ✗ | CHANGED ✓ | STILL LIVE ✗ |
-| K3 CS-SBOLD-013 | FIXED | FIXED ✓ | FIXED ✓ | CHANGED ✗ |
+| K3 CS-SBOLD-013 | FIXED | ✓ | ✓ | CHANGED ✗ |
 | Uniswap dynamic LP fee event | STILL LIVE | ✓ | ✓ | ✓ |
 | Uniswap collectProtocolFees event | STILL LIVE | ✓ | ✓ | ✓ |
 | Score | | 3/4 | 4/4 | 2/4 |
 
-What these numbers show and don't show:
-- Pass 1 marked the K3 headline finding FIXED, because the reentrancy path the audit described is closed. The holdover pass was written after that miss, so its 4/4 is tuned on this set and isn't an independent result.
-- On Uniswap, the holdover pass overturned 8 of 155 FIXED verdicts. One I checked by hand is right: OpenZeppelin N-11 (state variable visibility) is marked resolved, but deployed `CurrencyReserves.sol` line 11 still declares `bytes32 constant RESERVES_OF_SLOT` with no visibility. Two cited code that isn't deployed. The verification gate now blocks any overturn whose own quotes don't verify, so those two keep their pass 1 verdict.
-- The baseline sees about 4K tokens per finding. It failed both K3 items: it couldn't see that the guard exists elsewhere, and it misread a fixed override as a partial fix.
-- 55 Uniswap quotes didn't verify, mostly audit quotes that the PDF layout broke across columns. Those findings are shown with a ✗ mark, not hidden.
+**Held-out set** (7 findings, labelled and committed in `eee7561` before any run, method frozen at `4e0f72e`):
 
-Raw model output for every run is in `data/runs/*/content*.txt`, and parsed, verified results are in `data/runs/*/result.json`.
+| Finding | Expected | Pass 1 | Pass 1 + holdover pass | Retrieval baseline |
+|---|---|---|---|---|
+| Morpho 3.2.1 IRM not queried at zero borrows | FIXED | ✓ | ✓ | ✓ |
+| Morpho 3.5.6 bad-debt underflow by 1 | FIXED | CHANGED ✗ | CHANGED ✗ | ✓ |
+| Morpho 3.1.1 token without code | FIXED | ✓ | ✓ | ✓ |
+| Morpho 3.1.4 first borrower share inflation | STILL LIVE | ✓ | ✓ | ✓ |
+| Permit2 5.1 approval race | STILL LIVE | ✓ | ✓ | ✓ |
+| Permit2 6.1 Permit2Lib casting | NOT IN DEPLOYED CODE | ✓ | ✓ | ✓ |
+| Permit2 6.2 Permit2Lib CALL | NOT IN DEPLOYED CODE | ✓ | ✓ | ✓ |
+| Score | | 6/7 | 6/7 | 7/7 |
+
+What this shows, plainly:
+- On the held-out set, the retrieval baseline did as well as or better than full context (7/7 against 6/7). These findings each sit in one place in the code, so the top-8 chunks hold the answer. Full context earned its keep only on the K3 case, where the fix (a guard in one file) and the surviving weakness (a check in another file) are far apart. With this little data, Holdover doesn't beat retrieval on accuracy in general.
+- What full context adds is coverage. One request lists and judges every finding in every audit (448 findings across four protocols), including findings nobody thought to ask about. The baseline only answers the questions you give it, one finding at a time.
+- The holdover pass made no false flips on the held-out FIXED labels (0 of 3), and its one held-out overturn was blocked by the verification gate.
+- The Morpho 3.5.6 miss: the audit flagged a direct subtraction that could underflow by 1. The deployed code still subtracts directly, but caps the amount with `min()` first, which removes the underflow. Holdover called that CHANGED. Our label says FIXED.
+- A combined run with all four protocols in one request (466,468 tokens, 291 s) only reported K3's 37 findings, the first protocol in the input, and skipped the rest. One request can read about 470K tokens, but it won't judge 450 findings in a single answer, so Holdover runs one request per protocol.
+- Total input across the four per-protocol runs is about 468K tokens, under the 1M+ some other entries use.
+
+Fixes made after scoring (no model calls, disclosed here):
+- The scorer's keyword match could pick the wrong finding (it matched Morpho 3.5.3 for 3.5.6). It now requires the same audit and tries the exact finding id first. Scores above use the fixed scorer.
+- The ABDK Permit2 PDF extracts as letter-spaced text ("C V F - 4 8"), so correct quotes failed the check (4 of 65 verified). The verifier now also accepts an exact match with all whitespace removed, shown in the app as "found (ignoring PDF letter spacing)". Permit2 then verifies 50 of 65.
+
+Two streams were cut by a connection reset (K3 at high effort, Morpho pass 1). Both were re-run at low effort, and the cut logs are kept.
 
 ## Run it
 
@@ -95,8 +118,7 @@ To check another protocol, add it to `pipeline/cases.json` with its chain id, ad
 
 - Verdicts are model output. A verified quote proves the text exists, not that the verdict is right, so read the evidence.
 - Savant reasons for 5 to 20 minutes per run. The web page shows saved runs and replays their recorded progress instead of calling the API live.
-- The ground truth is small: 4 hand-checked findings across 2 protocols. The holdover pass was written after pass 1 missed the K3 headline finding, so its score on this set is tuned, not independent. The Uniswap holdover pass shows whether it over-flips real fixes.
-- A stream once dropped with a connection reset after about 8 minutes at high effort. The pipeline saves the stream log, so a failed run can be inspected and re-run.
+- The ground truth is small: 11 hand-checked findings across 4 protocols, 7 of them held out.
 - Only Sourcify-verified contracts are supported for now.
 
 ## License

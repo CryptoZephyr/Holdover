@@ -1,0 +1,3370 @@
+{
+ "meta": {
+  "usage": {
+   "prompt_tokens": 64937,
+   "completion_tokens": 26302,
+   "total_tokens": 91239,
+   "prompt_tokens_details": {
+    "cached_tokens": 64896
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 16902
+   }
+  },
+  "latency_s": 800.4,
+  "first_content_s": 495.0,
+  "model": "subq-savant-1.4",
+  "effort": "low",
+  "events": 26303,
+  "timeline": [
+   [
+    3.3,
+    100,
+    0
+   ],
+   [
+    7.7,
+    200,
+    0
+   ],
+   [
+    11.0,
+    300,
+    0
+   ],
+   [
+    14.6,
+    400,
+    0
+   ],
+   [
+    18.7,
+    500,
+    0
+   ],
+   [
+    22.5,
+    600,
+    0
+   ],
+   [
+    25.0,
+    700,
+    0
+   ],
+   [
+    28.0,
+    800,
+    0
+   ],
+   [
+    31.4,
+    900,
+    0
+   ],
+   [
+    34.1,
+    1000,
+    0
+   ],
+   [
+    37.3,
+    1100,
+    0
+   ],
+   [
+    39.8,
+    1200,
+    0
+   ],
+   [
+    43.3,
+    1300,
+    0
+   ],
+   [
+    45.8,
+    1400,
+    0
+   ],
+   [
+    48.9,
+    1500,
+    0
+   ],
+   [
+    51.4,
+    1600,
+    0
+   ],
+   [
+    54.1,
+    1700,
+    0
+   ],
+   [
+    59.6,
+    1800,
+    0
+   ],
+   [
+    63.1,
+    1900,
+    0
+   ],
+   [
+    66.2,
+    2000,
+    0
+   ],
+   [
+    71.3,
+    2100,
+    0
+   ],
+   [
+    73.8,
+    2200,
+    0
+   ],
+   [
+    77.9,
+    2300,
+    0
+   ],
+   [
+    80.3,
+    2400,
+    0
+   ],
+   [
+    83.8,
+    2500,
+    0
+   ],
+   [
+    86.2,
+    2600,
+    0
+   ],
+   [
+    89.5,
+    2700,
+    0
+   ],
+   [
+    92.3,
+    2800,
+    0
+   ],
+   [
+    94.7,
+    2900,
+    0
+   ],
+   [
+    97.3,
+    3000,
+    0
+   ],
+   [
+    100.1,
+    3100,
+    0
+   ],
+   [
+    103.5,
+    3200,
+    0
+   ],
+   [
+    106.1,
+    3300,
+    0
+   ],
+   [
+    108.8,
+    3400,
+    0
+   ],
+   [
+    113.1,
+    3500,
+    0
+   ],
+   [
+    115.9,
+    3600,
+    0
+   ],
+   [
+    118.9,
+    3700,
+    0
+   ],
+   [
+    121.7,
+    3800,
+    0
+   ],
+   [
+    124.0,
+    3900,
+    0
+   ],
+   [
+    127.3,
+    4000,
+    0
+   ],
+   [
+    129.8,
+    4100,
+    0
+   ],
+   [
+    132.1,
+    4200,
+    0
+   ],
+   [
+    134.4,
+    4300,
+    0
+   ],
+   [
+    136.9,
+    4400,
+    0
+   ],
+   [
+    139.2,
+    4500,
+    0
+   ],
+   [
+    141.6,
+    4600,
+    0
+   ],
+   [
+    144.0,
+    4700,
+    0
+   ],
+   [
+    148.4,
+    4800,
+    0
+   ],
+   [
+    150.8,
+    4900,
+    0
+   ],
+   [
+    153.3,
+    5000,
+    0
+   ],
+   [
+    155.8,
+    5100,
+    0
+   ],
+   [
+    158.0,
+    5200,
+    0
+   ],
+   [
+    161.5,
+    5300,
+    0
+   ],
+   [
+    164.6,
+    5400,
+    0
+   ],
+   [
+    167.7,
+    5500,
+    0
+   ],
+   [
+    170.5,
+    5600,
+    0
+   ],
+   [
+    172.9,
+    5700,
+    0
+   ],
+   [
+    175.9,
+    5800,
+    0
+   ],
+   [
+    178.9,
+    5900,
+    0
+   ],
+   [
+    181.4,
+    6000,
+    0
+   ],
+   [
+    183.8,
+    6100,
+    0
+   ],
+   [
+    186.8,
+    6200,
+    0
+   ],
+   [
+    190.0,
+    6300,
+    0
+   ],
+   [
+    192.9,
+    6400,
+    0
+   ],
+   [
+    195.9,
+    6500,
+    0
+   ],
+   [
+    199.5,
+    6600,
+    0
+   ],
+   [
+    201.9,
+    6700,
+    0
+   ],
+   [
+    204.8,
+    6800,
+    0
+   ],
+   [
+    207.4,
+    6900,
+    0
+   ],
+   [
+    209.8,
+    7000,
+    0
+   ],
+   [
+    212.4,
+    7100,
+    0
+   ],
+   [
+    214.7,
+    7200,
+    0
+   ],
+   [
+    217.1,
+    7300,
+    0
+   ],
+   [
+    219.7,
+    7400,
+    0
+   ],
+   [
+    223.7,
+    7500,
+    0
+   ],
+   [
+    226.3,
+    7600,
+    0
+   ],
+   [
+    228.9,
+    7700,
+    0
+   ],
+   [
+    232.2,
+    7800,
+    0
+   ],
+   [
+    235.4,
+    7900,
+    0
+   ],
+   [
+    238.1,
+    8000,
+    0
+   ],
+   [
+    241.9,
+    8100,
+    0
+   ],
+   [
+    244.7,
+    8200,
+    0
+   ],
+   [
+    247.6,
+    8300,
+    0
+   ],
+   [
+    250.1,
+    8400,
+    0
+   ],
+   [
+    252.9,
+    8500,
+    0
+   ],
+   [
+    255.5,
+    8600,
+    0
+   ],
+   [
+    258.9,
+    8700,
+    0
+   ],
+   [
+    261.2,
+    8800,
+    0
+   ],
+   [
+    263.4,
+    8900,
+    0
+   ],
+   [
+    266.2,
+    9000,
+    0
+   ],
+   [
+    268.7,
+    9100,
+    0
+   ],
+   [
+    271.8,
+    9200,
+    0
+   ],
+   [
+    277.1,
+    9300,
+    0
+   ],
+   [
+    281.1,
+    9400,
+    0
+   ],
+   [
+    284.5,
+    9500,
+    0
+   ],
+   [
+    288.4,
+    9600,
+    0
+   ],
+   [
+    291.8,
+    9700,
+    0
+   ],
+   [
+    294.5,
+    9800,
+    0
+   ],
+   [
+    297.4,
+    9900,
+    0
+   ],
+   [
+    299.9,
+    10000,
+    0
+   ],
+   [
+    302.8,
+    10100,
+    0
+   ],
+   [
+    305.9,
+    10200,
+    0
+   ],
+   [
+    309.5,
+    10300,
+    0
+   ],
+   [
+    313.0,
+    10400,
+    0
+   ],
+   [
+    316.2,
+    10500,
+    0
+   ],
+   [
+    318.7,
+    10600,
+    0
+   ],
+   [
+    322.5,
+    10700,
+    0
+   ],
+   [
+    324.9,
+    10800,
+    0
+   ],
+   [
+    327.5,
+    10900,
+    0
+   ],
+   [
+    329.8,
+    11000,
+    0
+   ],
+   [
+    332.5,
+    11100,
+    0
+   ],
+   [
+    336.0,
+    11200,
+    0
+   ],
+   [
+    339.6,
+    11300,
+    0
+   ],
+   [
+    342.3,
+    11400,
+    0
+   ],
+   [
+    345.0,
+    11500,
+    0
+   ],
+   [
+    348.4,
+    11600,
+    0
+   ],
+   [
+    350.9,
+    11700,
+    0
+   ],
+   [
+    354.5,
+    11800,
+    0
+   ],
+   [
+    357.3,
+    11900,
+    0
+   ],
+   [
+    360.6,
+    12000,
+    0
+   ],
+   [
+    363.4,
+    12100,
+    0
+   ],
+   [
+    366.0,
+    12200,
+    0
+   ],
+   [
+    368.9,
+    12300,
+    0
+   ],
+   [
+    371.7,
+    12400,
+    0
+   ],
+   [
+    374.3,
+    12500,
+    0
+   ],
+   [
+    376.7,
+    12600,
+    0
+   ],
+   [
+    379.9,
+    12700,
+    0
+   ],
+   [
+    382.9,
+    12800,
+    0
+   ],
+   [
+    385.8,
+    12900,
+    0
+   ],
+   [
+    388.7,
+    13000,
+    0
+   ],
+   [
+    391.3,
+    13100,
+    0
+   ],
+   [
+    394.2,
+    13200,
+    0
+   ],
+   [
+    396.9,
+    13300,
+    0
+   ],
+   [
+    401.0,
+    13400,
+    0
+   ],
+   [
+    403.8,
+    13500,
+    0
+   ],
+   [
+    406.0,
+    13600,
+    0
+   ],
+   [
+    408.8,
+    13700,
+    0
+   ],
+   [
+    411.1,
+    13800,
+    0
+   ],
+   [
+    415.1,
+    13900,
+    0
+   ],
+   [
+    418.3,
+    14000,
+    0
+   ],
+   [
+    421.2,
+    14100,
+    0
+   ],
+   [
+    423.7,
+    14200,
+    0
+   ],
+   [
+    426.1,
+    14300,
+    0
+   ],
+   [
+    428.3,
+    14400,
+    0
+   ],
+   [
+    430.8,
+    14500,
+    0
+   ],
+   [
+    433.7,
+    14600,
+    0
+   ],
+   [
+    436.1,
+    14700,
+    0
+   ],
+   [
+    438.6,
+    14800,
+    0
+   ],
+   [
+    440.9,
+    14900,
+    0
+   ],
+   [
+    443.6,
+    15000,
+    0
+   ],
+   [
+    446.3,
+    15100,
+    0
+   ],
+   [
+    449.4,
+    15200,
+    0
+   ],
+   [
+    452.5,
+    15300,
+    0
+   ],
+   [
+    455.0,
+    15400,
+    0
+   ],
+   [
+    457.0,
+    15500,
+    0
+   ],
+   [
+    460.1,
+    15600,
+    0
+   ],
+   [
+    462.3,
+    15700,
+    0
+   ],
+   [
+    464.4,
+    15800,
+    0
+   ],
+   [
+    467.5,
+    15900,
+    0
+   ],
+   [
+    469.8,
+    16000,
+    0
+   ],
+   [
+    472.3,
+    16100,
+    0
+   ],
+   [
+    475.5,
+    16200,
+    0
+   ],
+   [
+    478.0,
+    16300,
+    0
+   ],
+   [
+    481.1,
+    16400,
+    0
+   ],
+   [
+    484.4,
+    16500,
+    0
+   ],
+   [
+    486.9,
+    16600,
+    0
+   ],
+   [
+    489.8,
+    16700,
+    0
+   ],
+   [
+    492.1,
+    16800,
+    0
+   ],
+   [
+    494.6,
+    16900,
+    0
+   ],
+   [
+    497.9,
+    17000,
+    286
+   ],
+   [
+    501.0,
+    17100,
+    717
+   ],
+   [
+    503.8,
+    17200,
+    1058
+   ],
+   [
+    506.0,
+    17300,
+    1538
+   ],
+   [
+    508.2,
+    17400,
+    1875
+   ],
+   [
+    510.4,
+    17500,
+    2252
+   ],
+   [
+    512.6,
+    17600,
+    2677
+   ],
+   [
+    514.7,
+    17700,
+    3010
+   ],
+   [
+    516.9,
+    17800,
+    3355
+   ],
+   [
+    519.9,
+    17900,
+    3752
+   ],
+   [
+    522.0,
+    18000,
+    4046
+   ],
+   [
+    524.3,
+    18100,
+    4468
+   ],
+   [
+    527.4,
+    18200,
+    4774
+   ],
+   [
+    529.8,
+    18300,
+    5168
+   ],
+   [
+    533.2,
+    18400,
+    5525
+   ],
+   [
+    537.5,
+    18500,
+    5827
+   ],
+   [
+    541.7,
+    18600,
+    6264
+   ],
+   [
+    544.1,
+    18700,
+    6580
+   ],
+   [
+    547.9,
+    18800,
+    7063
+   ],
+   [
+    550.7,
+    18900,
+    7369
+   ],
+   [
+    553.9,
+    19000,
+    7790
+   ],
+   [
+    557.0,
+    19100,
+    8153
+   ],
+   [
+    560.1,
+    19200,
+    8488
+   ],
+   [
+    563.0,
+    19300,
+    8862
+   ],
+   [
+    566.3,
+    19400,
+    9206
+   ],
+   [
+    569.1,
+    19500,
+    9517
+   ],
+   [
+    572.3,
+    19600,
+    9898
+   ],
+   [
+    574.5,
+    19700,
+    10271
+   ],
+   [
+    579.7,
+    19800,
+    10584
+   ],
+   [
+    582.6,
+    19900,
+    11024
+   ],
+   [
+    585.3,
+    20000,
+    11345
+   ],
+   [
+    587.8,
+    20100,
+    11782
+   ],
+   [
+    590.3,
+    20200,
+    12101
+   ],
+   [
+    592.8,
+    20300,
+    12480
+   ],
+   [
+    596.4,
+    20400,
+    12870
+   ],
+   [
+    599.4,
+    20500,
+    13187
+   ],
+   [
+    602.9,
+    20600,
+    13653
+   ],
+   [
+    605.2,
+    20700,
+    13964
+   ],
+   [
+    609.7,
+    20800,
+    14394
+   ],
+   [
+    614.6,
+    20900,
+    14681
+   ],
+   [
+    618.2,
+    21000,
+    15039
+   ],
+   [
+    621.5,
+    21100,
+    15408
+   ],
+   [
+    624.4,
+    21200,
+    15767
+   ],
+   [
+    627.5,
+    21300,
+    16165
+   ],
+   [
+    632.8,
+    21400,
+    16458
+   ],
+   [
+    635.6,
+    21500,
+    16920
+   ],
+   [
+    638.2,
+    21600,
+    17226
+   ],
+   [
+    640.9,
+    21700,
+    17649
+   ],
+   [
+    645.6,
+    21800,
+    17937
+   ],
+   [
+    648.1,
+    21900,
+    18336
+   ],
+   [
+    651.3,
+    22000,
+    18682
+   ],
+   [
+    654.9,
+    22100,
+    19002
+   ],
+   [
+    657.5,
+    22200,
+    19373
+   ],
+   [
+    659.9,
+    22300,
+    19683
+   ],
+   [
+    662.7,
+    22400,
+    20089
+   ],
+   [
+    667.0,
+    22500,
+    20374
+   ],
+   [
+    670.5,
+    22600,
+    20700
+   ],
+   [
+    673.5,
+    22700,
+    21111
+   ],
+   [
+    676.3,
+    22800,
+    21419
+   ],
+   [
+    680.3,
+    22900,
+    21828
+   ],
+   [
+    683.1,
+    23000,
+    22123
+   ],
+   [
+    686.0,
+    23100,
+    22502
+   ],
+   [
+    689.0,
+    23200,
+    22824
+   ],
+   [
+    692.7,
+    23300,
+    23144
+   ],
+   [
+    697.4,
+    23400,
+    23548
+   ],
+   [
+    700.0,
+    23500,
+    23884
+   ],
+   [
+    703.4,
+    23600,
+    24303
+   ],
+   [
+    707.1,
+    23700,
+    24615
+   ],
+   [
+    711.0,
+    23800,
+    25022
+   ],
+   [
+    714.2,
+    23900,
+    25350
+   ],
+   [
+    717.3,
+    24000,
+    25768
+   ],
+   [
+    720.7,
+    24100,
+    26138
+   ],
+   [
+    723.8,
+    24200,
+    26467
+   ],
+   [
+    728.0,
+    24300,
+    26851
+   ],
+   [
+    732.0,
+    24400,
+    27147
+   ],
+   [
+    735.3,
+    24500,
+    27503
+   ],
+   [
+    739.6,
+    24600,
+    27898
+   ],
+   [
+    742.9,
+    24700,
+    28287
+   ],
+   [
+    745.8,
+    24800,
+    28707
+   ],
+   [
+    748.6,
+    24900,
+    29003
+   ],
+   [
+    752.7,
+    25000,
+    29433
+   ],
+   [
+    755.5,
+    25100,
+    29789
+   ],
+   [
+    758.8,
+    25200,
+    30123
+   ],
+   [
+    762.3,
+    25300,
+    30592
+   ],
+   [
+    764.9,
+    25400,
+    30911
+   ],
+   [
+    768.5,
+    25500,
+    31335
+   ],
+   [
+    771.5,
+    25600,
+    31675
+   ],
+   [
+    774.7,
+    25700,
+    31991
+   ],
+   [
+    778.2,
+    25800,
+    32437
+   ],
+   [
+    782.5,
+    25900,
+    32747
+   ],
+   [
+    785.9,
+    26000,
+    33207
+   ],
+   [
+    789.4,
+    26100,
+    33591
+   ],
+   [
+    793.9,
+    26200,
+    33994
+   ],
+   [
+    800.3,
+    26300,
+    34370
+   ]
+  ],
+  "cases": [
+   "morpho-blue"
+  ],
+  "prompt_chars": 254923,
+  "findings": 55,
+  "verified": 44,
+  "run_at": "2026-12-16T20:13:43Z",
+  "pass2": {
+   "usage": {
+    "prompt_tokens": 65074,
+    "completion_tokens": 7934,
+    "total_tokens": 73008,
+    "prompt_tokens_details": {
+     "cached_tokens": 64384
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5830
+    }
+   },
+   "latency_s": 259.8,
+   "first_content_s": 190.3,
+   "effort": "low",
+   "events": 7935,
+   "timeline": [
+    [
+     4.2,
+     100,
+     0
+    ],
+    [
+     7.8,
+     200,
+     0
+    ],
+    [
+     11.1,
+     300,
+     0
+    ],
+    [
+     14.2,
+     400,
+     0
+    ],
+    [
+     17.2,
+     500,
+     0
+    ],
+    [
+     20.5,
+     600,
+     0
+    ],
+    [
+     24.2,
+     700,
+     0
+    ],
+    [
+     28.1,
+     800,
+     0
+    ],
+    [
+     30.9,
+     900,
+     0
+    ],
+    [
+     33.8,
+     1000,
+     0
+    ],
+    [
+     36.5,
+     1100,
+     0
+    ],
+    [
+     40.0,
+     1200,
+     0
+    ],
+    [
+     43.2,
+     1300,
+     0
+    ],
+    [
+     46.1,
+     1400,
+     0
+    ],
+    [
+     48.9,
+     1500,
+     0
+    ],
+    [
+     51.8,
+     1600,
+     0
+    ],
+    [
+     54.2,
+     1700,
+     0
+    ],
+    [
+     60.4,
+     1800,
+     0
+    ],
+    [
+     63.1,
+     1900,
+     0
+    ],
+    [
+     65.8,
+     2000,
+     0
+    ],
+    [
+     68.5,
+     2100,
+     0
+    ],
+    [
+     71.3,
+     2200,
+     0
+    ],
+    [
+     74.4,
+     2300,
+     0
+    ],
+    [
+     77.0,
+     2400,
+     0
+    ],
+    [
+     79.8,
+     2500,
+     0
+    ],
+    [
+     82.7,
+     2600,
+     0
+    ],
+    [
+     85.2,
+     2700,
+     0
+    ],
+    [
+     87.9,
+     2800,
+     0
+    ],
+    [
+     90.6,
+     2900,
+     0
+    ],
+    [
+     93.1,
+     3000,
+     0
+    ],
+    [
+     97.5,
+     3100,
+     0
+    ],
+    [
+     103.4,
+     3200,
+     0
+    ],
+    [
+     106.3,
+     3300,
+     0
+    ],
+    [
+     110.0,
+     3400,
+     0
+    ],
+    [
+     114.3,
+     3500,
+     0
+    ],
+    [
+     117.7,
+     3600,
+     0
+    ],
+    [
+     121.8,
+     3700,
+     0
+    ],
+    [
+     124.9,
+     3800,
+     0
+    ],
+    [
+     129.2,
+     3900,
+     0
+    ],
+    [
+     132.6,
+     4000,
+     0
+    ],
+    [
+     135.3,
+     4100,
+     0
+    ],
+    [
+     138.5,
+     4200,
+     0
+    ],
+    [
+     141.6,
+     4300,
+     0
+    ],
+    [
+     144.3,
+     4400,
+     0
+    ],
+    [
+     147.1,
+     4500,
+     0
+    ],
+    [
+     151.0,
+     4600,
+     0
+    ],
+    [
+     153.7,
+     4700,
+     0
+    ],
+    [
+     157.2,
+     4800,
+     0
+    ],
+    [
+     159.7,
+     4900,
+     0
+    ],
+    [
+     162.7,
+     5000,
+     0
+    ],
+    [
+     166.6,
+     5100,
+     0
+    ],
+    [
+     170.0,
+     5200,
+     0
+    ],
+    [
+     172.8,
+     5300,
+     0
+    ],
+    [
+     176.4,
+     5400,
+     0
+    ],
+    [
+     179.9,
+     5500,
+     0
+    ],
+    [
+     183.5,
+     5600,
+     0
+    ],
+    [
+     186.0,
+     5700,
+     0
+    ],
+    [
+     189.3,
+     5800,
+     0
+    ],
+    [
+     191.7,
+     5900,
+     241
+    ],
+    [
+     194.8,
+     6000,
+     504
+    ],
+    [
+     198.1,
+     6100,
+     874
+    ],
+    [
+     201.6,
+     6200,
+     1267
+    ],
+    [
+     204.7,
+     6300,
+     1553
+    ],
+    [
+     207.6,
+     6400,
+     1972
+    ],
+    [
+     210.5,
+     6500,
+     2280
+    ],
+    [
+     212.9,
+     6600,
+     2681
+    ],
+    [
+     216.7,
+     6700,
+     2984
+    ],
+    [
+     220.2,
+     6800,
+     3332
+    ],
+    [
+     223.4,
+     6900,
+     3736
+    ],
+    [
+     226.8,
+     7000,
+     4061
+    ],
+    [
+     229.8,
+     7100,
+     4505
+    ],
+    [
+     233.7,
+     7200,
+     4969
+    ],
+    [
+     236.3,
+     7300,
+     5300
+    ],
+    [
+     239.1,
+     7400,
+     5615
+    ],
+    [
+     242.8,
+     7500,
+     6050
+    ],
+    [
+     246.2,
+     7600,
+     6409
+    ],
+    [
+     250.8,
+     7700,
+     6699
+    ],
+    [
+     254.5,
+     7800,
+     7070
+    ],
+    [
+     259.0,
+     7900,
+     7374
+    ]
+   ],
+   "rechecked": 8,
+   "overturned": 0,
+   "run_at": "2026-12-16T20:18:03Z",
+   "overturned_unconfirmed": 0,
+   "overturned_confirmed": 0
+  }
+ },
+ "findings": [
+  {
+   "audit": "oz-blue",
+   "finding_id": "H-01",
+   "title": "Bad Debt Socialization Can Be Maliciously Skipped",
+   "severity": "High Severity",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "if (position[id][borrower].collateral == 0) {",
+   "audit_quote": "This attack was made possible because the current implementation only socializes debt when a position is fully liquidated, but not on partial liquidations.",
+   "reason": "Bad debt is still realized only when collateral reaches zero, so partial liquidations can still avoid socialization.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     392,
+     392
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "M-01",
+   "title": "Fees Can Be Avoided by Creating New Markets",
+   "severity": "Medium Severity",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "function createMarket(MarketParams memory marketParams) external {",
+   "audit_quote": "If liquidity providers see that a fee has just been configured for their market of choice, they are incentivized to create a brand new market, where the fee is by default set to zero, and migrate their liquidity to the new market as soon as it becomes available.",
+   "reason": "Market creation remains permissionless and does not prevent duplicate markets that avoid a configured fee.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     150,
+     150
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "L-01",
+   "title": "Multiple Pragma Statements Span Several Minor Versions of Solidity",
+   "severity": "Low Severity",
+   "audit_status": "Partially resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/interfaces/IERC20.sol",
+   "code_quote": "pragma solidity >=0.5.0;",
+   "audit_quote": "Using a pragma statement that spans several minor Solidity versions can lead to unpredictable behavior due to differences in features, bug fixes, deprecation, and compatibility between minor versions.",
+   "reason": "Interfaces still use a floating pragma spanning many Solidity versions.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     2,
+     2
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IERC20.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "L-02",
+   "title": "require Statements With Multiple Conditions",
+   "severity": "Low Severity",
+   "audit_status": "Partially resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "require(signatory != address(0) && authorization.authorizer == signatory, ErrorsLib.INVALID_SIGNATURE);",
+   "audit_quote": "Throughout the codebase there are require statements that require multiple conditions to be satisfied.",
+   "reason": "Signature verification still combines two conditions in one require.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     455,
+     455
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "L-03",
+   "title": "Missing Docstrings",
+   "severity": "Low Severity",
+   "audit_status": "Partially resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/SafeTransferLib.sol",
+   "code_quote": "function safeTransfer(IERC20 token, address to, uint256 value) internal {",
+   "audit_quote": "Throughout the codebase there are several parts that do not have docstrings.",
+   "reason": "SafeTransferLib transfer helpers still lack NatSpec documentation.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     19,
+     19
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/SafeTransferLib.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "L-04",
+   "title": "Precision Loss Due to Decimals Management",
+   "severity": "Low Severity",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/ConstantsLib.sol",
+   "code_quote": "uint256 constant ORACLE_PRICE_SCALE = 1e36;",
+   "audit_quote": "In order to avoid these scenarios, consider deciding whether the oracle price scaling factor should be a function on the decimals delta between both tokens rather than a fixed value of 36.",
+   "reason": "Oracle price scale remains fixed at 1e36.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     8,
+     8
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/ConstantsLib.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "L-05",
+   "title": "Replay Attacks Are Possible After Hardforks",
+   "severity": "Low Severity",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "DOMAIN_SEPARATOR = keccak256(abi.encode(DOMAIN_TYPEHASH, block.chainid, address(this)));",
+   "audit_quote": "If a hard fork takes place after the contract's deployment, the chainId value used to compute the EIP-712 domain typehash will not be modified, so any signature used on the main chain will be replayable on the forked chain.",
+   "reason": "The domain separator is still computed once in the constructor using the then-current chainid.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     78,
+     78
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "L-06",
+   "title": "Missing Assumptions",
+   "severity": "Low Severity",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "address signatory = ecrecover(digest, signature.v, signature.r, signature.s);",
+   "audit_quote": "However, we identified some potential threats that should be added as additional assumptions:",
+   "reason": "Only ecrecover is supported, so EIP-1271/account-abstraction assumptions remain unaddressed.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     453,
+     453
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "L-07",
+   "title": "Lack of Input Validation",
+   "severity": "Low Severity",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "require(receiver != address(0), ErrorsLib.ZERO_ADDRESS);",
+   "audit_quote": "There are some instances in the codebase where the input is not correctly sanitized:",
+   "reason": "Receiver checks still reject only zero, and createMarket still lacks oracle/token sanity checks.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     210,
+     210
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "L-08",
+   "title": "New Markets Are Susceptible to Griefing Attacks",
+   "severity": "Low Severity",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "require(market[id].totalBorrowAssets <= market[id].totalSupplyAssets, ErrorsLib.INSUFFICIENT_LIQUIDITY);",
+   "audit_quote": "Unfortunately, liquidity providers can become victims of a griefing attack by a malicious actor who may not want them to remove their liquidity.",
+   "reason": "Withdraw and borrow still depend on available liquidity and can be sandwiched.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     223,
+     223
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "L-09",
+   "title": "Rounding Error Might Prevent Borrowing at the Maximum Limit",
+   "severity": "Low Severity",
+   "audit_status": "Partially resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "uint256 borrowed = uint256(position[id][borrower].borrowShares).toAssetsUp(",
+   "audit_quote": "The issue is that when determining if the newly created position is healthy, the position's borrowShares value is read from storage and then converted back to assets by rounding it up again, causing a double round-up error which results in the calculated borrowed value being 1 wei larger than the actual borrowed amount and thus, incorrectly flagging the position as unhealthy.",
+   "reason": "The health check still rounds borrow shares up; only documentation was added.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     532,
+     532
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "N-01",
+   "title": "Non-Explicit Imports Are Used",
+   "severity": "Notes & Additional Information",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "import \"./libraries/ConstantsLib.sol\";",
+   "audit_quote": "The use of non-explicit imports in the codebase can decrease the clarity of the code, and may create naming conflicts between locally defined and imported variables.",
+   "reason": "ConstantsLib is still imported globally rather than with named import syntax.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     25,
+     25
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "N-02",
+   "title": "Variable Cast Is Unnecessary",
+   "severity": "Notes & Additional Information",
+   "audit_status": "Resolved",
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "function enableIrm(address irm) external onlyOwner {",
+   "audit_quote": "Within the Morpho contract, the irm variable in the enableIrm function is unnecessarily cast.",
+   "reason": "enableIrm now takes and uses the address directly without a cast.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     104,
+     104
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/Morpho.sol",
+    "code_quote": "function enableIrm(address irm) external onlyOwner {",
+    "audit_quote": "Within the Morpho contract, the irm variable in the enableIrm function is unnecessarily cast.",
+    "reason": "enableIrm now takes and uses the address directly without a cast."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     104,
+     104
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the irm variable in the enableIrm function is unnecessarily cast",
+     "status": "removed",
+     "file": "src/Morpho.sol",
+     "code_quote": "function enableIrm(address irm) external onlyOwner {\n        require(!isIrmEnabled[irm], ErrorsLib.ALREADY_SET);\n\n        isIrmEnabled[irm] = true;\n\n        emit EventsLib.EnableIrm(irm);\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       104,
+       110
+      ],
+      "address_ok": true,
+      "resolved_file": "src/Morpho.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "N-03",
+   "title": "Inconsistent Use of Named Return Variables",
+   "severity": "Notes & Additional Information",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/interfaces/IMorpho.sol",
+   "code_quote": "function extSloads(bytes32[] memory slots) external view returns (bytes32[] memory);",
+   "audit_quote": "In the IMorpho interface, some functions return named parameters while others do not.",
+   "reason": "The interface still mixes named and unnamed return values.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     292,
+     292
+    ],
+    "address_ok": true,
+    "resolved_file": "src/interfaces/IMorpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "N-04",
+   "title": "Unused Import",
+   "severity": "Notes & Additional Information",
+   "audit_status": "Resolved",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "Irm.sol",
+   "code_quote": "",
+   "audit_quote": "In Irm.sol the import WAD_INT is unused and could be removed.",
+   "reason": "Irm.sol is not part of the deployed Morpho source provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "N-05",
+   "title": "Duplicated Code",
+   "severity": "Notes & Additional Information",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "require(market[id].lastUpdate != 0, ErrorsLib.MARKET_NOT_CREATED);",
+   "audit_quote": "In the Morpho contract, there are many checks that are repeated in several places and can be isolated into internal functions or modifiers in order to reduce the code size and overall quality.",
+   "reason": "The same market-existence require remains repeated across functions.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     125,
+     125
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "N-06",
+   "title": "Use of Hardcoded Numbers",
+   "severity": "Notes & Additional Information",
+   "audit_status": "Resolved",
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/MarketParamsLib.sol",
+   "code_quote": "uint256 internal constant MARKET_PARAMS_BYTES_LENGTH = 5 * 32;",
+   "audit_quote": "If the MarketParams data structure ever changes, the number 5 in the assembly block will need to be updated too.",
+   "reason": "The hardcoded length is now a named constant used by the assembly.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     13,
+     13
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/MarketParamsLib.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/libraries/MarketParamsLib.sol",
+    "code_quote": "uint256 internal constant MARKET_PARAMS_BYTES_LENGTH = 5 * 32;",
+    "audit_quote": "If the MarketParams data structure ever changes, the number 5 in the assembly block will need to be updated too.",
+    "reason": "The hardcoded length is now a named constant used by the assembly."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     13,
+     13
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/MarketParamsLib.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the number 5 in the assembly block",
+     "status": "changed",
+     "file": "src/libraries/MarketParamsLib.sol",
+     "code_quote": "uint256 internal constant MARKET_PARAMS_BYTES_LENGTH = 5 * 32;\n\n    /// @notice Returns the id of the market `marketParams`.\n    function id(MarketParams memory marketParams) internal pure returns (Id marketParamsId) {\n        assembly (\"memory-safe\") {\n            marketParamsId := keccak256(marketParams, MARKET_PARAMS_BYTES_LENGTH)\n        }\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       13,
+       20
+      ],
+      "address_ok": true,
+      "resolved_file": "src/libraries/MarketParamsLib.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "N-07",
+   "title": "Market Existence Is Not Checked in MorphoBalancesLib",
+   "severity": "Notes & Additional Information",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/periphery/MorphoBalancesLib.sol",
+   "code_quote": "",
+   "audit_quote": "In the MorphoBalancesLib library, the majority of the functions rely on the internal expectedMarketBalances . However, this function calculates the Market id but never checks its existence.",
+   "reason": "MorphoBalancesLib is not part of the deployed source provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "oz-blue",
+   "finding_id": "N-08",
+   "title": "SafeTransferLib Does Not Revert on Zero Address",
+   "severity": "Notes & Additional Information",
+   "audit_status": "Acknowledged, not resolved",
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/SafeTransferLib.sol",
+   "code_quote": "require(address(token).code.length > 0, ErrorsLib.NO_CODE);",
+   "audit_quote": "Given the fact that market creation is a permissionless action, one can create a market where either the borrowableToken and/or the collateralToken are the zero address. In such case, the library fails in reverting any attempt to call transfer or transferFrom on the zero address.",
+   "reason": "Deployed SafeTransferLib now rejects token addresses with no code.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     20,
+     20
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/SafeTransferLib.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/libraries/SafeTransferLib.sol",
+    "code_quote": "require(address(token).code.length > 0, ErrorsLib.NO_CODE);",
+    "audit_quote": "Given the fact that market creation is a permissionless action, one can create a market where either the borrowableToken and/or the collateralToken are the zero address. In such case, the library fails in reverting any attempt to call transfer or transferFrom on the zero address.",
+    "reason": "Deployed SafeTransferLib now rejects token addresses with no code."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     20,
+     20
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/SafeTransferLib.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the returned data length is checked to be zero but not that the target contract's address is actually a contract with code in it",
+     "status": "changed",
+     "file": "src/libraries/SafeTransferLib.sol",
+     "code_quote": "require(address(token).code.length > 0, ErrorsLib.NO_CODE);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       20,
+       20
+      ],
+      "address_ok": true,
+      "resolved_file": "src/libraries/SafeTransferLib.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.1.1",
+   "title": "Withdrawal or borrowing of loan tokens can be griefed",
+   "severity": "High Risk",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "if (elapsed == 0) return;",
+   "audit_quote": "With the current implementation of Morpho interest does not accrue within the same block and one is not disallowed to borrow and repay in the same block.",
+   "reason": "Same-block borrow/repay still incurs no interest, so the griefing sandwich remains possible.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     485,
+     485
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.1.2",
+   "title": "Consider adding additional sanity checks in createMarket to ensure that a market is created with valid parameters",
+   "severity": "High Risk",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "function createMarket(MarketParams memory marketParams) external {",
+   "audit_quote": "The current implementation of createMarket is not covering all the marketParams attributes with sanity checks.",
+   "reason": "createMarket still checks only IRM, LLTV, and duplicate id.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     150,
+     150
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.1.3",
+   "title": "User's funds will be stuck forever if an enabled IRM breaks",
+   "severity": "High Risk",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "function enableIrm(address irm) external onlyOwner {",
+   "audit_quote": "This approach allows Morpho to have a fully permissionless protocol, but has the drawback of enabling the possibility to lock users funds in market that have been already created and, more importantly, to allowing the creation of markets that will be for sure broken in the scenario where an IRM stop working (it will revert when borrowRate is called).",
+   "reason": "IRMs can still be enabled but never disabled.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     104,
+     104
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.1.4",
+   "title": "First borrower of a Market can stop other users from borrowing by inflating totalBorrowShares",
+   "severity": "High Risk",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "market[id].totalBorrowShares += shares.toUint128();",
+   "audit_quote": "Attackers can stop other users from borrowing by inflating totalBorrowShares without borrowing.",
+   "reason": "The borrow-share inflation math remains; virtual shares mitigate but do not remove the documented manipulation.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     255,
+     255
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.2.1",
+   "title": "Morpho's lack of query for IRM when totalBorrowAssets == 0 is incompatible with the stateful IRM design",
+   "severity": "Medium Risk",
+   "audit_status": "Fixed",
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "uint256 borrowRate = IIrm(marketParams.irm).borrowRate(marketParams, market[id]);",
+   "audit_quote": "Morpho only queries the IRM contract when totalBorrowAssets is larger than 0.",
+   "reason": "Deployed code calls the IRM whenever an IRM is set, with no totalBorrowAssets guard.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     488,
+     488
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/Morpho.sol",
+    "code_quote": "uint256 borrowRate = IIrm(marketParams.irm).borrowRate(marketParams, market[id]);",
+    "audit_quote": "Morpho only queries the IRM contract when totalBorrowAssets is larger than 0.",
+    "reason": "Deployed code calls the IRM whenever an IRM is set, with no totalBorrowAssets guard."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     488,
+     488
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "Morpho only queries the IRM contract when totalBorrowAssets is larger than 0",
+     "status": "removed",
+     "file": "src/Morpho.sol",
+     "code_quote": "if (marketParams.irm != address(0)) {\n            uint256 borrowRate = IIrm(marketParams.irm).borrowRate(marketParams, market[id]);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       487,
+       488
+      ],
+      "address_ok": true,
+      "resolved_file": "src/Morpho.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.3.1",
+   "title": "asset<>shares conversion rounding results and possible side effects during repay and withdraw",
+   "severity": "Low Risk",
+   "audit_status": "Acknowledged/Documented",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "position[id][onBehalf].borrowShares -= shares.toUint128();",
+   "audit_quote": "The problem is that when the second conversion happens, it returns a value that is higher compared to what's stored in position[id][onBehalf].borrowShares and because of it the whole tx reverts to an underflow error.",
+   "reason": "The asset-to-share conversion and direct subtraction remain; only documentation was added.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     286,
+     286
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.3.2",
+   "title": "Users that borrow as much as possible (up to the LLTV threshold) will be liquidable in the very next block",
+   "severity": "Low Risk",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "return maxBorrow >= borrowed;",
+   "audit_quote": "This means that if a user borrows as much as it can borrow (given a collateral and LLTV), such user will be fully liquidable in the very next block as soon as the interest accrual can be triggered.",
+   "reason": "There is still no buffer between the borrow limit and the liquidation threshold.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     538,
+     538
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.3.3",
+   "title": "setAuthorizationWithSig is not fully compliant with the EIP-2612 standard",
+   "severity": "Low Risk",
+   "audit_status": "Fixed",
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "require(block.timestamp <= authorization.deadline, ErrorsLib.SIGNATURE_EXPIRED);",
+   "audit_quote": "The current implementation of setAuthorizationWithSig only allows the execution of the function if the block.timestamp is lower than the deadline and will revert if those values are equal (not following the standard definition).",
+   "reason": "The deployed check now allows block.timestamp equal to the deadline.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     448,
+     448
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/Morpho.sol",
+    "code_quote": "require(block.timestamp <= authorization.deadline, ErrorsLib.SIGNATURE_EXPIRED);",
+    "audit_quote": "The current implementation of setAuthorizationWithSig only allows the execution of the function if the block.timestamp is lower than the deadline and will revert if those values are equal (not following the standard definition).",
+    "reason": "The deployed check now allows block.timestamp equal to the deadline."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     448,
+     448
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The current implementation of setAuthorizationWithSig only allows the execution of the function if the block.timestamp is lower than the deadline and will revert if those values are equal",
+     "status": "changed",
+     "file": "src/Morpho.sol",
+     "code_quote": "require(block.timestamp <= authorization.deadline, ErrorsLib.SIGNATURE_EXPIRED);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       448,
+       448
+      ],
+      "address_ok": true,
+      "resolved_file": "src/Morpho.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.3.4",
+   "title": "Interest fees will be still accrued even when feeRecipient is set to address(0)",
+   "severity": "Low Risk",
+   "audit_status": "Acknowledged/Documented",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "position[id][feeRecipient].supplyShares += feeShares;",
+   "audit_quote": "Even when the such variable is updated to the address(0) value, fees across the markets will be accrued and removed from the interest earned by the suppliers.",
+   "reason": "Fees still accrue to feeRecipient even when it is the zero address; only documentation changed.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     500,
+     500
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.4.1",
+   "title": "Gas optimizations",
+   "severity": "Gas Optimization",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "require(_isHealthy(marketParams, id, onBehalf), ErrorsLib.INSUFFICIENT_COLLATERAL);",
+   "audit_quote": "consider passing directly the value of position[id][borrower].borrowShares to the _isHealthy function to avoid performing 2 SLOADs.",
+   "reason": "_isHealthy is still called with the borrower address and re-reads storage.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     258,
+     258
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": false
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.1",
+   "title": "Consider renaming the MorphoLib function in a way that makes it explicit that they are getter functions",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/periphery/MorphoLib.sol",
+   "code_quote": "",
+   "audit_quote": "At first sight, functions like supplyShares and borrowShares could be confused with functions that will change the contract's state.",
+   "reason": "MorphoLib is not part of the deployed source provided.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.2",
+   "title": "Document desired _accrueInterest and IRM properties",
+   "severity": "Informational",
+   "audit_status": "Informational",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "function _accrueInterest(MarketParams memory marketParams, Id id) internal {",
+   "audit_quote": "How should r2 (t2 \u2212 t0 ) compare to r0 (t1 \u2212 t0 ) + r1 (t2 \u2212 t1 )? Basically if we break an interest update into multiple chunks how the resulting interests should compare?",
+   "reason": "The chunking/compounding behavior is unchanged and not fully documented in the deployed source.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     483,
+     483
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.3",
+   "title": "Supply liquidity invariant per market",
+   "severity": "Informational",
+   "audit_status": "Informational",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "market[id].totalBorrowAssets = UtilsLib.zeroFloorSub(market[id].totalBorrowAssets, assets).toUint128();",
+   "audit_quote": "The repay and liquidate do not preserve the BL + AB \u2212 AS value due to the use of zeroFloorSub when updating AB",
+   "reason": "zeroFloorSub still permits the described 0/1 accounting discrepancy.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     288,
+     288
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.4",
+   "title": "mulDivUp has a smaller acceptable range compared to other libraries",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/MathLib.sol",
+   "code_quote": "return (x * y + (d - 1)) / d;",
+   "audit_quote": "The implementation of mulDivUp might be cheaper in terms of gas but has a smaller acceptable domain for (x, y, d)",
+   "reason": "The same mulDivUp implementation remains.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     33,
+     33
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/MathLib.sol",
+    "verified": false
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.5",
+   "title": "There might not be enough incentives for liquidators to realise bad debt",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "if (position[id][borrower].collateral == 0) {",
+   "audit_quote": "In most cases there is probably an incentive for the liquidators to leave 1 collateral token (1 wei of ETH for example) such that position[id][borrower].collateral = 1 to avoid the storage updates below during the bad debt realisation and thus pay less gas.",
+   "reason": "Bad debt is still realized only when collateral reaches zero, so leaving dust still avoids it.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     392,
+     392
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.6",
+   "title": "UtilsLib.zeroFloorSub is not utilised consistently",
+   "severity": "Informational",
+   "audit_status": "Fixed",
+   "verdict": "CHANGED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "market[id].totalSupplyAssets -= badDebtAssets.toUint128();",
+   "audit_quote": "In some edge cases there could be an underflow by only 1",
+   "reason": "Direct subtraction remains, but badDebtAssets is now capped with min(totalBorrowAssets, ...), changing the original underflow path.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     400,
+     400
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.7",
+   "title": "Consider refactoring both expectedSupplyBalance and expectedBorrowBalance from MorphoBalancesLib to offer a better DX",
+   "severity": "Informational",
+   "audit_status": "Fixed/Clarified",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/periphery/MorphoBalancesLib.sol",
+   "code_quote": "",
+   "audit_quote": "The concept of \"balance\" in the MorphoBalancesLib seems to refer to the tuple (amount, shares).",
+   "reason": "MorphoBalancesLib is not part of the deployed source provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.8",
+   "title": "Consider renaming MorphoBalancesLib.IMorphoMarketStruct to a more meaningful name",
+   "severity": "Informational",
+   "audit_status": "Fixed/Addressed",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/periphery/MorphoBalancesLib.sol",
+   "code_quote": "",
+   "audit_quote": "The IMorphoMarketStruct interface implemented inside MorphoBalancesLib in reality is just a stripped version of the IMorpho interface.",
+   "reason": "MorphoBalancesLib is not part of the deployed source provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.9",
+   "title": "Consider adding a expectedTotalBorrowShares for a better DX",
+   "severity": "Informational",
+   "audit_status": "Acknowledged/Won't fix",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/periphery/MorphoBalancesLib.sol",
+   "code_quote": "",
+   "audit_quote": "While the borrowing shares amount of a market is not influenced by the accrual of the interest, it would make sense to expose such a function (called expectedTotalBorrowShares) to offer a better DX to dApps and integrators",
+   "reason": "MorphoBalancesLib is not part of the deployed source provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.10",
+   "title": "The authorizer has no way to manually increase the nonce and invalidates all the already signed authorizations that have not yet been used but still valid",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "mapping(address => uint256) public nonce;",
+   "audit_quote": "The authorizer has no way to manually increase the nonce and invalidates all the already signed authorizations that have not yet been used but still valid (deadline still ahead of the block timestamp).",
+   "reason": "No manual nonce-increment function exists.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     68,
+     68
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": false
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.11",
+   "title": "Morpho Blue is not compliant with the ERC-3156: Flash Loans standard",
+   "severity": "Informational",
+   "audit_status": "Acknowledged/Documented",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "function flashLoan(address token, uint256 assets, bytes calldata data) external {",
+   "audit_quote": "The current implementation of Morpho is not compliant with the ERC-3156: Flash Loans standard.",
+   "reason": "The custom flashLoan interface remains; non-compliance is documented in IMorpho.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     422,
+     422
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.12",
+   "title": "Consider rephrasing in a more clear way how setFeeRecipient for the old fee recipient",
+   "severity": "Informational",
+   "audit_status": "Partially fixed",
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "function accrueInterest(MarketParams memory marketParams) external {",
+   "audit_quote": "When the setFeeRecipient is executed, all the non-accrued fees derived by the accrual of interest will be accounted to the newFeeRecipient.",
+   "reason": "A public accrueInterest now exists so the fee recipient can trigger accrual before changing recipient, and docs were clarified.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     474,
+     474
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/Morpho.sol",
+    "code_quote": "function accrueInterest(MarketParams memory marketParams) external {",
+    "audit_quote": "When the setFeeRecipient is executed, all the non-accrued fees derived by the accrual of interest will be accounted to the newFeeRecipient.",
+    "reason": "A public accrueInterest now exists so the fee recipient can trigger accrual before changing recipient, and docs were clarified."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     474,
+     474
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the fee to be accrued on each market won't belong to the old fee recipient after calling this function",
+     "status": "changed",
+     "file": "src/interfaces/IMorpho.sol",
+     "code_quote": "/// @dev Modifying the fee recipient will allow the new recipient to claim any pending fees not yet accrued. To\n    /// ensure that the current recipient receives all due fees, accrue interest manually prior to making any changes.",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       100,
+       101
+      ],
+      "address_ok": true,
+      "resolved_file": "src/interfaces/IMorpho.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "there is no way to directly trigger the _accrueInterest function (which is declared as internal) without performing an action that interacts with the market",
+     "status": "removed",
+     "file": "src/Morpho.sol",
+     "code_quote": "function accrueInterest(MarketParams memory marketParams) external {\n        Id id = marketParams.id();\n        require(market[id].lastUpdate != 0, ErrorsLib.MARKET_NOT_CREATED);\n\n        _accrueInterest(marketParams, id);\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       474,
+       479
+      ],
+      "address_ok": true,
+      "resolved_file": "src/Morpho.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.13",
+   "title": "Consider appending the msg.sender (current owner) to all the events emitted inside functions that use the onlyOwner modifier",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/EventsLib.sol",
+   "code_quote": "event SetOwner(address indexed newOwner);",
+   "audit_quote": "Morpho should consider appending the owner information (in this case, it would be equal to msg.sender) to all the events emitted inside those function that are auth gated via the onlyOwner function modifier.",
+   "reason": "Owner-gated events still do not include msg.sender.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     13,
+     13
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/EventsLib.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.14",
+   "title": "Consider adding name and version to the EIP712Domain definition",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/ConstantsLib.sol",
+   "code_quote": "bytes32 constant DOMAIN_TYPEHASH = keccak256(\"EIP712Domain(uint256 chainId,address verifyingContract)\");",
+   "audit_quote": "Morpho has currently defined the ConstantsLib.DOMAIN_TYPEHASH with only the uint256 chainId and address verifyingContract information.",
+   "reason": "The EIP-712 domain still lacks name and version.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     17,
+     17
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/ConstantsLib.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.15",
+   "title": "Missing events for off-chain analysis",
+   "severity": "Informational",
+   "audit_status": "Fixed",
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "emit EventsLib.SetOwner(newOwner);",
+   "audit_quote": "Morpho.sol#L70, emitting EventsLib.SetOwner(newOwner) is missing.",
+   "reason": "SetOwner is now emitted in the constructor and in setOwner.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     81,
+     81
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/Morpho.sol",
+    "code_quote": "emit EventsLib.SetOwner(newOwner);",
+    "audit_quote": "Morpho.sol#L70, emitting EventsLib.SetOwner(newOwner) is missing.",
+    "reason": "SetOwner is now emitted in the constructor and in setOwner."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     81,
+     81
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "Morpho.sol#L70, emitting EventsLib.SetOwner(newOwner) is missing",
+     "status": "changed",
+     "file": "src/Morpho.sol",
+     "code_quote": "constructor(address newOwner) {\n        require(newOwner != address(0), ErrorsLib.ZERO_ADDRESS);\n\n        DOMAIN_SEPARATOR = keccak256(abi.encode(DOMAIN_TYPEHASH, block.chainid, address(this)));\n        owner = newOwner;\n\n        emit EventsLib.SetOwner(newOwner);\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       75,
+       82
+      ],
+      "address_ok": true,
+      "resolved_file": "src/Morpho.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.16",
+   "title": "Natspec documentation issues: missed parameters, typos or suggested updates",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/SafeTransferLib.sol",
+   "code_quote": "function safeTransfer(IERC20 token, address to, uint256 value) internal {",
+   "audit_quote": "Across the three projects (Morpho Blue, Morpho IRM, Morpho Bundlers) we have found different natspec documentation issues that include missing parameters, typos or in general suggestion to better improve them:",
+   "reason": "Some NatSpec issues remain; for example SafeTransferLib helpers are undocumented.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     19,
+     19
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/SafeTransferLib.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-blue",
+   "finding_id": "3.5.17",
+   "title": "Document the requirements that the integrators should follow to safely build and deploy Morpho periphery/utils contracts",
+   "severity": "Informational",
+   "audit_status": "Informational",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "README",
+   "code_quote": "",
+   "audit_quote": "Morpho should document in the README file of each project which Solidity version and which EVM version should be used to compile and deploy the contracts.",
+   "reason": "README/build documentation is not part of the deployed contract source provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "cantina-comp-blue",
+   "finding_id": "3.1.1",
+   "title": "Insufficient non existent token check can be weaponised",
+   "severity": "High Risk",
+   "audit_status": "Fixed",
+   "verdict": "FIXED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/libraries/SafeTransferLib.sol",
+   "code_quote": "require(address(token).code.length > 0, ErrorsLib.NO_CODE);",
+   "audit_quote": "In SafeTransferLib.sol it doesn't check if token address provided has code or not. This means calling SafeTransferFrom with a token address that does not have any code does not revert.",
+   "reason": "Deployed SafeTransferLib now rejects token addresses without code.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     20,
+     20
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/SafeTransferLib.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/libraries/SafeTransferLib.sol",
+    "code_quote": "require(address(token).code.length > 0, ErrorsLib.NO_CODE);",
+    "audit_quote": "In SafeTransferLib.sol it doesn't check if token address provided has code or not. This means calling SafeTransferFrom with a token address that does not have any code does not revert.",
+    "reason": "Deployed SafeTransferLib now rejects token addresses without code."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     20,
+     20
+    ],
+    "address_ok": true,
+    "resolved_file": "src/libraries/SafeTransferLib.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "In SafeTransferLib.sol it doesn't check if token address provided has code or not.",
+     "status": "changed",
+     "file": "src/libraries/SafeTransferLib.sol",
+     "code_quote": "function safeTransferFrom(IERC20 token, address from, address to, uint256 value) internal {\n        require(address(token).code.length > 0, ErrorsLib.NO_CODE);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       28,
+       29
+      ],
+      "address_ok": true,
+      "resolved_file": "src/libraries/SafeTransferLib.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "cantina-comp-blue",
+   "finding_id": "3.2.1",
+   "title": "Deviation in oracle price could lead to arbitrage in high lltv markets",
+   "severity": "Medium Risk",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "uint256 liquidationIncentiveFactor = UtilsLib.min(",
+   "audit_quote": "An attacker could exploit the difference between the price reported by an oracle and the asset's actual price to gain a profit by front-running the oracle's price update.",
+   "reason": "No borrowing fee or other mitigation was added; the fixed liquidation incentive remains.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     366,
+     366
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-comp-blue",
+   "finding_id": "3.2.2",
+   "title": "Suppliers can be tricked into supplying more",
+   "severity": "Medium Risk",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "else assets = shares.toAssetsUp(market[id].totalSupplyAssets, market[id].totalSupplyShares);",
+   "audit_quote": "The supply and withdraw functions can increase the supply share price (totalSupplyAssets / totalSupplyShares). If a depositor uses the shares parameter in supply to specify how many assets they want to supply they can be tricked into supplying more assets than they wanted.",
+   "reason": "Shares-input supply still converts using a manipulable share price; virtual shares only mitigate.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     184,
+     184
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-comp-blue",
+   "finding_id": "3.2.3",
+   "title": "Virtual supply shares steal interest",
+   "severity": "Medium Risk",
+   "audit_status": "Reported",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "market[id].totalSupplyAssets += interest.toUint128();",
+   "audit_quote": "The virtual supply shares, that are not owned by anyone, earn interest in _accrueInterest.",
+   "reason": "Interest still increases assets for all supply shares, including virtual shares.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     491,
+     491
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-comp-blue",
+   "finding_id": "3.2.4",
+   "title": "Virtual borrow shares accrue interest and lead to bad debt",
+   "severity": "Medium Risk",
+   "audit_status": "Reported",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "market[id].totalBorrowAssets += interest.toUint128();",
+   "audit_quote": "The virtual borrow shares, that are not owned by anyone, earn interest in _accrueInterest.",
+   "reason": "Interest still increases borrow assets attributed to virtual borrow shares.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     490,
+     490
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-comp-blue",
+   "finding_id": "3.2.5",
+   "title": "Liquidation seizeassets computation rounding issue",
+   "severity": "Medium Risk",
+   "audit_status": "Reported",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "uint256 repaidAssets = repaidShares.toAssetsUp(market[id].totalBorrowAssets, market[id].totalBorrowShares);",
+   "audit_quote": "Currently, liquidations can end up with the borrower having a less healthy position than before the liquidation (even without liquidation incentive and favorable LLTV).",
+   "reason": "Seized collateral is still derived from rounded-up repaid assets, so rounding asymmetry remains.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     382,
+     382
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-comp-blue",
+   "finding_id": "3.2.6",
+   "title": "Liquidation repaidshares computation rounding issue",
+   "severity": "Medium Risk",
+   "audit_status": "Reported",
+   "verdict": "CHANGED",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "repaidShares = seizedAssetsQuoted.wDivUp(liquidationIncentiveFactor).toSharesUp(",
+   "audit_quote": "The repaidShares are rounded down from the seized-assets-converted repaid assets value.",
+   "reason": "Deployed code now rounds shares up in this path, but the broader liquidation rounding/asymmetry issue is only partially changed.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     374,
+     374
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "cantina-comp-blue",
+   "finding_id": "3.2.7",
+   "title": "Any oracle update with sufficiently big price decline can be sandwiched to extract value from the protocol",
+   "severity": "Medium Risk",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "uint256 liquidationIncentiveFactor = UtilsLib.min(",
+   "audit_quote": "Whenever oracle update provides substantial enough price decline the fixed nature of liquidation incentive along with with the fixed LLTV for the market provides for the ability to artificially create bad debt and immediately liquidate it, stealing from protocol depositors.",
+   "reason": "The fixed liquidation incentive remains and no liquidation penalty was added.",
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     366,
+     366
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": false
+   }
+  },
+  {
+   "audit": "cantina-comp-blue",
+   "finding_id": "3.2.8",
+   "title": "Users can take advantage of low liquidity markets to inflate the interest rate",
+   "severity": "Medium Risk",
+   "audit_status": "Reported",
+   "verdict": "STILL LIVE",
+   "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+   "file": "src/Morpho.sol",
+   "code_quote": "uint256 borrowRate = IIrm(marketParams.irm).borrowRate(marketParams, market[id]);",
+   "audit_quote": "However, this stateful implementation will always call borrowRate() and adjust the interest rate, even when it should not.",
+   "reason": "The IRM is still called on any nonzero elapsed time with no minimum supply check.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     488,
+     488
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Morpho.sol",
+    "verified": true
+   }
+  }
+ ]
+}

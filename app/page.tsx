@@ -23,7 +23,7 @@ function Evidence({ f }: { f: Finding }) {
       <p style={{ margin: "8px 0" }}>{f.reason}</p>
       <div className="grid">
         <div>
-          <div className="muted">Audit quote <span className={c?.audit_quote_ok ? "ok" : "bad"}>{c?.audit_quote_ok ? "✓ found verbatim" : "✗ not found verbatim"}</span></div>
+          <div className="muted">Audit quote <span className={c?.audit_quote_ok ? "ok" : "bad"}>{c?.audit_quote_ok ? ((c as any).audit_match ? "✓ found (ignoring PDF letter spacing)" : "✓ found verbatim") : "✗ not found verbatim"}</span></div>
           <pre>{f.audit_quote}</pre>
         </div>
         <div>
@@ -66,26 +66,34 @@ export default function Page() {
         </>
       )}
 
-      {Object.keys(scores).length > 0 && (
-        <>
-          <h2>Full context vs retrieval</h2>
-          <p className="muted">The holdover pass was added after pass 1 marked the K3 finding FIXED, so treat the pass 1 + 2 score as tuned on this set. Same model, same findings, scored against hand-checked ground truth. The retrieval baseline sees the BM25 top-8 code chunks per finding.</p>
-          <table>
-            <thead><tr><th>Finding</th><th>Expected</th><th>Full context, pass 1</th><th>Full context, pass 1 + holdover pass</th><th>Retrieval baseline</th></tr></thead>
-            <tbody>
-              {scores.full?.rows.map((r, i) => (
-                <tr key={r.finding}>
-                  <td className="mono">{r.finding}</td><td><Stamp v={r.expected} /></td>
-                  <td>{scores.pass1?.rows[i]?.correct ? "✓" : "✗"} {scores.pass1?.rows[i]?.got}</td>
-                  <td>{r.correct ? "✓" : "✗"} {r.got}</td>
-                  <td>{scores.baseline?.rows[i]?.correct ? "✓" : "✗"} {scores.baseline?.rows[i]?.got}</td>
-                </tr>
-              ))}
-              <tr><td colSpan={2}><b>Score</b></td><td><b>{scores.pass1?.correct}/{scores.pass1?.total}</b></td><td><b>{scores.full?.correct}/{scores.full?.total}</b></td><td><b>{scores.baseline?.correct}/{scores.baseline?.total}</b></td></tr>
-            </tbody>
-          </table>
-        </>
-      )}
+      <h2>Full context vs retrieval</h2>
+      <p className="muted">
+        Same model, scored against hand-checked ground truth. The retrieval baseline sees the BM25 top-8 code chunks per finding.
+        The tuned set is where the holdover pass was designed (it was added after pass 1 missed K3). The held-out set was labelled and committed
+        before any run on those protocols, with the method frozen.
+      </p>
+      {(["tuned", "heldout"] as const).filter((k) => scores[k]).map((k) => {
+        const S = scores[k];
+        return (
+          <div key={k} style={{ overflowX: "auto" }}>
+            <h3>{k === "tuned" ? "Tuned set" : "Held-out set"}</h3>
+            <table>
+              <thead><tr><th>Finding</th><th>Expected</th><th>Pass 1</th><th>Pass 1 + holdover pass</th><th>Retrieval baseline</th></tr></thead>
+              <tbody>
+                {S.full.rows.map((r, i) => (
+                  <tr key={r.case + r.finding}>
+                    <td className="mono">{r.case} {r.finding}</td><td><Stamp v={r.expected} /></td>
+                    <td>{S.pass1.rows[i]?.correct ? "✓" : "✗"} {S.pass1.rows[i]?.got}</td>
+                    <td>{r.correct ? "✓" : "✗"} {r.got}</td>
+                    <td>{S.baseline.rows[i]?.correct ? "✓" : "✗"} {S.baseline.rows[i]?.got}</td>
+                  </tr>
+                ))}
+                <tr><td colSpan={2}><b>Score</b></td><td><b>{S.pass1.correct}/{S.pass1.total}</b></td><td><b>{S.full.correct}/{S.full.total}</b></td><td><b>{S.baseline.correct}/{S.baseline.total}</b></td></tr>
+              </tbody>
+            </table>
+          </div>
+        );
+      })}
 
       <div className="tabs">{runs.map(({ id, c }) => <a key={id} href={`#${id}`}>{c.name}</a>)}</div>
 

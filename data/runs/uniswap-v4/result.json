@@ -20,7 +20,7 @@
   ],
   "prompt_chars": 961630,
   "findings": 291,
-  "verified": 236,
+  "verified": 239,
   "run_at": "2026-12-16T19:02:15Z",
   "pass2": {
    "usage": {
@@ -1475,15 +1475,16 @@
    "audit_quote": "Because the amount argument to clear() is non-negative, the amountDelta value obtained by safe-casting amount to int128 is also non-negative",
    "reason": "The deployed clear function wraps the negation in unchecked.",
    "check": {
-    "audit_quote_ok": false,
+    "audit_quote_ok": true,
     "code_quote_ok": true,
     "lines": [
      315,
      317
     ],
     "address_ok": true,
+    "audit_match": "ignoring spacing",
     "resolved_file": "lib/v4-core/src/PoolManager.sol",
-    "verified": false
+    "verified": true
    },
    "pass1": {
     "verdict": "FIXED",
@@ -3675,15 +3676,16 @@
    "audit_quote": "Within ERC6909.sol, there are multiple mappings without named parameters",
    "reason": "The deployed ERC6909 mappings include named key and value parameters.",
    "check": {
-    "audit_quote_ok": false,
+    "audit_quote_ok": true,
     "code_quote_ok": true,
     "lines": [
      15,
      15
     ],
     "address_ok": true,
+    "audit_match": "ignoring spacing",
     "resolved_file": "lib/v4-core/src/ERC6909.sol",
-    "verified": false
+    "verified": true
    },
    "pass1": {
     "verdict": "FIXED",
@@ -3736,15 +3738,16 @@
    "audit_quote": "Within IProtocolFees.sol, the ProtocolFeeControllerUpdated event does not have an indexed parameter.",
    "reason": "The deployed event indexes the controller address.",
    "check": {
-    "audit_quote_ok": false,
+    "audit_quote_ok": true,
     "code_quote_ok": true,
     "lines": [
      20,
      20
     ],
     "address_ok": true,
+    "audit_match": "ignoring spacing",
     "resolved_file": "lib/v4-core/src/interfaces/IProtocolFees.sol",
-    "verified": false
+    "verified": true
    },
    "pass1": {
     "verdict": "FIXED",

@@ -38,6 +38,13 @@ def check(finding, corpus):
     text = docs.get(finding.get("audit"))
     hay = [text] if text else list(docs.values())
     res["audit_quote_ok"] = bool(aq) and any(norm(aq) in norm(t) for t in hay)
+    if aq and not res["audit_quote_ok"]:
+        # Some PDFs (e.g. ABDK reports) extract letter-spaced ("C V F - 4 8"); accept an exact
+        # match once all whitespace is removed, and label it so the UI can say so.
+        squash = lambda x: re.sub(r"\s+", "", norm(x))
+        if len(squash(aq)) >= 25 and any(squash(aq) in squash(t) for t in hay):
+            res["audit_quote_ok"] = True
+            res["audit_match"] = "ignoring spacing"
     cq = strip_numbers(finding.get("code_quote") or "")
     addr = (finding.get("address") or "").lower()
     for c in corpus["contracts"]:

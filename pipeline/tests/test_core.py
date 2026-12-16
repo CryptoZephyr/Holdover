@@ -31,6 +31,13 @@ class Verify(unittest.TestCase):
         self.assertFalse(verify.check(self.finding(address="0xdead"), CORPUS)["verified"])
 
 
+    def test_letter_spaced_pdf_text_matches_ignoring_spacing(self):
+        corpus = {"documents": [{"id": "aud", "text": "S p e c i f y i n g a p a r t i c u l a r c o m p i l e r v e r s i o n"}],
+                  "contracts": CORPUS["contracts"]}
+        r = verify.check(self.finding(audit_quote="Specifying a particular compiler version"), corpus)
+        self.assertTrue(r["audit_quote_ok"]); self.assertEqual(r["audit_match"], "ignoring spacing")
+
+
 class ImportTree(unittest.TestCase):
     def test_follows_target_and_remaps_only(self):
         sources = {
@@ -50,7 +57,7 @@ class Clean(unittest.TestCase):
 
 class Score(unittest.TestCase):
     def test_match_by_id_and_address(self):
-        f = [{"finding_id": "CS-SBOLD-013", "title": "", "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11", "verdict": "FIXED"}]
+        f = [{"audit": "chainsecurity", "finding_id": "CS-SBOLD-013", "title": "", "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11", "verdict": "FIXED"}]
         s = score.score(f, ["k3-sbold"])
         row = [r for r in s["rows"] if r["finding"] == "CS-SBOLD-013"][0]
         self.assertTrue(row["correct"])
