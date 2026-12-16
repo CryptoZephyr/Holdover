@@ -159,5 +159,89 @@
   "evidence": "The finding is in Permit2Lib.permit2(), which is not among the deployed Permit2 contract's source files.",
   "query": "Permit2Lib.permit2() queries the domain separator with CALL, allowing the state to change in sub-calls as well as reentrancy.",
   "set": "heldout"
+ },
+ {
+  "case": "liquity-v2",
+  "audit": "chainsecurity-bold",
+  "finding_id": "CS-BOLD-019",
+  "match": [
+   "CS-BOLD-019",
+   "Upfrontfee Can Bring Troves Below MCR",
+   "Upfront fee can bring",
+   "below the MCR"
+  ],
+  "expected": "CHANGED",
+  "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+  "addresses": [
+   "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "0xcc5f8102eb670c89a4a3c567c13851260303c24f",
+   "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a"
+  ],
+  "crossfile": true,
+  "evidence": "Audit status Code Partially Corrected. The fix added a BCR buffer (MCR+BCR) on joining or adjusting a batched trove (BorrowerOperations.sol lines 357 and 1429, BCR read from AddressesRegistry at line 181). The function the auditor named, setBatchManagerAnnualInterestRate (lines 905-953), still charges the upfront fee with only a TCR >= CCR check and no per-trove MCR check.",
+  "query": "The _applyUpfrontFee function in BorrowerOperations contains the _requireICRisAboveMCR() check. However, the setBatchManagerAnnualInterestRate function does not contain such a check, so an upfront fee of a batch interest adjustment can bring a trove below the MCR.",
+  "set": "heldout-crossfile"
+ },
+ {
+  "case": "liquity-v2",
+  "audit": "chainsecurity-bold",
+  "finding_id": "CS-BOLD-010",
+  "match": [
+   "CS-BOLD-010",
+   "Shutdown Can Be Triggered Twice",
+   "triggered twice"
+  ],
+  "expected": "FIXED",
+  "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+  "addresses": [
+   "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "0xcc5f8102eb670c89a4a3c567c13851260303c24f",
+   "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a"
+  ],
+  "crossfile": true,
+  "evidence": "Fix spans two contracts: BorrowerOperations.shutdown (line 1226) returns early when priceFeed.fetchPrice() reports newOracleFailureDetected, a flag set by the price feed contract.",
+  "query": "The shutdown function in BorrowerOperations calls priceFeed.fetchPrice(), which can also shut down the branch if the price feed is failing, so the branch can be shut down twice.",
+  "set": "heldout-crossfile"
+ },
+ {
+  "case": "liquity-v2",
+  "audit": "chainsecurity-bold",
+  "finding_id": "CS-BOLD-030",
+  "match": [
+   "CS-BOLD-030",
+   "Out-of-gas",
+   "out of gas"
+  ],
+  "expected": "FIXED",
+  "address": "0xcc5f8102eb670c89a4a3c567c13851260303c24f",
+  "addresses": [
+   "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "0xcc5f8102eb670c89a4a3c567c13851260303c24f",
+   "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a"
+  ],
+  "crossfile": true,
+  "evidence": "The shutdown is triggered from the price feed; the fix is in MainnetPriceFeedBase._getCurrentChainlinkResponse (lines 83 and 100): records gasleft() before the call and reverts with InsufficientGasForExternalCall if the catch ran with <= 1/64 left.",
+  "query": "The MainnetPriceFeedBase shuts down the collateral branch when the call to latestRoundData() reverts; the catch can run because the call ran out of gas, so anyone can trigger a shutdown by calling fetchPrice() with little gas.",
+  "set": "heldout-crossfile"
+ },
+ {
+  "case": "liquity-v2",
+  "audit": "chainsecurity-bold",
+  "finding_id": "CS-BOLD-008",
+  "match": [
+   "CS-BOLD-008",
+   "Opening Troves Can Be Blocked"
+  ],
+  "expected": "FIXED",
+  "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+  "addresses": [
+   "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "0xcc5f8102eb670c89a4a3c567c13851260303c24f",
+   "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a"
+  ],
+  "crossfile": false,
+  "evidence": "Deployed BorrowerOperations.sol line 325 hashes msg.sender into the trove id.",
+  "query": "BorrowerOperations._openTrove computes the trove ID from the owner address and a trove index chosen by the caller; an attacker can frontrun and open a trove with the same ID on behalf of the same account.",
+  "set": "heldout-crossfile"
  }
 ]

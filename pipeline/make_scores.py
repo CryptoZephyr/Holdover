@@ -4,7 +4,7 @@ import json, os
 import score
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
-CASES = ["k3-sbold", "uniswap-v4", "morpho-blue", "permit2"]
+CASES = ["k3-sbold", "uniswap-v4", "morpho-blue", "permit2", "liquity-v2"]
 
 
 def load(name):
@@ -17,7 +17,7 @@ pass1 = [{**f, "verdict": f["pass1"]["verdict"]} if "pass1" in f else f for f in
 base = [f for c in CASES for f in load(f"baseline-{c}")]
 combined = load("combined-all")
 out = {}
-for subset in ("tuned", "heldout"):
+for subset in ("tuned", "heldout", "heldout-crossfile"):
     out[subset] = {"full": score.score(full, CASES, subset), "pass1": score.score(pass1, CASES, subset),
                    "baseline": score.score(base, CASES, subset)}
     if combined:
@@ -28,6 +28,6 @@ flips = [r for r, q in zip(out["heldout"]["pass1"]["rows"], out["heldout"]["full
          if r["expected"] == "FIXED" and r["got"] == "FIXED" and q["got"] != "FIXED"]
 out["heldout"]["false_flips"] = {"fixed_labels": len(fixed_ids), "flipped": [r["finding"] for r in flips]}
 json.dump(out, open(os.path.join(DATA, "scores.json"), "w"), indent=1)
-for s in ("tuned", "heldout"):
+for s in ("tuned", "heldout", "heldout-crossfile"):
     print(s, {k: f"{v['correct']}/{v['total']}" for k, v in out[s].items() if isinstance(v, dict) and "correct" in v})
 print("false flips", out["heldout"]["false_flips"])

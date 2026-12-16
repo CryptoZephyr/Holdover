@@ -450,5 +450,175 @@
    "fixed_labels": 3,
    "flipped": []
   }
+ },
+ "heldout-crossfile": {
+  "full": {
+   "correct": 0,
+   "total": 4,
+   "rows": [
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-019",
+     "expected": "CHANGED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-010",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-030",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-008",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    }
+   ]
+  },
+  "pass1": {
+   "correct": 0,
+   "total": 4,
+   "rows": [
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-019",
+     "expected": "CHANGED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-010",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-030",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-008",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    }
+   ]
+  },
+  "baseline": {
+   "correct": 0,
+   "total": 4,
+   "rows": [
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-019",
+     "expected": "CHANGED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-010",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-030",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-008",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    }
+   ]
+  },
+  "combined_pass1": {
+   "correct": 0,
+   "total": 4,
+   "rows": [
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-019",
+     "expected": "CHANGED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-010",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-030",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    },
+    {
+     "case": "liquity-v2",
+     "set": "heldout-crossfile",
+     "finding": "CS-BOLD-008",
+     "expected": "FIXED",
+     "got": "MISSED",
+     "correct": false,
+     "verified": false
+    }
+   ]
+  }
  }
 }

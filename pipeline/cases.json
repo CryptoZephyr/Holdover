@@ -125,5 +125,30 @@
         "url": "https://raw.githubusercontent.com/Uniswap/permit2/main/audits/Chainsecurity%20Audit.pdf"
       }
     ]
+  },
+  "liquity-v2": {
+    "name": "Liquity V2 (WETH branch)",
+    "role": "held-out cross-file test",
+    "contracts": [
+      {
+        "chain": 1,
+        "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65"
+      },
+      {
+        "chain": 1,
+        "address": "0xcc5f8102eb670c89a4a3c567c13851260303c24f"
+      },
+      {
+        "chain": 1,
+        "address": "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a"
+      }
+    ],
+    "documents": [
+      {
+        "id": "chainsecurity-bold",
+        "title": "ChainSecurity, Liquity Bold",
+        "url": "https://reports.chainsecurity.com/Liquity/ChainSecurity_Liquity_Bold_Audit.pdf"
+      }
+    ]
   }
 }

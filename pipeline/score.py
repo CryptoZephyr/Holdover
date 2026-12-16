@@ -5,8 +5,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 def find(gt, findings):
     """Exact audit + finding id first; keyword match within the same audit as fallback."""
-    addr = gt["address"].lower()
-    same = [f for f in findings if f.get("address", "").lower() == addr and f.get("audit") == gt["audit"]]
+    addrs = {a.lower() for a in gt.get("addresses", [gt["address"]])}
+    same = [f for f in findings if f.get("address", "").lower() in addrs and f.get("audit") == gt["audit"]]
     fid = gt["finding_id"].lower()
     for f in same:
         if str(f.get("finding_id", "")).lower().strip() == fid:
