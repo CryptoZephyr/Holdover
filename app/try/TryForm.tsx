@@ -1,26 +1,13 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { AlertOctagon, Download, KeyRound, Loader2, Play, X } from "lucide-react";
+import FindingList from "@/components/FindingList";
+import { Tally } from "@/components/Verdict";
+import { tally, type Run as Result } from "@/lib/types";
 
 const API = process.env.NEXT_PUBLIC_HOLDOVER_API ?? "http://localhost:8000";
-const STAGES: [string, string][] = [["code", "Fetching deployed code"], ["docs", "Reading audits"], ["savant", "Savant pass 1"], ["holdover", "Holdover pass"], ["quotes", "Checking quotes"]];
-const CLS: Record<string, string> = { "STILL LIVE": "v-live", CHANGED: "v-changed", FIXED: "v-fixed" };
-const ORDER: Record<string, number> = { "STILL LIVE": 0, CHANGED: 1, "NOT IN DEPLOYED CODE": 2, FIXED: 3 };
+const STAGES: [string, string, string][] = [["code", "Fetch deployed code", "Verified source from Sourcify"], ["docs", "Read the audits", "PDF and HTML to text"], ["savant", "Savant pass 1", "Reads everything in one request, usually 2 to 6 minutes"], ["holdover", "Holdover pass", "Re-checks every FIXED verdict"], ["quotes", "Check quotes", "Every quote matched word for word"]];
 const MAX_MB = 20;
-
-type Check = { verified: boolean; audit_quote_ok: boolean; code_quote_ok: boolean; address_ok: boolean; lines: number[] | null; resolved_file?: string; audit_match?: string };
-type Finding = { audit: string; finding_id: string; title: string; severity?: string; audit_status?: string; verdict: string; address: string; file: string; code_quote: string; audit_quote: string; reason: string; check: Check; pass1?: { verdict: string }; challenge_unconfirmed?: { verdict: string } };
-type Result = { meta: Record<string, any>; findings: Finding[] };
-
-function gate(f: Finding) {
-  if (f.challenge_unconfirmed) return { cls: "muted", text: `Holdover pass said ${f.challenge_unconfirmed.verdict}, blocked by the quote gate. Pass 1 stands.` };
-  if (f.pass1 && f.verdict !== f.pass1.verdict) return { cls: "ok", text: `Overturned from ${f.pass1.verdict} by the holdover pass, quotes verified.` };
-  const c = f.check;
-  if (f.verdict === "NOT IN DEPLOYED CODE" && !f.code_quote?.trim())
-    return c.audit_quote_ok ? { cls: "muted", text: "Audit quote verified. No deployed code to quote, so check the claim by hand." } : { cls: "bad", text: "✗ audit quote not found. Treat this verdict as unchecked." };
-  if (c.verified) return { cls: "ok", text: c.audit_match ? "✓ quotes verified (audit text ignoring PDF spacing)" : "✓ quotes verified" };
-  const miss = [!c.audit_quote_ok && "audit quote", !c.code_quote_ok && "code quote", !c.address_ok && "address"].filter(Boolean).join(", ");
-  return { cls: "bad", text: `✗ not verified: ${miss} not found. Treat this verdict as unchecked.` };
-}
 
 const toB64 = (file: File) => new Promise<string>((ok, bad) => {
   const r = new FileReader();
@@ -97,89 +84,80 @@ export default function TryForm() {
   }
 
   const idx = STAGES.findIndex(([s]) => s === stage);
-  const findings = result ? [...result.findings].sort((a, b) => (ORDER[a.verdict] ?? 4) - (ORDER[b.verdict] ?? 4)) : [];
-  const count = (v: string) => findings.filter((f) => f.verdict === v).length;
+  const chainNum = Number(chain) || 1;
 
   return (
     <>
-      <form onSubmit={run} className="card form">
-        <label>Contract addresses <span className="muted">(verified on Sourcify, up to 6, one per line)</span>
-          <textarea className="mono" rows={3} value={addrs} onChange={(e) => setAddrs(e.target.value)} placeholder="0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11" required />
-        </label>
-        <label>Chain id <span className="muted">(1 is Ethereum mainnet)</span>
-          <input className="mono" value={chain} onChange={(e) => setChain(e.target.value)} inputMode="numeric" required />
-        </label>
-        <label>Audit reports, upload <span className="muted">(PDF, HTML or text, up to {MAX_MB} MB each)</span>
-          <input type="file" multiple accept=".pdf,.html,.htm,.txt,.md,application/pdf,text/html,text/plain" onChange={(e) => setFiles(Array.from(e.target.files ?? []))} />
-        </label>
-        <label>Audit reports, links <span className="muted">(https only, one per line)</span>
-          <textarea className="mono" rows={3} value={links} onChange={(e) => setLinks(e.target.value)} placeholder="https://.../audit.pdf" />
-        </label>
-        <label>Pass 1 reasoning effort
-          <select value={effort} onChange={(e) => setEffort(e.target.value)}>
-            <option value="low">Low, about 5 minutes (used for most saved runs)</option>
-            <option value="high">High, slower, can list more findings</option>
-          </select>
-        </label>
-        <label>Your SubQ API key
-          <input type="password" autoComplete="off" value={key} onChange={(e) => setKey(e.target.value)} required />
-        </label>
-        <p className="muted" style={{ margin: 0 }}>
-          The key goes to the Holdover backend with this one run and is used only for its two Savant requests. It is not stored or logged, and it is
-          removed from any error message. The field clears when the run ends. A run costs the SubQ tokens it reads, often a few hundred thousand.
-        </p>
-        <div><button className="btn" disabled={running}>{running ? "Running..." : "Run Holdover"}</button>
-          {running && <button type="button" className="btn ghost" onClick={() => abort.current?.abort()}>Cancel</button>}</div>
+      <form onSubmit={run} className="form" aria-busy={running}>
+        <fieldset disabled={running}>
+          <legend className="meta">1 · Deployed contracts</legend>
+          <label>Contract addresses<span className="hint">Verified on Sourcify. Up to 6, one per line.</span>
+            <textarea className="mono" rows={3} value={addrs} onChange={(e) => setAddrs(e.target.value)} placeholder="0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11" required spellCheck={false} />
+          </label>
+          <label>Chain id<span className="hint">1 is Ethereum mainnet.</span>
+            <input className="mono short" value={chain} onChange={(e) => setChain(e.target.value)} inputMode="numeric" required />
+          </label>
+        </fieldset>
+        <fieldset disabled={running}>
+          <legend className="meta">2 · Audit reports</legend>
+          <label>Upload<span className="hint">PDF, HTML or text, up to {MAX_MB} MB each. Scanned PDFs need OCR first.</span>
+            <input type="file" multiple accept=".pdf,.html,.htm,.txt,.md,application/pdf,text/html,text/plain" onChange={(e) => setFiles(Array.from(e.target.files ?? []))} />
+          </label>
+          <label>Links<span className="hint">https only, one per line.</span>
+            <textarea className="mono" rows={3} value={links} onChange={(e) => setLinks(e.target.value)} placeholder="https://…/audit.pdf" spellCheck={false} />
+          </label>
+        </fieldset>
+        <fieldset disabled={running}>
+          <legend className="meta">3 · Run</legend>
+          <label>Pass 1 reasoning effort
+            <select value={effort} onChange={(e) => setEffort(e.target.value)}>
+              <option value="low">Low, about 5 minutes (most saved runs)</option>
+              <option value="high">High, slower, can list more findings</option>
+            </select>
+          </label>
+          <label>Your SubQ API key
+            <input type="password" autoComplete="off" value={key} onChange={(e) => setKey(e.target.value)} required />
+          </label>
+          <p className="keynote"><KeyRound aria-hidden size={16} />The key travels with this one run, is used only for its two Savant requests, and is never stored or logged. This field clears when the run ends. A run spends the SubQ tokens it reads, often a few hundred thousand.</p>
+        </fieldset>
+        <div className="cta-row">
+          <button className="btn" type="submit" disabled={running}>{running ? <Loader2 aria-hidden size={18} className="spin" /> : <Play aria-hidden size={18} />}{running ? "Running" : "Run Holdover"}</button>
+          {running && <button type="button" className="btn ghost" onClick={() => abort.current?.abort()}><X aria-hidden size={18} />Cancel</button>}
+        </div>
       </form>
 
       {(running || log.length > 0) && (
-        <div className="card" aria-live="polite">
-          <div className="stats">
-            {STAGES.map(([s, label], i) => (
-              <div key={s}><b className={i < idx || result ? "ok" : i === idx && running ? "" : "muted"}>{i < idx || result ? "✓" : i === idx && running ? "●" : "○"}</b><span className="muted">{label}</span></div>
-            ))}
-            <div><b>{t}s</b><span className="muted">elapsed</span></div>
-          </div>
-          <div className="bar" style={{ margin: "12px 0" }}><div style={{ width: `${result ? 100 : Math.max(0, idx) * 20 + 10}%` }} /></div>
-          <ul className="muted mono" style={{ margin: 0, paddingLeft: 18 }}>{log.map((l, i) => <li key={i}>{l.t}s {l.message}</li>)}</ul>
-        </div>
+        <section className="stages" aria-live="polite" aria-label="Progress">
+          <div className="stages-h"><span className="meta">Progress</span><span className="num">{t}s</span></div>
+          <ol>
+            {STAGES.map(([s, label, sub], i) => {
+              const st = result || i < idx ? "done" : i === idx && running ? "now" : "todo";
+              return (
+                <li key={s} className={`stage ${st}`}>
+                  <span className="dot" aria-hidden />
+                  <span><b>{label}</b><span className="hint">{st === "now" ? (log.filter((l) => l.stage === s).pop()?.message ?? sub) : sub}</span></span>
+                  <span className="sr">{st === "done" ? "done" : st === "now" ? "in progress" : "waiting"}</span>
+                </li>
+              );
+            })}
+          </ol>
+          <details className="log"><summary className="meta">Full log</summary><ul className="mono">{log.map((l, i) => <li key={i}>{l.t}s {l.message}</li>)}</ul></details>
+        </section>
       )}
 
-      {error && <div className="card" role="alert"><b className="bad">Run stopped.</b> {error}</div>}
+      {error && <div className="error" role="alert"><AlertOctagon aria-hidden size={20} /><div><b>Run stopped.</b> {error}</div></div>}
 
       {result && (
-        <>
-          <h2>Results</h2>
-          <p>
-            {findings.length} findings: <span className="stamp v-live">STILL LIVE</span> {count("STILL LIVE")} · <span className="stamp v-changed">CHANGED</span> {count("CHANGED")} ·{" "}
-            <span className="stamp v-fixed">FIXED</span> {count("FIXED")} · <span className="stamp v-absent">NOT IN DEPLOYED CODE</span> {count("NOT IN DEPLOYED CODE")}.
-            Quotes verified: {result.meta.verified}/{findings.length}. Tokens read: {(result.meta.usage?.prompt_tokens ?? 0).toLocaleString()}.{" "}
-            <button className="btn ghost" onClick={download}>Download JSON</button>
-          </p>
-          <p className="muted">Verdicts are model output. A verified quote proves the text exists in the audit and the deployed code, not that the verdict is right. Read the evidence.</p>
-          <div style={{ overflowX: "auto" }}>
-            <table style={{ minWidth: 900, tableLayout: "fixed" }}>
-              <colgroup><col style={{ width: "10%" }} /><col style={{ width: "22%" }} /><col style={{ width: "26%" }} /><col style={{ width: "30%" }} /><col style={{ width: "12%" }} /></colgroup>
-              <thead><tr><th>Verdict</th><th>Finding</th><th>Audit quote</th><th>Deployed code</th><th>Gate</th></tr></thead>
-              <tbody>
-                {findings.map((f, i) => {
-                  const g = gate(f); const c = f.check;
-                  const where = `${c.resolved_file ?? f.file}${c.lines ? `:${c.lines[0]}${c.lines[1] !== c.lines[0] ? `-${c.lines[1]}` : ""}` : ""}`;
-                  return (
-                    <tr key={i}>
-                      <td><span className={`stamp ${CLS[f.verdict] ?? "v-absent"}`}>{f.verdict}</span></td>
-                      <td><b>{f.title}</b><div className="muted">{f.audit} {f.finding_id} · {f.severity} · audit says: {f.audit_status}</div><div style={{ marginTop: 4 }}>{f.reason}</div></td>
-                      <td><pre>{f.audit_quote}</pre></td>
-                      <td><div className="mono">{where}</div>
-                        <a className="mono" href={`https://repo.sourcify.dev/${chain}/${f.address}`}>{f.address?.slice(0, 8)}...{f.address?.slice(-4)}</a>{f.code_quote?.trim() && <pre>{f.code_quote}</pre>}</td>
-                      <td className={g.cls}>{g.text}</td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
+        <section className="results">
+          <div className="sec-head">
+            <span className="meta">Result · {(result.meta.usage?.prompt_tokens ?? 0).toLocaleString()} tokens read</span>
+            <h2>Rulings</h2>
           </div>
-        </>
+          <Tally counts={tally(result.findings)} total={result.findings.length} verified={result.meta.verified} />
+          <div className="cta-row"><button className="btn ghost" onClick={download}><Download aria-hidden size={18} />Download JSON</button></div>
+          <p className="muted">Verdicts are model output. A verified quote proves the text exists in the audit and the deployed code, not that the verdict is right. Open a row for its exhibits.</p>
+          <FindingList findings={result.findings} chain={chainNum} />
+        </section>
       )}
     </>
   );
