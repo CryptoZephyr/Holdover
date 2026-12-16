@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "cases": [
+   "liquity-v2"
+  ],
+  "method": "BM25 top-8 x 40-line chunks"
+ },
+ "findings": [
+  {
+   "verdict": "CHANGED",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/BorrowerOperations.sol",
+   "code_quote": "            // Disallow a premature adjustment if it would result in TCR < CCR\n            // (which includes the case when TCR is already below CCR before the adjustment).\n            uint256 newTCR = _getNewTCRFromTroveChange(batchChange, price);\n            _requireNewTCRisAboveCCR(newTCR);",
+   "reason": "The deployed setBatchManagerAnnualInterestRate still lacks an individual ICR/MCR check (no _requireICRisAboveMCR or _requireICRisAboveMCRPlusBCR) after applying the upfront fee. It only enforces that the system-wide TCR remains above CCR. Since CCR is higher than MCR and other troves can keep TCR above CCR, the batch's own troves can still be pushed below MCR by the minted upfront fee, so the flagged weakness survives even though it is partially mitigated by the TCR check.",
+   "finding_id": "CS-BOLD-019",
+   "title": "CS-BOLD-019",
+   "audit": "chainsecurity-bold",
+   "audit_quote": "The _applyUpfrontFee function in BorrowerOperations contains the _requireICRisAboveMCR() check. However, the setBatchManagerAnnualInterestRate function does not contain such a check, so an upfront fee of a batch interest adjustment can bring a trove below the MCR.",
+   "usage": {
+    "prompt_tokens": 4219,
+    "completion_tokens": 2056,
+    "total_tokens": 6275,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1817
+    }
+   },
+   "latency_s": 61.6,
+   "retrieved": [
+    "src/TroveManager.sol:1801",
+    "src/BorrowerOperations.sol:921",
+    "src/BorrowerOperations.sol:921",
+    "src/BorrowerOperations.sol:561",
+    "src/BorrowerOperations.sol:561",
+    "src/BorrowerOperations.sol:1401",
+    "src/BorrowerOperations.sol:1401",
+    "src/BorrowerOperations.sol:1001"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     949,
+     952
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": false
+   }
+  },
+  {
+   "verdict": "FIXED",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/BorrowerOperations.sol",
+   "code_quote": "    function shutdown() external {\n        if (hasBeenShutDown) revert IsShutDown();\n\n        uint256 totalColl = getEntireBranchColl();\n        uint256 totalDebt = getEntireBranchDebt();\n        (uint256 price, bool newOracleFailureDetected) = priceFeed.fetchPrice();\n        // If the oracle failed, the above call to PriceFeed will have shut this branch down\n        if (newOracleFailureDetected) return;\n\n        // Otherwise, proceed with the TCR check:\n        uint256 TCR = LiquityMath._computeCR(totalColl, totalDebt, price);\n        if (TCR >= SCR) revert TCRNotBelowSCR();\n\n        _applyShutdown();\n\n        emit ShutDown(TCR);\n    }",
+   "reason": "Deployed shutdown() captures the oracle-failure flag from fetchPrice() and returns immediately when a new oracle failure was detected, which is precisely the path where PriceFeed calls shutdownFromOracleFailure(). Additionally, deployed shutdownFromOracleFailure() contains 'if (hasBeenShutDown) return;' before calling _applyShutdown(), so a second shutdown is a no-op rather than a duplicate shutdown. The flagged double-shutdown path is therefore addressed.",
+   "finding_id": "CS-BOLD-010",
+   "title": "CS-BOLD-010",
+   "audit": "chainsecurity-bold",
+   "audit_quote": "The shutdown function in BorrowerOperations calls priceFeed.fetchPrice(), which can also shut down the branch if the price feed is failing, so the branch can be shut down twice.",
+   "usage": {
+    "prompt_tokens": 3522,
+    "completion_tokens": 6274,
+    "total_tokens": 9796,
+    "prompt_tokens_details": {
+     "cached_tokens": 3456
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5949
+    }
+   },
+   "latency_s": 154.4,
+   "retrieved": [
+    "src/TroveManager.sol:1161",
+    "src/TroveManager.sol:1201",
+    "src/BorrowerOperations.sol:1201",
+    "src/BorrowerOperations.sol:1201",
+    "src/PriceFeeds/MainnetPriceFeedBase.sol:41",
+    "src/PriceFeeds/WETHPriceFeed.sol:1",
+    "src/TroveManager.sol:881",
+    "src/BorrowerOperations.sol:1241"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     1219,
+     1235
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": false
+   }
+  },
+  {
+   "verdict": "FIXED",
+   "address": "0xcc5f8102eb670c89a4a3c567c13851260303c24f",
+   "file": "src/PriceFeeds/MainnetPriceFeedBase.sol",
+   "code_quote": "        } catch {\n            // Require that enough gas was provided to prevent an OOG revert in the call to Chainlink\n            // causing a shutdown. Instead, just revert. Slightly conservative, as it includes gas used\n            // in the check itself.\n            if (gasleft() <= gasBefore / 64) revert InsufficientGasForExternalCall();\n\n            // If call to Chainlink aggregator reverts, return a zero response with success = false\n            return chainlinkResponse;\n        }",
+   "reason": "The deployed catch block measures gasleft() at entry (gasBefore) and, before treating the failed call as an oracle failure, reverts with InsufficientGasForExternalCall if remaining gas is at or below gasBefore/64. Under EIP-150 a callee can consume at most 63/64 of the gas, so an out-of-gas revert inside latestRoundData() leaves at most ~1/64, which this guard detects and converts into a transaction revert instead of a branch shutdown. A caller supplying little gas can no longer force the shutdown path.",
+   "finding_id": "CS-BOLD-030",
+   "title": "CS-BOLD-030",
+   "audit": "chainsecurity-bold",
+   "audit_quote": "The MainnetPriceFeedBase shuts down the collateral branch when the call to latestRoundData() reverts; the catch can run because the call ran out of gas, so anyone can trigger a shutdown by calling fetchPrice() with little gas.",
+   "usage": {
+    "prompt_tokens": 4263,
+    "completion_tokens": 1028,
+    "total_tokens": 5291,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 741
+    }
+   },
+   "latency_s": 12.4,
+   "retrieved": [
+    "src/PriceFeeds/MainnetPriceFeedBase.sol:81",
+    "src/TroveManager.sol:721",
+    "src/TroveManager.sol:841",
+    "src/PriceFeeds/WETHPriceFeed.sol:1",
+    "src/BorrowerOperations.sol:1201",
+    "src/BorrowerOperations.sol:1201",
+    "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol:1",
+    "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol:1"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     96,
+     104
+    ],
+    "address_ok": true,
+    "resolved_file": "src/PriceFeeds/MainnetPriceFeedBase.sol",
+    "verified": false
+   }
+  },
+  {
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/Interfaces/IStabilityPool.sol",
+   "code_quote": "interface IStabilityPool is ILiquityBase, IBoldRewardsReceiver {\n    function boldToken() external view returns (IBoldToken);\n    function troveManager() external view returns (ITroveManager);",
+   "reason": "The retrieved deployed source contains no BorrowerOperations contract or _openTrove implementation, and nothing that derives a trove ID from an owner address plus a caller-chosen trove index. The only deployed contracts shown (IStabilityPool, Address, IERC20) contain no trove-ID assignment logic, so the flagged code pattern is not present in the deployed code provided and no fix or live instance of it can be confirmed from these chunks.",
+   "finding_id": "CS-BOLD-008",
+   "title": "CS-BOLD-008",
+   "audit": "chainsecurity-bold",
+   "audit_quote": "BorrowerOperations._openTrove computes the trove ID from the owner address and a trove index chosen by the caller; an attacker can frontrun and open a trove with the same ID on behalf of the same account.",
+   "usage": {
+    "prompt_tokens": 3698,
+    "completion_tokens": 3538,
+    "total_tokens": 7236,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3342
+    }
+   },
+   "latency_s": 105.0,
+   "retrieved": [
+    "src/Interfaces/IStabilityPool.sol:1",
+    "src/Interfaces/IStabilityPool.sol:1",
+    "src/Interfaces/IStabilityPool.sol:1",
+    "lib/openzeppelin-contracts/contracts/utils/Address.sol:1",
+    "lib/openzeppelin-contracts/contracts/utils/Address.sol:1",
+    "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol:41",
+    "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol:41",
+    "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol:41"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     31,
+     33
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Interfaces/IStabilityPool.sol",
+    "verified": false
+   }
+  }
+ ]
+}

@@ -72,11 +72,11 @@ export default function Page() {
         The tuned set is where the holdover pass was designed (it was added after pass 1 missed K3). The held-out set was labelled and committed
         before any run on those protocols, with the method frozen.
       </p>
-      {(["tuned", "heldout"] as const).filter((k) => scores[k]).map((k) => {
+      {(["tuned", "heldout", "heldout-crossfile"] as const).filter((k) => scores[k]).map((k) => {
         const S = scores[k];
         return (
           <div key={k} style={{ overflowX: "auto" }}>
-            <h3>{k === "tuned" ? "Tuned set" : "Held-out set"}</h3>
+            <h3>{k === "tuned" ? "Tuned set" : k === "heldout" ? "Held-out set" : "Held-out cross-file set (Liquity V2)"}</h3>
             <table>
               <thead><tr><th>Finding</th><th>Expected</th><th>Pass 1</th><th>Pass 1 + holdover pass</th><th>Retrieval baseline</th></tr></thead>
               <tbody>

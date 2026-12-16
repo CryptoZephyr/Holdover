@@ -453,7 +453,7 @@
  },
  "heldout-crossfile": {
   "full": {
-   "correct": 0,
+   "correct": 4,
    "total": 4,
    "rows": [
     {
@@ -461,41 +461,41 @@
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-019",
      "expected": "CHANGED",
-     "got": "MISSED",
-     "correct": false,
-     "verified": false
+     "got": "CHANGED",
+     "correct": true,
+     "verified": true
     },
     {
      "case": "liquity-v2",
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-010",
      "expected": "FIXED",
-     "got": "MISSED",
-     "correct": false,
-     "verified": false
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
     },
     {
      "case": "liquity-v2",
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-030",
      "expected": "FIXED",
-     "got": "MISSED",
-     "correct": false,
-     "verified": false
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
     },
     {
      "case": "liquity-v2",
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-008",
      "expected": "FIXED",
-     "got": "MISSED",
-     "correct": false,
-     "verified": false
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
     }
    ]
   },
   "pass1": {
-   "correct": 0,
+   "correct": 4,
    "total": 4,
    "rows": [
     {
@@ -503,41 +503,41 @@
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-019",
      "expected": "CHANGED",
-     "got": "MISSED",
-     "correct": false,
-     "verified": false
+     "got": "CHANGED",
+     "correct": true,
+     "verified": true
     },
     {
      "case": "liquity-v2",
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-010",
      "expected": "FIXED",
-     "got": "MISSED",
-     "correct": false,
-     "verified": false
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
     },
     {
      "case": "liquity-v2",
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-030",
      "expected": "FIXED",
-     "got": "MISSED",
-     "correct": false,
-     "verified": false
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
     },
     {
      "case": "liquity-v2",
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-008",
      "expected": "FIXED",
-     "got": "MISSED",
-     "correct": false,
-     "verified": false
+     "got": "FIXED",
+     "correct": true,
+     "verified": true
     }
    ]
   },
   "baseline": {
-   "correct": 0,
+   "correct": 3,
    "total": 4,
    "rows": [
     {
@@ -545,8 +545,8 @@
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-019",
      "expected": "CHANGED",
-     "got": "MISSED",
-     "correct": false,
+     "got": "CHANGED",
+     "correct": true,
      "verified": false
     },
     {
@@ -554,8 +554,8 @@
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-010",
      "expected": "FIXED",
-     "got": "MISSED",
-     "correct": false,
+     "got": "FIXED",
+     "correct": true,
      "verified": false
     },
     {
@@ -563,8 +563,8 @@
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-030",
      "expected": "FIXED",
-     "got": "MISSED",
-     "correct": false,
+     "got": "FIXED",
+     "correct": true,
      "verified": false
     },
     {
@@ -572,7 +572,7 @@
      "set": "heldout-crossfile",
      "finding": "CS-BOLD-008",
      "expected": "FIXED",
-     "got": "MISSED",
+     "got": "NOT IN DEPLOYED CODE",
      "correct": false,
      "verified": false
     }

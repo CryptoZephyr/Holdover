@@ -1,0 +1,1881 @@
+{
+ "meta": {
+  "usage": {
+   "prompt_tokens": 304774,
+   "completion_tokens": 26031,
+   "total_tokens": 330805,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 18129
+   }
+  },
+  "latency_s": 280.9,
+  "first_content_s": 206.7,
+  "model": "subq-savant-1.4",
+  "effort": "low",
+  "events": 6571,
+  "timeline": [
+   [
+    15.7,
+    100,
+    0
+   ],
+   [
+    19.5,
+    200,
+    0
+   ],
+   [
+    25.1,
+    300,
+    0
+   ],
+   [
+    28.4,
+    400,
+    0
+   ],
+   [
+    33.7,
+    500,
+    0
+   ],
+   [
+    37.9,
+    600,
+    0
+   ],
+   [
+    41.2,
+    700,
+    0
+   ],
+   [
+    44.0,
+    800,
+    0
+   ],
+   [
+    47.9,
+    900,
+    0
+   ],
+   [
+    50.8,
+    1000,
+    0
+   ],
+   [
+    54.3,
+    1100,
+    0
+   ],
+   [
+    58.3,
+    1200,
+    0
+   ],
+   [
+    62.0,
+    1300,
+    0
+   ],
+   [
+    65.5,
+    1400,
+    0
+   ],
+   [
+    68.3,
+    1500,
+    0
+   ],
+   [
+    73.9,
+    1600,
+    0
+   ],
+   [
+    79.0,
+    1700,
+    0
+   ],
+   [
+    81.4,
+    1800,
+    0
+   ],
+   [
+    85.1,
+    1900,
+    0
+   ],
+   [
+    89.4,
+    2000,
+    0
+   ],
+   [
+    93.5,
+    2100,
+    0
+   ],
+   [
+    98.9,
+    2200,
+    0
+   ],
+   [
+    102.1,
+    2300,
+    0
+   ],
+   [
+    106.3,
+    2400,
+    0
+   ],
+   [
+    109.9,
+    2500,
+    0
+   ],
+   [
+    115.7,
+    2600,
+    0
+   ],
+   [
+    119.4,
+    2700,
+    0
+   ],
+   [
+    122.9,
+    2800,
+    0
+   ],
+   [
+    127.1,
+    2900,
+    0
+   ],
+   [
+    131.3,
+    3000,
+    0
+   ],
+   [
+    135.3,
+    3100,
+    0
+   ],
+   [
+    138.7,
+    3200,
+    0
+   ],
+   [
+    141.3,
+    3300,
+    0
+   ],
+   [
+    145.5,
+    3400,
+    0
+   ],
+   [
+    148.6,
+    3500,
+    0
+   ],
+   [
+    153.9,
+    3600,
+    0
+   ],
+   [
+    158.3,
+    3700,
+    0
+   ],
+   [
+    162.4,
+    3800,
+    0
+   ],
+   [
+    166.6,
+    3900,
+    0
+   ],
+   [
+    169.4,
+    4000,
+    0
+   ],
+   [
+    172.6,
+    4100,
+    0
+   ],
+   [
+    177.2,
+    4200,
+    0
+   ],
+   [
+    181.1,
+    4300,
+    0
+   ],
+   [
+    186.2,
+    4400,
+    0
+   ],
+   [
+    190.1,
+    4500,
+    0
+   ],
+   [
+    195.3,
+    4600,
+    0
+   ],
+   [
+    199.6,
+    4700,
+    0
+   ],
+   [
+    203.4,
+    4800,
+    0
+   ],
+   [
+    207.3,
+    4900,
+    383
+   ],
+   [
+    211.3,
+    5000,
+    1948
+   ],
+   [
+    214.9,
+    5100,
+    3423
+   ],
+   [
+    217.9,
+    5200,
+    5054
+   ],
+   [
+    220.9,
+    5300,
+    6770
+   ],
+   [
+    225.2,
+    5400,
+    8594
+   ],
+   [
+    230.7,
+    5500,
+    10826
+   ],
+   [
+    234.3,
+    5600,
+    12350
+   ],
+   [
+    238.2,
+    5700,
+    13934
+   ],
+   [
+    241.6,
+    5800,
+    15415
+   ],
+   [
+    246.0,
+    5900,
+    17280
+   ],
+   [
+    250.5,
+    6000,
+    19159
+   ],
+   [
+    254.3,
+    6100,
+    20856
+   ],
+   [
+    261.5,
+    6200,
+    22938
+   ],
+   [
+    268.8,
+    6300,
+    25480
+   ],
+   [
+    271.0,
+    6400,
+    26872
+   ],
+   [
+    277.3,
+    6500,
+    29081
+   ]
+  ],
+  "cases": [
+   "liquity-v2"
+  ],
+  "prompt_chars": 1085006,
+  "findings": 42,
+  "verified": 19,
+  "run_at": "2026-12-16T22:05:24Z",
+  "pass2": {
+   "usage": {
+    "prompt_tokens": 304971,
+    "completion_tokens": 8386,
+    "total_tokens": 313357,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4989
+    }
+   },
+   "latency_s": 175.0,
+   "first_content_s": 115.7,
+   "effort": "low",
+   "events": 2299,
+   "timeline": [
+    [
+     20.2,
+     100,
+     0
+    ],
+    [
+     26.0,
+     200,
+     0
+    ],
+    [
+     33.9,
+     300,
+     0
+    ],
+    [
+     38.5,
+     400,
+     0
+    ],
+    [
+     44.0,
+     500,
+     0
+    ],
+    [
+     50.2,
+     600,
+     0
+    ],
+    [
+     55.2,
+     700,
+     0
+    ],
+    [
+     68.5,
+     800,
+     0
+    ],
+    [
+     76.2,
+     900,
+     0
+    ],
+    [
+     82.2,
+     1000,
+     0
+    ],
+    [
+     89.7,
+     1100,
+     0
+    ],
+    [
+     98.8,
+     1200,
+     0
+    ],
+    [
+     103.3,
+     1300,
+     0
+    ],
+    [
+     109.4,
+     1400,
+     0
+    ],
+    [
+     118.3,
+     1500,
+     361
+    ],
+    [
+     128.2,
+     1600,
+     2413
+    ],
+    [
+     134.5,
+     1700,
+     3879
+    ],
+    [
+     140.0,
+     1800,
+     5175
+    ],
+    [
+     145.7,
+     1900,
+     6693
+    ],
+    [
+     152.6,
+     2000,
+     8205
+    ],
+    [
+     160.2,
+     2100,
+     9747
+    ],
+    [
+     167.2,
+     2200,
+     11188
+    ]
+   ],
+   "rechecked": 11,
+   "overturned": 2,
+   "run_at": "2026-12-16T22:08:19Z",
+   "overturned_unconfirmed": 0,
+   "overturned_confirmed": 2
+  }
+ },
+ "findings": [
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-005",
+   "title": "Unredeemable Troves Can Pay Minimum Interest Rate",
+   "severity": "Medium",
+   "audit_status": "Code Partially Corrected",
+   "verdict": "CHANGED",
+   "address": "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a",
+   "file": "src/TroveManager.sol",
+   "code_quote": "        if (newDebt < MIN_DEBT) {\n            if (!_singleRedemption.isZombieTrove) {\n                Troves[_singleRedemption.troveId].status = Status.zombie;\n                if (isTroveInBatch) {\n                    sortedTroves.removeFromBatch(_singleRedemption.troveId);\n                } else {\n                    sortedTroves.remove(_singleRedemption.troveId);\n                }\n                // If it\u2019s a partial redemption, let\u2019s store a pointer to it so it\u2019s used first in the next one\n                if (newDebt > 0) {",
+   "audit_quote": "A trove that has less than MIN_DEBT is marked as unredeemable (also referred to as a zombie trove). Unredeemable troves are not part of the sorted list of troves that can be redeemed, to prevent clogging of the list with tiny troves.",
+   "reason": "The deployed code has the zombie pointer so normal zombie troves are redeemed first, but the redistribution-to-zero-debt-trove edge case the report says remains has no guard here.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     695,
+     704
+    ],
+    "address_ok": true,
+    "resolved_file": "src/TroveManager.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-006",
+   "title": "Discrepancy in swapFromBold Behavior",
+   "severity": "Low",
+   "audit_status": "Acknowledged",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/Modules/Exchanges/UniV3Exchange.sol",
+   "code_quote": "",
+   "audit_quote": "However, the UniV3Exchange uses an ExactOutput swap, which swaps the exact amount of collateral tokens requested, and may leave excess BOLD tokens.",
+   "reason": "The UniV3Exchange and CurveExchange contracts are not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-001",
+   "title": "Rounding in Debt Shares Calculation Can Mint Unbacked Tokens",
+   "severity": "Critical",
+   "audit_status": "Code Corrected",
+   "verdict": "CHANGED",
+   "address": "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a",
+   "file": "src/TroveManager.sol",
+   "code_quote": "if (_currentBatchDebtShares * MAX_BATCH_SHARES_RATIO < _batchDebt && _checkBatchSharesRatio) {\n            revert BatchSharesRatioTooHigh();\n        }",
+   "audit_quote": "The function TroveManager._updateBatchShares() rounds down the debt shares of the trove:",
+   "reason": "The MAX_BATCH_SHARES_RATIO guard caps donation-driven inflation, but the round-down share math and the zero-totalDebtShares dirty-memory guard are exactly as the auditor described.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1909,
+     1911
+    ],
+    "address_ok": true,
+    "resolved_file": "src/TroveManager.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/TroveManager.sol",
+    "code_quote": "    function _requireBelowMaxSharesRatio(\n        uint256 _currentBatchDebtShares,\n        uint256 _batchDebt,\n        bool _checkBatchSharesRatio\n    ) internal pure {\n        // debt / shares should be below MAX_BATCH_SHARES_RATIO\n        if (_currentBatchDebtShares * MAX_BATCH_SHARES_RATIO < _batchDebt && _checkBatchSharesRatio) {\n            revert BatchSharesRatioTooHigh();\n        }\n    }",
+    "audit_quote": "At a ratio of 2000e18, an attacker can mint Bold tokens for free.",
+    "reason": "The deployed TroveManager enforces the MAX_BATCH_SHARES_RATIO cap and zeroes shares on full debt repayment, closing the inflation and donation paths described."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1903,
+     1912
+    ],
+    "address_ok": true,
+    "resolved_file": "src/TroveManager.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The function TroveManager._updateBatchShares() rounds down the debt shares of the trove",
+     "status": "unchanged",
+     "file": "src/TroveManager.sol",
+     "code_quote": "batchDebtSharesDelta = currentBatchDebtShares * debtIncrease / _batchDebt;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       1849,
+       1849
+      ],
+      "address_ok": true,
+      "resolved_file": "src/TroveManager.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "When paying back debt, the shares burned are rounded down",
+     "status": "unchanged",
+     "file": "src/TroveManager.sol",
+     "code_quote": "batchDebtSharesDelta = currentBatchDebtShares * debtDecrease / _batchDebt;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       1865,
+       1865
+      ],
+      "address_ok": true,
+      "resolved_file": "src/TroveManager.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "The function _getLatestTroveDataFromBatch does not write anything to _latestTroveData if totalDebtShares are zero",
+     "status": "unchanged",
+     "file": "src/TroveManager.sol",
+     "code_quote": "if (totalDebtShares > 0) {",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       995,
+       995
+      ],
+      "address_ok": true,
+      "resolved_file": "src/TroveManager.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-002",
+   "title": "BalancerFlashLoan Missing Access Control",
+   "severity": "High",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/Modules/FlashLoans/BalancerFlashLoan.sol",
+   "code_quote": "",
+   "audit_quote": "However, flashLoanProvider.makeFlashLoan() does not have any access control. It can be called by any address, and any params can be passed.",
+   "reason": "BalancerFlashLoan and the leverage zappers are not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-003",
+   "title": "Leverage Zappers Do Not Return Swap Excess",
+   "severity": "High",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/LeverageWETHZapper.sol",
+   "code_quote": "",
+   "audit_quote": "The leverage zappers use swaps and flashloans to create leveraged positions. However, they do not handle excess tokens returned from the swaps.",
+   "reason": "The leverage zapper and exchange contracts are not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-004",
+   "title": "Zappers Can Lose User Funds",
+   "severity": "High",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/WETHZapper.sol",
+   "code_quote": "",
+   "audit_quote": "The adjust, leverdown, and repay functions in the zappers can reduce the debt of a user's trove.",
+   "reason": "The zapper contracts are not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-042",
+   "title": "Incorrect Scaling of P",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/StabilityPool.sol",
+   "code_quote": "",
+   "audit_quote": "In the function StabilityPool.offset, P can be scaled up. The code assumes that P is in the value range of (1e27, 1e36].",
+   "reason": "StabilityPool is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-039",
+   "title": "Pool Deposit Are Compared to Precision",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/StabilityPool.sol",
+   "code_quote": "",
+   "audit_quote": "The function _updateYieldRewardsSum() compares the total deposits to DECIMAL_PRECISION when verifying that the minimum threshold for yield distribution is reached.",
+   "reason": "StabilityPool is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-040",
+   "title": "Total Deposit Are Compared to Wrong Constant",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/StabilityPool.sol",
+   "code_quote": "",
+   "audit_quote": "The function _updateYieldRewardsSum() compares the total deposits to DECIMAL_PRECISION when verifying that the minimum threshold for yield distribution is reached. However, other parts of the code use MIN_BOLD_IN_SP to check that the total deposits are large enough.",
+   "reason": "StabilityPool is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-021",
+   "title": "Batches Can Be Used to Make Two Free Adjustments in a Row",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "CHANGED",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/BorrowerOperations.sol",
+   "code_quote": "vars.trove.entireDebt =\n            _applyUpfrontFee(vars.trove.entireColl, vars.trove.entireDebt, newBatchTroveChange, _maxUpfrontFee, true);",
+   "audit_quote": "the setBatchManagerAnnualInterestRate function only takes into account the last adjustment of the batch, not of the individual troves",
+   "reason": "Joining a batch now always charges an upfront fee, closing the free-adjustment path, but the batch-level cooldown check the auditor named is unchanged.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1004,
+     1005
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/BorrowerOperations.sol",
+    "code_quote": "        // An upfront fee is always charged upon joining a batch to ensure that borrowers can not game the fee logic\n        // and gain free interest rate updates (e.g. if they also manage the batch they joined)\n        // It checks the resulting ICR\n        vars.trove.entireDebt =\n            _applyUpfrontFee(vars.trove.entireColl, vars.trove.entireDebt, newBatchTroveChange, _maxUpfrontFee, true);",
+    "audit_quote": "In this way, the user is able to adjust their interest rate twice in a row (steps 2./3.) without paying the upfront fee.",
+    "reason": "The deployed setInterestBatchManager applies the upfront fee unconditionally when joining a batch, so the free second adjustment is no longer possible."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1001,
+     1005
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the setBatchManagerAnnualInterestRate function only takes into account the last adjustment of the batch, not of the individual troves",
+     "status": "unchanged",
+     "file": "src/BorrowerOperations.sol",
+     "code_quote": "_requireBatchInterestRateChangePeriodPassed(msg.sender, uint256(batch.lastInterestRateAdjTime));",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       921,
+       921
+      ],
+      "address_ok": true,
+      "resolved_file": "src/BorrowerOperations.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "adjust their interest rate twice in a row (steps 2./3.) without paying the upfront fee",
+     "status": "changed",
+     "file": "src/BorrowerOperations.sol",
+     "code_quote": "// An upfront fee is always charged upon joining a batch to ensure that borrowers can not game the fee logic\n        // and gain free interest rate updates (e.g. if they also manage the batch they joined)\n        // It checks the resulting ICR\n        vars.trove.entireDebt =\n            _applyUpfrontFee(vars.trove.entireColl, vars.trove.entireDebt, newBatchTroveChange, _maxUpfrontFee, true);",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       1001,
+       1005
+      ],
+      "address_ok": true,
+      "resolved_file": "src/BorrowerOperations.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-034",
+   "title": "Delegation Specification",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/Dependencies/AddRemoveManagers.sol",
+   "code_quote": "        address manager = removeManagerReceiverOf[_troveId].manager;\n        address receiver = removeManagerReceiverOf[_troveId].receiver;\n        if (msg.sender != _owner && msg.sender != manager) {\n            revert NotOwnerNorRemoveManager();\n        }\n        if (receiver == address(0) || msg.sender != manager) {\n            return _owner;\n        }\n        return receiver;",
+   "audit_quote": "The documentation states that a receiver address can be chosen, who receives the collateral drawn by the Remove Manager. It does not mention that the receiver also receives the tokens when the owner makes a withdrawal.",
+   "reason": "The deployed code returns the owner as receiver whenever the caller is not the remove manager, matching the documented behaviour.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     112,
+     120
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Dependencies/AddRemoveManagers.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/Dependencies/AddRemoveManagers.sol",
+    "code_quote": "        address manager = removeManagerReceiverOf[_troveId].manager;\n        address receiver = removeManagerReceiverOf[_troveId].receiver;\n        if (msg.sender != _owner && msg.sender != manager) {\n            revert NotOwnerNorRemoveManager();\n        }\n        if (receiver == address(0) || msg.sender != manager) {\n            return _owner;\n        }\n        return receiver;",
+    "audit_quote": "The documentation states that a receiver address can be chosen, who receives the collateral drawn by the Remove Manager. It does not mention that the receiver also receives the tokens when the owner makes a withdrawal.",
+    "reason": "The deployed code returns the owner as receiver whenever the caller is not the remove manager, matching the documented behaviour."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     112,
+     120
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Dependencies/AddRemoveManagers.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the receiver receives the tokens no matter who initiates a withdrawal, whenever it is set",
+     "status": "changed",
+     "file": "src/Dependencies/AddRemoveManagers.sol",
+     "code_quote": "if (receiver == address(0) || msg.sender != manager) {\n            return _owner;\n        }\n        return receiver;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       117,
+       120
+      ],
+      "address_ok": true,
+      "resolved_file": "src/Dependencies/AddRemoveManagers.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-007",
+   "title": "Incorrect Code Comments",
+   "severity": "Low",
+   "audit_status": "Specification Changed",
+   "verdict": "CHANGED",
+   "address": "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a",
+   "file": "src/TroveManager.sol",
+   "code_quote": "        // As here we can redeem when CR < 101% (accounting for 1% bonus), we need to cap by collateral too",
+   "audit_quote": "The comments in TroveManager._urgentRedeemCollateralFromTrove() state that collateral has to be capped as the CR can be below 100% for urgent redemptions.",
+   "reason": "Some comments were updated, but the deployed comment still describes a 1% bonus although URGENT_REDEMPTION_BONUS is 2%, so stale/inaccurate comments remain.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     859,
+     859
+    ],
+    "address_ok": true,
+    "resolved_file": "src/TroveManager.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-022",
+   "title": "Interest Delegates Are More Trusted Than Needed",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/BorrowerOperations.sol",
+   "code_quote": "        InterestIndividualDelegate memory individualDelegate = interestIndividualDelegateOf[_troveId];\n        // We have previously checked that sender is either owner or delegate\n        // If it\u2019s owner, this restriction doesn\u2019t apply\n        if (individualDelegate.account == msg.sender) {\n            _requireInterestRateInRange(\n                _annualInterestRate, individualDelegate.minInterestRate, individualDelegate.maxInterestRate\n            );\n            _requireDelegateInterestRateChangePeriodPassed(\n                _lastInterestRateAdjTime, individualDelegate.minInterestRateChangePeriod\n            );",
+   "audit_quote": "However, they are not restricted in how frequently they can update the interest rate, allowing them to grief users by adjusting the interest rate multiple times and incurring the upfront fee each time.",
+   "reason": "The deployed code stores and enforces a minimum interest rate change period for individual delegates.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1337,
+     1346
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/BorrowerOperations.sol",
+    "code_quote": "        InterestIndividualDelegate memory individualDelegate = interestIndividualDelegateOf[_troveId];\n        // We have previously checked that sender is either owner or delegate\n        // If it\u2019s owner, this restriction doesn\u2019t apply\n        if (individualDelegate.account == msg.sender) {\n            _requireInterestRateInRange(\n                _annualInterestRate, individualDelegate.minInterestRate, individualDelegate.maxInterestRate\n            );\n            _requireDelegateInterestRateChangePeriodPassed(\n                _lastInterestRateAdjTime, individualDelegate.minInterestRateChangePeriod\n            );",
+    "audit_quote": "However, they are not restricted in how frequently they can update the interest rate, allowing them to grief users by adjusting the interest rate multiple times and incurring the upfront fee each time.",
+    "reason": "The deployed code stores and enforces a minimum interest rate change period for individual delegates."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1337,
+     1346
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "they are not restricted in how frequently they can update the interest rate",
+     "status": "changed",
+     "file": "src/BorrowerOperations.sol",
+     "code_quote": "_requireDelegateInterestRateChangePeriodPassed(\n                _lastInterestRateAdjTime, individualDelegate.minInterestRateChangePeriod\n            );",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       1344,
+       1346
+      ],
+      "address_ok": true,
+      "resolved_file": "src/BorrowerOperations.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-037",
+   "title": "Missing Payable Modifier",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/WETHZapper.sol",
+   "code_quote": "",
+   "audit_quote": "The function WETHZapper.adjustZombieTroveWithRawETH calls the internal function _adjustTrovePre, which expects an ether amount to be sent for conversion to WETH. However, adjustZombieTroveWithRawETH lacks the payable modifier, causing any transaction that sends ether to revert.",
+   "reason": "WETHZapper is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-023",
+   "title": "Missing Validation of Troves in Urgent Redemptions",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a",
+   "file": "src/TroveManager.sol",
+   "code_quote": "            if (!_isActiveOrZombie(Troves[singleRedemption.troveId].status) || singleRedemption.trove.entireDebt == 0) {\n                continue;\n            }",
+   "audit_quote": "The function TroveManager.urgentRedemption does not validate if a trove ID exists or if the trove has any debt to redeem.",
+   "reason": "The deployed urgentRedemption skips non-active/non-zombie troves and troves with zero debt before applying a redemption.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     893,
+     895
+    ],
+    "address_ok": true,
+    "resolved_file": "src/TroveManager.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/TroveManager.sol",
+    "code_quote": "            if (!_isActiveOrZombie(Troves[singleRedemption.troveId].status) || singleRedemption.trove.entireDebt == 0) {\n                continue;\n            }",
+    "audit_quote": "The function TroveManager.urgentRedemption does not validate if a trove ID exists or if the trove has any debt to redeem.",
+    "reason": "The deployed urgentRedemption skips non-active/non-zombie troves and troves with zero debt before applying a redemption."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     893,
+     895
+    ],
+    "address_ok": true,
+    "resolved_file": "src/TroveManager.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "does not validate if a trove ID exists or if the trove has any debt to redeem",
+     "status": "changed",
+     "file": "src/TroveManager.sol",
+     "code_quote": "if (!_isActiveOrZombie(Troves[singleRedemption.troveId].status) || singleRedemption.trove.entireDebt == 0) {\n                continue;\n            }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       893,
+       895
+      ],
+      "address_ok": true,
+      "resolved_file": "src/TroveManager.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-008",
+   "title": "Opening Troves Can Be Blocked",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/BorrowerOperations.sol",
+   "code_quote": "        vars.troveId = uint256(keccak256(abi.encode(msg.sender, _owner, _ownerIndex)));",
+   "audit_quote": "An attacker can grief other users by frontrunning them and opening a trove with the same ID on behalf of the same account, setting themselves as the manager and receiver of the collateral.",
+   "reason": "The deployed trove ID includes msg.sender, so an attacker can no longer occupy another caller's trove ID.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     325,
+     325
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/BorrowerOperations.sol",
+    "code_quote": "        vars.troveId = uint256(keccak256(abi.encode(msg.sender, _owner, _ownerIndex)));",
+    "audit_quote": "An attacker can grief other users by frontrunning them and opening a trove with the same ID on behalf of the same account, setting themselves as the manager and receiver of the collateral.",
+    "reason": "The deployed trove ID includes msg.sender, so an attacker can no longer occupy another caller's trove ID."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     325,
+     325
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "computes the trove ID from the owner address and a trove index chosen by the caller",
+     "status": "changed",
+     "file": "src/BorrowerOperations.sol",
+     "code_quote": "vars.troveId = uint256(keccak256(abi.encode(msg.sender, _owner, _ownerIndex)));",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       325,
+       325
+      ],
+      "address_ok": true,
+      "resolved_file": "src/BorrowerOperations.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-030",
+   "title": "Out-of-gas May Lead to Shutdown",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0xcc5f8102eb670c89a4a3c567c13851260303c24f",
+   "file": "src/PriceFeeds/MainnetPriceFeedBase.sol",
+   "code_quote": "        } catch {\n            // Require that enough gas was provided to prevent an OOG revert in the call to Chainlink\n            // causing a shutdown. Instead, just revert. Slightly conservative, as it includes gas used\n            // in the check itself.\n            if (gasleft() <= gasBefore / 64) revert InsufficientGasForExternalCall();",
+   "audit_quote": "There are two cases in which the external call to Chainlink reverts: Either Chainlink explicitly reverts, or the call runs out of gas. As such, the catch statement (which triggers branch shutdown) can be executed if the call to Chainlink runs out of gas.",
+   "reason": "The deployed MainnetPriceFeedBase measures gas before the call and reverts instead of shutting down when less than 1/64 remains.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     96,
+     100
+    ],
+    "address_ok": true,
+    "resolved_file": "src/PriceFeeds/MainnetPriceFeedBase.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/PriceFeeds/MainnetPriceFeedBase.sol",
+    "code_quote": "        } catch {\n            // Require that enough gas was provided to prevent an OOG revert in the call to Chainlink\n            // causing a shutdown. Instead, just revert. Slightly conservative, as it includes gas used\n            // in the check itself.\n            if (gasleft() <= gasBefore / 64) revert InsufficientGasForExternalCall();",
+    "audit_quote": "There are two cases in which the external call to Chainlink reverts: Either Chainlink explicitly reverts, or the call runs out of gas. As such, the catch statement (which triggers branch shutdown) can be executed if the call to Chainlink runs out of gas.",
+    "reason": "The deployed MainnetPriceFeedBase measures gas before the call and reverts instead of shutting down when less than 1/64 remains."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     96,
+     100
+    ],
+    "address_ok": true,
+    "resolved_file": "src/PriceFeeds/MainnetPriceFeedBase.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the catch statement (which triggers branch shutdown) can be executed if the call to Chainlink runs out of gas",
+     "status": "changed",
+     "file": "src/PriceFeeds/MainnetPriceFeedBase.sol",
+     "code_quote": "uint256 gasBefore = gasleft();\n\n        // Try to get latest price data:\n        try _aggregator.latestRoundData() returns (\n            uint80 roundId, int256 answer, uint256, /* startedAt */ uint256 updatedAt, uint80 /* answeredInRound */\n        ) {\n            // If call to Chainlink succeeds, return the response and success = true\n            chainlinkResponse.roundId = roundId;\n            chainlinkResponse.answer = answer;\n            chainlinkResponse.timestamp = updatedAt;\n            chainlinkResponse.success = true;\n\n            return chainlinkResponse;\n        } catch {\n            // Require that enough gas was provided to prevent an OOG revert in the call to Chainlink\n            // causing a shutdown. Instead, just revert. Slightly conservative, as it includes gas used\n            // in the check itself.\n            if (gasleft() <= gasBefore / 64) revert InsufficientGasForExternalCall();",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       83,
+       100
+      ],
+      "address_ok": true,
+      "resolved_file": "src/PriceFeeds/MainnetPriceFeedBase.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-009",
+   "title": "Price Limit in UniV3Exchange Is Too Strict",
+   "severity": "Low",
+   "audit_status": "Specification Changed",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/Modules/Exchanges/UniV3Exchange.sol",
+   "code_quote": "",
+   "audit_quote": "The Quoter reverts if the price limit is exceeded during the swap. However, this does not imply that swapping _maxBoldAmount BOLD for _minCollAmount of collateral is unachievable",
+   "reason": "UniV3Exchange is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-010",
+   "title": "Shutdown Can Be Triggered Twice",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/BorrowerOperations.sol",
+   "code_quote": "        (uint256 price, bool newOracleFailureDetected) = priceFeed.fetchPrice();\n        // If the oracle failed, the above call to PriceFeed will have shut this branch down\n        if (newOracleFailureDetected) return;",
+   "audit_quote": "This means that if the oracle fails at the same time that the branch's TCR falls below the SCR, the branch can be shut down twice.",
+   "reason": "The deployed shutdown returns early when the price feed call already triggered a shutdown, so the duplicate event/double shutdown is prevented.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1224,
+     1226
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/BorrowerOperations.sol",
+    "code_quote": "        (uint256 price, bool newOracleFailureDetected) = priceFeed.fetchPrice();\n        // If the oracle failed, the above call to PriceFeed will have shut this branch down\n        if (newOracleFailureDetected) return;",
+    "audit_quote": "This means that if the oracle fails at the same time that the branch's TCR falls below the SCR, the branch can be shut down twice.",
+    "reason": "The deployed shutdown returns early when the price feed call already triggered a shutdown, so the duplicate event/double shutdown is prevented."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1224,
+     1226
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the function calls priceFeed.fetchPrice(), which can also shut down the branch if the price feed is failing",
+     "status": "changed",
+     "file": "src/BorrowerOperations.sol",
+     "code_quote": "(uint256 price, bool newOracleFailureDetected) = priceFeed.fetchPrice();\n        // If the oracle failed, the above call to PriceFeed will have shut this branch down\n        if (newOracleFailureDetected) return;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       1224,
+       1226
+      ],
+      "address_ok": true,
+      "resolved_file": "src/BorrowerOperations.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-011",
+   "title": "User-provided transferFrom Source Address",
+   "severity": "Low",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/Modules/Exchanges/UniV3Exchange.sol",
+   "code_quote": "",
+   "audit_quote": "As the _zapper address is provided by the user, this can be used to pull tokens from any address that has given approval to the Exchange contract.",
+   "reason": "The exchange contracts are not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-012",
+   "title": "Zapper Delegation Is Not Reset When a Trove Is Closed",
+   "severity": "Low",
+   "audit_status": "Specification Changed",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/WETHZapper.sol",
+   "code_quote": "",
+   "audit_quote": "However, a user can also create a trove without using a zapper, then set these roles to the zapper later to use its functionality. This must be done with extreme care, as there might be delegations set in the zapper that the user is not aware of.",
+   "reason": "The zapper delegation code is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-041",
+   "title": "Gas Optimizations in StabilityPool",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/StabilityPool.sol",
+   "code_quote": "",
+   "audit_quote": "The code in the StabilityPool could be made more gas efficient.",
+   "reason": "StabilityPool is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-043",
+   "title": "Receiver Address in Balancer Flashloan Is Reset Late",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/Modules/FlashLoans/BalancerFlashLoan.sol",
+   "code_quote": "",
+   "audit_quote": "The receiveFlashLoan function only checks the receiver address and the function does not reset the receiver address.",
+   "reason": "BalancerFlashLoan is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-013",
+   "title": "Backed Tokens Can Be Redeemed Unproportionally",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/CollateralRegistry.sol",
+   "code_quote": "",
+   "audit_quote": "This means that \"fully backed\" branches can be redeemed disproportionately.",
+   "reason": "CollateralRegistry is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-024",
+   "title": "CEI Pattern Violated in Adjust Trove",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/WETHZapper.sol",
+   "code_quote": "",
+   "audit_quote": "The function WETHZapper._adjustTrovePost sends tokens after adjusting a trove. It first sends ETH via a call to the receiver and then sends BOLD tokens.",
+   "reason": "WETHZapper is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-025",
+   "title": "Comments From Development",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "CHANGED",
+   "address": "0xcc5f8102eb670c89a4a3c567c13851260303c24f",
+   "file": "src/PriceFeeds/MainnetPriceFeedBase.sol",
+   "code_quote": "// import \"forge-std/console2.sol\";",
+   "audit_quote": "The TroveManager contract has imports for testing imports // import \"forge-std/console2.sol\";",
+   "reason": "The deployed TroveManager has no TODOs, but a commented-out test import survives in the deployed MainnetPriceFeedBase source.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     9,
+     9
+    ],
+    "address_ok": true,
+    "resolved_file": "src/PriceFeeds/MainnetPriceFeedBase.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-015",
+   "title": "Core Debt Invariant Incorrectly Documented",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "docs",
+   "code_quote": "",
+   "audit_quote": "However, this is incorrect as pending debt from redistributions is not included in aggRecordedDebt.",
+   "reason": "The finding concerns documentation, which is not part of the deployed contract sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-026",
+   "title": "Floating Pragma",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/BorrowerOperations.sol",
+   "code_quote": "pragma solidity 0.8.24;",
+   "audit_quote": "Liquity uses a floating pragma in some of the contract files (i.e. AddressesRegistry.sol).",
+   "reason": "The deployed Liquity contracts pin the compiler version to 0.8.24 instead of using a floating pragma.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     3,
+     3
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/BorrowerOperations.sol",
+    "code_quote": "pragma solidity 0.8.24;",
+    "audit_quote": "Liquity uses a floating pragma in some of the contract files (i.e. AddressesRegistry.sol).",
+    "reason": "The deployed Liquity contracts pin the compiler version to 0.8.24 instead of using a floating pragma."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     3,
+     3
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "Liquity uses a floating pragma in some of the contract files (i.e. AddressesRegistry.sol)",
+     "status": "changed",
+     "file": "src/BorrowerOperations.sol",
+     "code_quote": "pragma solidity 0.8.24;",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       3,
+       3
+      ],
+      "address_ok": true,
+      "resolved_file": "src/BorrowerOperations.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-028",
+   "title": "Inconsistent Input Validation by Zappers",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/GasCompZapper.sol",
+   "code_quote": "",
+   "audit_quote": "Liquity uses separate Zapper contracts for WETH collateral and other LST collateral tokens. The contracts are inconsistent.",
+   "reason": "The zapper contracts are not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-035",
+   "title": "Indexed Parameters of Events",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/CollSurplusPool.sol",
+   "code_quote": "",
+   "audit_quote": "The event CollSent used by the CollSurplusPool could denote the parameter _to with the keyword indexed, to make it easier for external applications to query pending collateral withdrawals.",
+   "reason": "CollSurplusPool is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-036",
+   "title": "Minting Unbacked Tokens via Redistributions",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a",
+   "file": "src/TroveManager.sol",
+   "code_quote": "            } else if (debtDecrease > 0) {\n                // Subtract debt\n                // We make sure that if final trove debt is zero, shares are too (avoiding rounding issues)\n                // This can only happen from redemptions, as otherwise we would be using _removeTroveSharesFromBatch\n                // In redemptions we don\u2019t do that because we don\u2019t want to kick the trove out of the batch (it\u2019d be bad UX)\n                if (_newTroveDebt == 0) {\n                    batches[_batchAddress].debt = _batchDebt - debtDecrease;\n                    batches[_batchAddress].totalDebtShares = currentBatchDebtShares - Troves[_troveId].batchDebtShares;",
+   "audit_quote": "However, if one branch has no users (i.e. as the LST chosen is not very popular), or if the contract has just been deployed, then an attacker could be the only user of the protocol and could create redistributions to themselves to inflate the shares price.",
+   "reason": "The deployed _updateBatchShares burns all of a trove's shares when its debt is fully repaid, preventing the retained-shares inflation described.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1855,
+     1862
+    ],
+    "address_ok": true,
+    "resolved_file": "src/TroveManager.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/TroveManager.sol",
+    "code_quote": "            } else if (debtDecrease > 0) {\n                // Subtract debt\n                // We make sure that if final trove debt is zero, shares are too (avoiding rounding issues)\n                // This can only happen from redemptions, as otherwise we would be using _removeTroveSharesFromBatch\n                // In redemptions we don\u2019t do that because we don\u2019t want to kick the trove out of the batch (it\u2019d be bad UX)\n                if (_newTroveDebt == 0) {\n                    batches[_batchAddress].debt = _batchDebt - debtDecrease;\n                    batches[_batchAddress].totalDebtShares = currentBatchDebtShares - Troves[_troveId].batchDebtShares;",
+    "audit_quote": "However, if one branch has no users (i.e. as the LST chosen is not very popular), or if the contract has just been deployed, then an attacker could be the only user of the protocol and could create redistributions to themselves to inflate the shares price.",
+    "reason": "The deployed _updateBatchShares burns all of a trove's shares when its debt is fully repaid, preventing the retained-shares inflation described."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1855,
+     1862
+    ],
+    "address_ok": true,
+    "resolved_file": "src/TroveManager.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "the debt of the user will go up with the redemption, and they can mint unbacked tokens",
+     "status": "changed",
+     "file": "src/TroveManager.sol",
+     "code_quote": "// We make sure that if final trove debt is zero, shares are too (avoiding rounding issues)\n                // This can only happen from redemptions, as otherwise we would be using _removeTroveSharesFromBatch\n                // In redemptions we don\u2019t do that because we don\u2019t want to kick the trove out of the batch (it\u2019d be bad UX)\n                if (_newTroveDebt == 0) {\n                    batches[_batchAddress].debt = _batchDebt - debtDecrease;\n                    batches[_batchAddress].totalDebtShares = currentBatchDebtShares - Troves[_troveId].batchDebtShares;\n                    Troves[_troveId].batchDebtShares = 0;\n                } else {",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       1857,
+       1864
+      ],
+      "address_ok": true,
+      "resolved_file": "src/TroveManager.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-017",
+   "title": "Misleading Function Names in Zapper",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/GasCompZapper.sol",
+   "code_quote": "",
+   "audit_quote": "In GasCompZapper and LeverageLSTZapper, the same function names are used as in their counterparts WETHZapper and LeverageWETHZapper.",
+   "reason": "The zapper contracts are not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-029",
+   "title": "Missing Events",
+   "severity": "Informational",
+   "audit_status": "Code Corrected",
+   "verdict": "FIXED",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/Dependencies/AddRemoveManagers.sol",
+   "code_quote": "    function setAddManager(uint256 _troveId, address _manager) external {\n        _requireCallerIsBorrower(_troveId);\n        _setAddManager(_troveId, _manager);\n    }\n\n    function _setAddManager(uint256 _troveId, address _manager) internal {\n        addManagerOf[_troveId] = _manager;\n        emit AddManagerUpdated(_troveId, _manager);\n    }",
+   "audit_quote": "The functions AddRemoveManager._setAddManager() and AddRemoveManager._setRemoveManager() do not emit events when the manager is set.",
+   "reason": "The deployed AddRemoveManagers emits AddManagerUpdated and RemoveManagerAndReceiverUpdated whenever managers are set.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     51,
+     59
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Dependencies/AddRemoveManagers.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "src/Dependencies/AddRemoveManagers.sol",
+    "code_quote": "    function setAddManager(uint256 _troveId, address _manager) external {\n        _requireCallerIsBorrower(_troveId);\n        _setAddManager(_troveId, _manager);\n    }\n\n    function _setAddManager(uint256 _troveId, address _manager) internal {\n        addManagerOf[_troveId] = _manager;\n        emit AddManagerUpdated(_troveId, _manager);\n    }",
+    "audit_quote": "The functions AddRemoveManager._setAddManager() and AddRemoveManager._setRemoveManager() do not emit events when the manager is set.",
+    "reason": "The deployed AddRemoveManagers emits AddManagerUpdated and RemoveManagerAndReceiverUpdated whenever managers are set."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     51,
+     59
+    ],
+    "address_ok": true,
+    "resolved_file": "src/Dependencies/AddRemoveManagers.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "The functions AddRemoveManager._setAddManager() and AddRemoveManager._setRemoveManager() do not emit events when the manager is set",
+     "status": "changed",
+     "file": "src/Dependencies/AddRemoveManagers.sol",
+     "code_quote": "function _setAddManager(uint256 _troveId, address _manager) internal {\n        addManagerOf[_troveId] = _manager;\n        emit AddManagerUpdated(_troveId, _manager);\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       56,
+       59
+      ],
+      "address_ok": true,
+      "resolved_file": "src/Dependencies/AddRemoveManagers.sol",
+      "verified": true
+     }
+    },
+    {
+     "named_in_audit": "do not emit events when the manager is set",
+     "status": "changed",
+     "file": "src/Dependencies/AddRemoveManagers.sol",
+     "code_quote": "function _setRemoveManagerAndReceiver(uint256 _troveId, address _manager, address _receiver) internal {\n        _requireNonZeroManagerUnlessWiping(_manager, _receiver);\n        removeManagerReceiverOf[_troveId].manager = _manager;\n        removeManagerReceiverOf[_troveId].receiver = _receiver;\n        emit RemoveManagerAndReceiverUpdated(_troveId, _manager, _receiver);\n    }",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       70,
+       75
+      ],
+      "address_ok": true,
+      "resolved_file": "src/Dependencies/AddRemoveManagers.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-038",
+   "title": "Unimplemented Function Can Be Called",
+   "severity": "Informational",
+   "audit_status": "Open (no status given)",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/Zappers/GasCompZapper.sol",
+   "code_quote": "",
+   "audit_quote": "They define the functions receiveFlashLoanOnOpenLeveragedTrove, receiveFlashLoanOnLeverUpTrove and receiveFlashLoanOnLeverDownTrove with empty bodies, performing no operations.",
+   "reason": "The zapper contracts are not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-014",
+   "title": "Bypassing Collateral Adjustment Check",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/BorrowerOperations.sol",
+   "code_quote": "        if (_isTroveInBatch) {\n            _requireICRisAboveMCRPlusBCR(_vars.newICR);\n        } else {\n            _requireICRisAboveMCR(_vars.newICR);\n        }",
+   "audit_quote": "The check BorrowerOperations._requireValidAdjustmentInCurrentMode prevents reducing collateral in undercollateralized troves (ICR < MCR). It can be bypassed through self-redemptions, by first adjusting the interest rate of the trove to be the lowest in the branch, then redeeming from it.",
+   "reason": "The same ICR check remains in the deployed code and nothing prevents the self-redemption path; Liquity acknowledged and accepted it.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1428,
+     1432
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-027",
+   "title": "Gas Optimizations",
+   "severity": "Informational",
+   "audit_status": "Code Partially Corrected",
+   "verdict": "CHANGED",
+   "address": "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a",
+   "file": "src/TroveManager.sol",
+   "code_quote": "    ITroveNFT public troveNFT;\n    IBorrowerOperations public borrowerOperations;\n    IStabilityPool public stabilityPool;",
+   "audit_quote": "The TroveManager contract could define state variables only set once in the constructor as immutable: collateralRegistry, sortedTroves, boldToken, collSurplusPool, gasPoolAddress, stabilityPool, borrowerOperations, troveNFT.",
+   "reason": "A few gas items were implemented, but the deployed TroveManager still stores constructor-only state variables as non-immutable storage.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     20,
+     22
+    ],
+    "address_ok": true,
+    "resolved_file": "src/TroveManager.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-016",
+   "title": "Insufficient Gas Compensation Could Mint Bad Debt",
+   "severity": "Informational",
+   "audit_status": "Risk Accepted",
+   "verdict": "STILL LIVE",
+   "address": "0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a",
+   "file": "src/TroveManager.sol",
+   "code_quote": "    // Return the amount of Coll to be drawn from a trove's collateral and sent as gas compensation.\n    function _getCollGasCompensation(uint256 _coll) internal pure returns (uint256) {\n        // _entireDebt should never be zero, but we add the condition defensively to avoid an unexpected revert\n        return LiquityMath._min(_coll / COLL_GAS_COMPENSATION_DIVISOR, COLL_GAS_COMPENSATION_CAP);\n    }",
+   "audit_quote": "The system relies on the gas compensation to be sufficient to cover the gas costs of the liquidation. If the gas cost of a liquidation is higher than the gas compensation, the system can end up with bad debt.",
+   "reason": "The gas compensation remains a capped fraction of collateral in the deployed code; the risk was explicitly accepted by Liquity.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     334,
+     338
+    ],
+    "address_ok": true,
+    "resolved_file": "src/TroveManager.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-031",
+   "title": "Price Deviation in Composite Price Feed",
+   "severity": "Informational",
+   "audit_status": "Risk Accepted",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/PriceFeeds/RETHPriceFeed.sol",
+   "code_quote": "",
+   "audit_quote": "The Chainlink RETH/ETH price feed has a deviation threshold of 2%, and the ETH/USD price feed has a deviation threshold of 0.5%. So, the combined price can deviate up to approximately 2.5% from the actual price before it gets updated.",
+   "reason": "RETHPriceFeed and CompositePriceFeed are not among the deployed sources provided (only WETHPriceFeed is).",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-018",
+   "title": "Small Redemptions Do Not Increase Base Rate",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/CollateralRegistry.sol",
+   "code_quote": "",
+   "audit_quote": "As the redeemedBoldFraction is rounded down, splitting a redemption into multiple smaller ones can reduce the fee paid.",
+   "reason": "CollateralRegistry is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-033",
+   "title": "Upfront Fee Is Zero for Small Borrows",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/BorrowerOperations.sol",
+   "code_quote": "    function _calcUpfrontFee(uint256 _debt, uint256 _avgInterestRate) internal pure returns (uint256) {\n        return _calcInterest(_debt * _avgInterestRate, UPFRONT_INTEREST_PERIOD);\n    }",
+   "audit_quote": "Hence, the upfront fee is rounded to zero when debt * averageinterestrate/52e18 < 0",
+   "reason": "The deployed fee formula still rounds down to zero for tiny debts; Liquity acknowledged it as negligible.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1194,
+     1196
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-019",
+   "title": "Upfrontfee Can Bring Troves Below MCR",
+   "severity": "Informational",
+   "audit_status": "Code Partially Corrected",
+   "verdict": "CHANGED",
+   "address": "0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65",
+   "file": "src/BorrowerOperations.sol",
+   "code_quote": "    function _requireICRisAboveMCRPlusBCR(uint256 _newICR) internal view {\n        if (_newICR < MCR + BCR) {\n            revert ICRBelowMCRPlusBCR();\n        }\n    }",
+   "audit_quote": "However, the setBatchManagerAnnualInterestRate function, which is used to adjust the interest rate of a batch, does not contain such a check (as troves in a batch can have different ICRs). As a result, it is possible for an upfrontfee of a batch interest adjustment to bring a trove below the MCR.",
+   "reason": "The deployed code adds the BCR buffer for trove adjustments and batch joins, but the batch interest-rate adjustment path still has no per-trove ICR check, so the root weakness remains in attenuated form.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     1450,
+     1454
+    ],
+    "address_ok": true,
+    "resolved_file": "src/BorrowerOperations.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "chainsecurity-bold",
+   "finding_id": "CS-BOLD-020",
+   "title": "rETH Address Might Change",
+   "severity": "Informational",
+   "audit_status": "Acknowledged",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x0000000000000000000000000000000000000000",
+   "file": "contracts/src/AddressesRegistry.sol",
+   "code_quote": "",
+   "audit_quote": "However, the collateral token address is set once in the AddressesRegistry and cannot be updated.",
+   "reason": "AddressesRegistry is not among the deployed sources provided.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": false,
+    "verified": false
+   }
+  }
+ ]
+}

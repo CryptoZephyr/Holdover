@@ -82,6 +82,23 @@ All runs are saved in `data/runs`. Pass 1 used low reasoning effort, except Unis
 | Permit2 6.2 Permit2Lib CALL | NOT IN DEPLOYED CODE | ✓ | ✓ | ✓ |
 | Score | | 6/7 | 6/7 | 7/7 |
 
+**Held-out cross-file set** (Liquity V2 WETH branch: BorrowerOperations `0x372abd1810eaf23cb9d941bbe7596dfb2c46bc65`, WETHPriceFeed `0xcc5f8102eb670c89a4a3c567c13851260303c24f`, TroveManager `0x7bcb64b2c9206a5b699ed43363f6f98d4776cf5a`, with ChainSecurity's Liquity Bold audit). I picked this case because three of its findings have the fix and the code that matters in different places. The labels were committed in `ea1fbd1` before any run, with the method still frozen at `4e0f72e`.
+
+| Finding | Expected | Pass 1 | Pass 1 + holdover pass | Retrieval baseline |
+|---|---|---|---|---|
+| CS-BOLD-019 upfront fee can bring troves below MCR (cross-file) | CHANGED | ✓ | ✓ | ✓ |
+| CS-BOLD-010 shutdown can be triggered twice (cross-file) | FIXED | ✓ | ✓ | ✓ |
+| CS-BOLD-030 out-of-gas may lead to shutdown (cross-file) | FIXED | ✓ | ✓ | ✓ |
+| CS-BOLD-008 opening troves can be blocked | FIXED | ✓ | ✓ | NOT IN DEPLOYED CODE ✗ |
+| Score | | 4/4 | 4/4 | 3/4 |
+
+- CS-BOLD-019 is the K3 shape. The audit marks it partially corrected: the BCR buffer was added where troves join or adjust a batch, but `setBatchManagerAnnualInterestRate`, the function the auditor named, still has only a TCR check.
+- Liquity pass 1 read 304,774 tokens in 281 s and judged 42 findings. 19 quotes verified. The other 23 are NOT IN DEPLOYED CODE findings (zappers and other branches), which cite no deployed address, so there's nothing to check.
+- The holdover pass overturned 2 Liquity verdicts and the gate kept both. Neither is in the labelled set.
+- The baseline's one miss: it judged trove-id hashing absent from the retrieved chunks and called the finding NOT IN DEPLOYED CODE.
+- The first baseline attempt was cut by a connection reset and re-run.
+- On this case, the audit's own status labels would also have given the right answer for every item, so the score shows agreement with the audit, not a catch the audit missed.
+
 What this shows, plainly:
 - On the held-out set, the retrieval baseline did as well as or better than full context (7/7 against 6/7). These findings each sit in one place in the code, so the top-8 chunks hold the answer. Full context earned its keep only on the K3 case, where the fix (a guard in one file) and the surviving weakness (a check in another file) are far apart. With this little data, Holdover doesn't beat retrieval on accuracy in general.
 - What full context adds is coverage. One request lists and judges every finding in every audit (448 findings across four protocols), including findings nobody thought to ask about. The baseline only answers the questions you give it, one finding at a time.
