@@ -1,0 +1,126 @@
+import Replay from "./Replay";
+import { loadCases, loadRun, loadScores, type Finding } from "@/lib/data";
+
+const CLS: Record<string, string> = { "STILL LIVE": "v-live", CHANGED: "v-changed", FIXED: "v-fixed" };
+const ORDER: Record<string, number> = { "STILL LIVE": 0, CHANGED: 1, FIXED: 2 };
+const short = (a: string) => `${a.slice(0, 6)}...${a.slice(-4)}`;
+
+function Stamp({ v }: { v: string }) {
+  return <span className={`stamp ${CLS[v] ?? "v-absent"}`}>{v}</span>;
+}
+
+function Evidence({ f }: { f: Finding }) {
+  const c = f.check;
+  const lines = c?.lines ? `lines ${c.lines[0]}-${c.lines[1]}` : "";
+  const file = c?.resolved_file ?? f.file;
+  return (
+    <div className="card">
+      <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
+        <Stamp v={f.verdict} />
+        <b>{f.title}</b>
+        <span className="muted">{f.audit} {f.finding_id} · {f.severity} · audit says: {f.audit_status}</span>
+      </div>
+      <p style={{ margin: "8px 0" }}>{f.reason}</p>
+      <div className="grid">
+        <div>
+          <div className="muted">Audit quote <span className={c?.audit_quote_ok ? "ok" : "bad"}>{c?.audit_quote_ok ? "✓ found verbatim" : "✗ not found verbatim"}</span></div>
+          <pre>{f.audit_quote}</pre>
+        </div>
+        <div>
+          <div className="muted">
+            Deployed code, <a href={`https://repo.sourcify.dev/1/${f.address}`}>{short(f.address)}</a> {file} {lines}{" "}
+            <span className={c?.code_quote_ok ? "ok" : "bad"}>{c?.code_quote_ok ? "✓ found verbatim" : "✗ not found verbatim"}</span>
+          </div>
+          <pre>{f.code_quote}</pre>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function Page() {
+  const cases = loadCases();
+  const scores = loadScores();
+  const runs = Object.keys(cases).map((id) => ({ id, c: cases[id], run: loadRun(id) }));
+  const k3 = loadRun("k3-sbold");
+  const spot = k3?.findings.find((f) => /CS-SBOLD-001/i.test(f.finding_id + f.title));
+  return (
+    <main>
+      <p className="muted mono">#BuiltWithSavant · SubQ Savant 1.4 · 4M-token context</p>
+      <h1>Holdover. Audited isn&apos;t fixed.</h1>
+      <p className="lede">
+        Holdover reads every audit of a protocol and the source code actually deployed onchain, in one SubQ Savant request.
+        For each audit finding it says FIXED, STILL LIVE or CHANGED, with the audit quote and the deployed lines as evidence.
+        Every quote is checked word for word by code before it is shown.
+      </p>
+
+      {spot && (
+        <>
+          <h2>The finding that was marked fixed</h2>
+          <p className="muted">
+            K3 Capital&apos;s sBOLD vault lost about $3.43M on Nov 18 2026. ChainSecurity had flagged the swap balance check as Critical and the report marks it
+            &quot;Code Corrected&quot;. The fix added reentrancy guards. Holdover shows the flagged check itself survived the fix in the deployed code.
+            This is not a claim that the audit predicted the hack.
+          </p>
+          <Evidence f={spot} />
+        </>
+      )}
+
+      {Object.keys(scores).length > 0 && (
+        <>
+          <h2>Full context vs retrieval</h2>
+          <p className="muted">The holdover pass was added after pass 1 marked the K3 finding FIXED, so treat the pass 1 + 2 score as tuned on this set. Same model, same findings, scored against hand-checked ground truth. The retrieval baseline sees the BM25 top-8 code chunks per finding.</p>
+          <table>
+            <thead><tr><th>Finding</th><th>Expected</th><th>Full context, pass 1</th><th>Full context, pass 1 + holdover pass</th><th>Retrieval baseline</th></tr></thead>
+            <tbody>
+              {scores.full?.rows.map((r, i) => (
+                <tr key={r.finding}>
+                  <td className="mono">{r.finding}</td><td><Stamp v={r.expected} /></td>
+                  <td>{scores.pass1?.rows[i]?.correct ? "✓" : "✗"} {scores.pass1?.rows[i]?.got}</td>
+                  <td>{r.correct ? "✓" : "✗"} {r.got}</td>
+                  <td>{scores.baseline?.rows[i]?.correct ? "✓" : "✗"} {scores.baseline?.rows[i]?.got}</td>
+                </tr>
+              ))}
+              <tr><td colSpan={2}><b>Score</b></td><td><b>{scores.pass1?.correct}/{scores.pass1?.total}</b></td><td><b>{scores.full?.correct}/{scores.full?.total}</b></td><td><b>{scores.baseline?.correct}/{scores.baseline?.total}</b></td></tr>
+            </tbody>
+          </table>
+        </>
+      )}
+
+      <div className="tabs">{runs.map(({ id, c }) => <a key={id} href={`#${id}`}>{c.name}</a>)}</div>
+
+      {runs.map(({ id, c, run }) => {
+        if (!run) return <section key={id} id={id}><h2>{c.name}</h2><p className="muted">No saved run yet.</p></section>;
+        const fs = [...run.findings].sort((a, b) => (ORDER[a.verdict] ?? 3) - (ORDER[b.verdict] ?? 3));
+        const count = (v: string) => run.findings.filter((f) => f.verdict === v).length;
+        const u = run.meta.usage ?? {};
+        return (
+          <section key={id} id={id}>
+            <h2>{c.name} <span className="muted">({c.role})</span></h2>
+            <p className="muted">
+              Contracts: {c.contracts.map((k: any) => <a key={k.address} className="mono" href={`https://repo.sourcify.dev/1/${k.address}`} style={{ marginRight: 8 }}>{k.address}</a>)}
+              <br />Documents: {c.documents.map((d: any) => <a key={d.id} href={d.url} style={{ marginRight: 8 }}>{d.title}</a>)}
+            </p>
+            <Replay latency={run.meta.latency_s} tokensIn={u.prompt_tokens ?? 0} tokensOut={u.completion_tokens ?? 0} timeline={run.meta.timeline} />
+            <p>
+              {run.findings.length} findings: <Stamp v="STILL LIVE" /> {count("STILL LIVE")} · <Stamp v="CHANGED" /> {count("CHANGED")} · <Stamp v="FIXED" /> {count("FIXED")} ·{" "}
+              <Stamp v="NOT IN DEPLOYED CODE" /> {count("NOT IN DEPLOYED CODE")}. Quotes verified: {run.meta.verified}/{run.findings.length}.
+            </p>
+            {fs.filter((f) => f.verdict !== "FIXED").map((f, i) => <Evidence key={i} f={f} />)}
+            <details className="card"><summary>Show the {count("FIXED")} FIXED findings</summary>
+              {fs.filter((f) => f.verdict === "FIXED").map((f, i) => <Evidence key={i} f={f} />)}
+            </details>
+          </section>
+        );
+      })}
+
+      <h2>Limits</h2>
+      <ul className="muted">
+        <li>Verdicts are model output with every quote checked by code. A verified quote proves the text exists, not that the verdict is right. Read the evidence.</li>
+        <li>Savant reasons for several minutes per run, so this page shows saved runs. Run the pipeline yourself to check any protocol on Sourcify.</li>
+        <li>Ground truth covers a small hand-checked set of findings, listed in pipeline/ground_truth.json.</li>
+      </ul>
+      <p className="muted">MIT licensed. Source code and run logs are in the repository.</p>
+    </main>
+  );
+}

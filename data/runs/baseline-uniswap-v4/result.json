@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "cases": [
+   "uniswap-v4"
+  ],
+  "method": "BM25 top-8 x 40-line chunks"
+ },
+ "findings": [
+  {
+   "verdict": "STILL LIVE",
+   "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+   "file": "lib/v4-core/src/interfaces/IPoolManager.sol",
+   "code_quote": "function updateDynamicLPFee(PoolKey memory key, uint24 newDynamicLPFee) external;",
+   "reason": "The deployed interface still exposes updateDynamicLPFee, but no dynamic-LP-fee update event is declared or emitted in the retrieved deployed source; the only fee-update event shown is ProtocolFeeUpdated for protocol fees, so the missing-event finding remains.",
+   "finding_id": "Spearbit dynamic LP fee event",
+   "title": "Spearbit dynamic LP fee event",
+   "audit": "spearbit-core",
+   "audit_quote": "No event is emitted when the dynamic LP fee is updated in updateDynamicLPFee.",
+   "usage": {
+    "prompt_tokens": 3977,
+    "completion_tokens": 6783,
+    "total_tokens": 10760,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6652
+    }
+   },
+   "latency_s": 231.2,
+   "retrieved": [
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:1",
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:1",
+    "lib/v4-core/src/libraries/LPFeeLibrary.sol:1",
+    "lib/v4-core/src/libraries/LPFeeLibrary.sol:41",
+    "lib/v4-core/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol:1",
+    "lib/v4-core/src/interfaces/IPoolManager.sol:201",
+    "lib/v4-core/src/interfaces/IPoolManager.sol:201",
+    "lib/v4-core/src/PoolManager.sol:121"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     231,
+     231
+    ],
+    "address_ok": true,
+    "resolved_file": "lib/v4-core/src/interfaces/IPoolManager.sol",
+    "verified": false
+   }
+  },
+  {
+   "verdict": "STILL LIVE",
+   "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+   "file": "lib/v4-core/src/interfaces/IProtocolFees.sol",
+   "code_quote": "    /// @notice Emitted when the protocol fee controller address is updated in setProtocolFeeController.\n    event ProtocolFeeControllerUpdated(address indexed protocolFeeController);\n\n    /// @notice Emitted when the protocol fee is updated for a pool.\n    event ProtocolFeeUpdated(PoolId indexed id, uint24 protocolFee);",
+   "reason": "The deployed IProtocolFees interface declares only ProtocolFeeControllerUpdated and ProtocolFeeUpdated; there is no event for fee collection, and collectProtocolFees is declared without any accompanying collection event. The flagged missing-event weakness is unchanged.",
+   "finding_id": "Spearbit collectProtocolFees event",
+   "title": "Spearbit collectProtocolFees event",
+   "audit": "spearbit-core",
+   "audit_quote": "collectProtocolFees does not emit an event when protocol fees are collected.",
+   "usage": {
+    "prompt_tokens": 3184,
+    "completion_tokens": 695,
+    "total_tokens": 3879,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 518
+    }
+   },
+   "latency_s": 29.9,
+   "retrieved": [
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:1",
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:1",
+    "lib/v4-core/src/PoolManager.sol:201",
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:41",
+    "lib/v4-core/src/interfaces/IProtocolFees.sol:41",
+    "lib/permit2/src/interfaces/IAllowanceTransfer.sol:1",
+    "lib/v4-core/src/libraries/Pool.sol:361",
+    "lib/v4-core/src/types/Slot0.sol:1"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": true,
+    "lines": [
+     19,
+     23
+    ],
+    "address_ok": true,
+    "resolved_file": "lib/v4-core/src/interfaces/IProtocolFees.sol",
+    "verified": false
+   }
+  }
+ ]
+}

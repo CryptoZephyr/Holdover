@@ -1,0 +1,18 @@
+[
+ {"case": "k3-sbold", "audit": "chainsecurity", "finding_id": "CS-SBOLD-001", "match": ["CS-SBOLD-001", "Reentrancies From Swap"],
+  "expected": "CHANGED", "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+  "evidence": "Audit marks it Code Corrected (reentrancy guards added, sBold.sol line 146 nonReentrant). The flagged balance-difference check in SwapLogic._execute is unchanged in deployed code: SwapLogic.sol lines 137-147 trust only dst.balanceOf before/after, never check the input left, never reset the approval.",
+  "query": "The balance check in SwapLogic._execute(), which checks the difference in BOLD balance before and after the call to swapAdapter, can be tricked by reentering to a function that increases the BOLD balance of the sBOLD contract."},
+ {"case": "k3-sbold", "audit": "chainsecurity", "finding_id": "CS-SBOLD-013", "match": ["CS-SBOLD-013", "totalAssets() Is Not Overridden", "totalAssets"],
+  "expected": "FIXED", "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+  "evidence": "Deployed sBold.sol line 270 overrides totalAssets().",
+  "query": "sBold derives from OpenZeppelin ERC4626. The totalAssets() function is not overridden in the sBOLD contract. As a result the default implementation is used, which returns the BOLD balance of the contract."},
+ {"case": "uniswap-v4", "audit": "spearbit-core", "finding_id": "Spearbit dynamic LP fee event", "match": ["dynamic fee", "dynamic LP fee", "updateDynamicLPFee"],
+  "expected": "STILL LIVE", "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+  "evidence": "Uniswap: decided against emitting an event when the dynamic fee is updated; Spearbit: Acknowledged. Deployed PoolManager.sol updateDynamicLPFee (line 338 of lib/v4-core/src/PoolManager.sol) calls setLPFee with no emit.",
+  "query": "No event is emitted when the dynamic LP fee is updated in updateDynamicLPFee."},
+ {"case": "uniswap-v4", "audit": "spearbit-core", "finding_id": "Spearbit collectProtocolFees event", "match": ["collectProtocolFees"],
+  "expected": "STILL LIVE", "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+  "evidence": "Uniswap: Acknowledged, not adding an event to collectProtocolFees. Deployed ProtocolFees.sol collectProtocolFees (line 44) transfers with no emit.",
+  "query": "collectProtocolFees does not emit an event when protocol fees are collected."}
+]

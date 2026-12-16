@@ -1,0 +1,30 @@
+{
+  "uniswap-v4": {
+    "name": "Uniswap v4",
+    "role": "clean control",
+    "contracts": [
+      {"chain": 1, "address": "0x000000000004444c5dc75cB358380D2e3dE08A90"},
+      {"chain": 1, "address": "0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e"}
+    ],
+    "documents": [
+      {"id": "spearbit-core", "title": "Spearbit, Uniswap v4-core (draft)", "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/DRAFT_Spearbit_audit_core.pdf"},
+      {"id": "oz-core", "title": "OpenZeppelin, Uniswap v4-core", "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/OpenZeppelin_audit_core.pdf"},
+      {"id": "tob-core", "title": "Trail of Bits, Uniswap v4-core", "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/TrailOfBits_audit_core.pdf"},
+      {"id": "certora-core", "title": "Certora, Uniswap v4-core (draft)", "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/DRAFT_Certora_audit_core.pdf"},
+      {"id": "abdk-core", "title": "ABDK, Uniswap v4-core (draft)", "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/DRAFT_ABDK_audit_core.pdf"},
+      {"id": "spearbit-periphery", "title": "Spearbit, Uniswap v4-periphery (draft)", "url": "https://raw.githubusercontent.com/Uniswap/v4-periphery/main/audits/DRAFT_Spearbit_audit_periphery.pdf"},
+      {"id": "whitepaper", "title": "Uniswap v4 whitepaper", "url": "https://app.uniswap.org/whitepaper-v4.pdf"}
+    ]
+  },
+  "k3-sbold": {
+    "name": "K3 Capital sBOLD",
+    "role": "exploited Nov 18 2026 (about $3.43M)",
+    "contracts": [
+      {"chain": 1, "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11"}
+    ],
+    "documents": [
+      {"id": "chainsecurity", "title": "ChainSecurity, K3 Capital sBOLD", "url": "https://reports.chainsecurity.com/K3Capital/ChainSecurity_K3Capital_SBOLD_Audit.pdf"},
+      {"id": "dedaub", "title": "Dedaub, K3 Capital sBOLD (May 19 2025)", "url": "https://dedaub.com/audits/k3-capital/sbold-may-19-2025/"}
+    ]
+  }
+}

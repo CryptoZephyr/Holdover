@@ -1,0 +1,31 @@
+:root {
+  --paper: #F3EFE6; --sheet: #FBF9F4; --ink: #1C1B19; --ink-soft: #5E5A52; --rule: #D9D2C3;
+  --live: #B3261E; --changed: #A15C07; --fixed: #2F6B3F; --absent: #5B6470; --link: #1F4E8C;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--link); }
+main { max-width: 1080px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 40px; line-height: 1.15; margin: 0 0 8px; }
+h2 { font-size: 24px; margin: 40px 0 12px; }
+.lede { color: var(--ink-soft); font-size: 18px; max-width: 720px; }
+.card { background: var(--sheet); border: 1px solid var(--rule); border-radius: 8px; padding: 16px; margin: 12px 0; }
+.stamp { display: inline-block; border: 1.5px solid currentColor; border-radius: 4px; padding: 1px 8px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.v-live { color: var(--live); } .v-changed { color: var(--changed); } .v-fixed { color: var(--fixed); } .v-absent { color: var(--absent); }
+.mono, code, pre { font-family: var(--mono); font-size: 13px; }
+pre { white-space: pre-wrap; word-break: break-word; margin: 6px 0 0; background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 8px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.muted { color: var(--ink-soft); font-size: 14px; }
+.ok { color: var(--fixed); } .bad { color: var(--live); }
+table { width: 100%; border-collapse: collapse; background: var(--sheet); font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; }
+.tabs a { padding: 6px 12px; border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; color: var(--ink); background: var(--sheet); }
+.tabs a.on { background: var(--ink); color: var(--sheet); }
+.bar { height: 6px; background: var(--rule); border-radius: 3px; overflow: hidden; }
+.bar > div { height: 100%; background: var(--ink); transition: width .2s linear; }
+.stats { display: flex; gap: 24px; flex-wrap: wrap; }
+.stats b { display: block; font-size: 22px; }
+details summary { cursor: pointer; }
+@media (max-width: 720px) { h1 { font-size: 30px; } .grid { grid-template-columns: 1fr; } }

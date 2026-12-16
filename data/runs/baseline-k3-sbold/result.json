@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "cases": [
+   "k3-sbold"
+  ],
+  "method": "BM25 top-8 x 40-line chunks"
+ },
+ "findings": [
+  {
+   "verdict": "STILL LIVE",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/libraries/logic/SwapLogic.sol",
+   "code_quote": "uint256 balance0 = dst.balanceOf(address(this));\n        // Approve `_inAmount` for `adapter`\n        IERC20(_src).approve(_adapter, _inAmount);\n        // Execute swap\n        (bool success, bytes memory data) = _adapter.call(_swapData);\n        // Revert on failed swap\n        if (!success) revert ISBold.ExecutionFailed(data);\n        // Get balance after the swap\n        uint256 balance1 = dst.balanceOf(address(this));\n        // Get the amount received\n        uint256 amountOut = balance1 - balance0;",
+   "reason": "The deployed _execute() still derives amountOut from the raw BOLD balance difference around an external adapter call. There is no reentrancy guard or independent accounting in _execute(); the nonReentrant on rebalanceSPs only blocks reentry into that function, not other paths that can increase the sBOLD contract's BOLD balance during the adapter call. Thus the flagged balance-delta manipulation remains.",
+   "finding_id": "CS-SBOLD-001",
+   "title": "CS-SBOLD-001",
+   "audit": "chainsecurity",
+   "audit_quote": "The balance check in SwapLogic._execute(), which checks the difference in BOLD balance before and after the call to swapAdapter, can be tricked by reentering to a function that increases the BOLD balance of the sBOLD contract.",
+   "usage": {
+    "prompt_tokens": 3878,
+    "completion_tokens": 899,
+    "total_tokens": 4777,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 614
+    }
+   },
+   "latency_s": 14.9,
+   "retrieved": [
+    "contracts/libraries/logic/SwapLogic.sol:121",
+    "contracts/libraries/logic/SwapLogic.sol:1",
+    "contracts/sBold.sol:361",
+    "contracts/sBold.sol:161",
+    "contracts/libraries/logic/SwapLogic.sol:81",
+    "@openzeppelin/contracts/interfaces/IERC4626.sol:161",
+    "contracts/libraries/logic/QuoteLogic.sol:41",
+    "@openzeppelin/contracts/utils/Address.sol:1"
+   ],
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     137,
+     147
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   }
+  },
+  {
+   "verdict": "CHANGED",
+   "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+   "file": "contracts/sBold.sol",
+   "code_quote": "    function _convertToShares(uint256 assets, Math.Rounding rounding) internal view override returns (uint256) {\n        return\n            assets.mulDiv(\n                10 ** decimals(),\n                _getSBoldRateWithRounding(rounding == Math.Rounding.Floor ? Math.Rounding.Ceil : Math.Rounding.Floor),\n                rounding\n            );\n    }\n\n    /// @notice Converts the $sBOLD shares to $BOLD assets based on $sBOLD exchange rate.\n    /// @return The calculated $sBOLD assets, based on the total value held.\n    function _convertToAssets(uint256 shares, Math.Rounding rounding) internal view override returns (uint256) {\n        return shares.mulDiv(_getSBoldRateWithRounding(rounding), 10 ** decimals(), rounding);\n    }",
+   "reason": "sBold overrides _convertToShares and _convertToAssets to derive the rate from _calcFragments(), which includes compounded SP BOLD and collateral value, so ERC4626 share pricing no longer depends on the default totalAssets(). However, totalAssets() itself is still not overridden, so the inaccurate-totalAssets weakness flagged by the audit survives.",
+   "finding_id": "CS-SBOLD-013",
+   "title": "CS-SBOLD-013",
+   "audit": "chainsecurity",
+   "audit_quote": "sBold derives from OpenZeppelin ERC4626. The totalAssets() function is not overridden in the sBOLD contract. As a result the default implementation is used, which returns the BOLD balance of the contract.",
+   "usage": {
+    "prompt_tokens": 4387,
+    "completion_tokens": 5127,
+    "total_tokens": 9514,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4808
+    }
+   },
+   "latency_s": 178.8,
+   "retrieved": [
+    "contracts/sBold.sol:1",
+    "@openzeppelin/contracts/token/ERC20/extensions/ERC4626.sol:1",
+    "contracts/base/BaseSBold.sol:1",
+    "@openzeppelin/contracts/token/ERC20/ERC20.sol:41",
+    "@openzeppelin/contracts/token/ERC20/ERC20.sol:1",
+    "contracts/sBold.sol:361",
+    "contracts/sBold.sol:401",
+    "@openzeppelin/contracts/token/ERC20/extensions/ERC4626.sol:81"
+   ],
+   "check": {
+    "audit_quote_ok": false,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  }
+ ]
+}
