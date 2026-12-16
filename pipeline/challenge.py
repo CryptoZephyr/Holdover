@@ -4,7 +4,7 @@ prefix, so the input is served from cache) and, for every finding pass 1 called
 FIXED, lists each weak mechanism the auditor NAMED (a check, a calculation, an
 approval) and quotes what the deployed code does there today."""
 import json, os, sys, time
-import prompt, savant, verify
+import gate, prompt, savant, verify
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
@@ -41,6 +41,7 @@ def main(run_name, case_ids, effort="low"):
         if not c or f["verdict"] != "FIXED":
             continue
         f["pass1"] = {k: f[k] for k in ("verdict", "file", "code_quote", "audit_quote", "reason")}
+        f["pass1_check"] = f["check"]
         f["mechanisms"] = c.get("mechanisms", [])
         if c["verdict"] != "FIXED":
             changed += 1
@@ -55,6 +56,7 @@ def main(run_name, case_ids, effort="low"):
     meta = {k: r[k] for k in ("usage", "latency_s", "first_content_s", "effort", "events", "timeline")}
     meta.update(rechecked=len(fixed), overturned=changed, run_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
     res["meta"]["pass2"] = meta
+    gate.apply(res)
     res["meta"]["verified"] = sum(f["check"]["verified"] for f in res["findings"])
     json.dump(res, open(os.path.join(run_dir, "result.json"), "w"), indent=1)
     print(json.dumps({k: v for k, v in meta.items() if k != "timeline"}, indent=1))

@@ -1,6 +1,6 @@
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-import documents, sourcify, verify, score
+import documents, gate, sourcify, verify, score
 
 SRC = "contract A {\n    function f() external {\n        uint256 x = 1;\n        emit Done(x);\n    }\n}\n"
 CORPUS = {"documents": [{"id": "aud", "text": "The balance  check in\n_execute() can be tricked."}],
@@ -55,6 +55,20 @@ class Score(unittest.TestCase):
         row = [r for r in s["rows"] if r["finding"] == "CS-SBOLD-013"][0]
         self.assertTrue(row["correct"])
 
+
+class Gate(unittest.TestCase):
+    def test_unverified_overturn_is_reverted(self):
+        f = {"verdict": "STILL LIVE", "file": "x", "code_quote": "made up", "audit_quote": "a", "reason": "r",
+             "check": {"verified": False}, "pass1_check": {"verified": True},
+             "pass1": {"verdict": "FIXED", "file": "A.sol", "code_quote": "ok", "audit_quote": "a", "reason": "p1"}}
+        res = {"meta": {"pass2": {"overturned": 1}}, "findings": [f]}
+        self.assertEqual(gate.apply(res), 1)
+        self.assertEqual(f["verdict"], "FIXED"); self.assertEqual(res["meta"]["pass2"]["overturned_confirmed"], 0)
+
+    def test_verified_overturn_stands(self):
+        f = {"verdict": "CHANGED", "check": {"verified": True}, "pass1": {"verdict": "FIXED"}}
+        self.assertEqual(gate.apply({"meta": {"pass2": {"overturned": 1}}, "findings": [f]}), 0)
+        self.assertEqual(f["verdict"], "CHANGED")
 
 if __name__ == "__main__":
     unittest.main()

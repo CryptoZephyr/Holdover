@@ -42,7 +42,30 @@ Built for the Subquadratic Contextmaxxing Competition. #BuiltWithSavant
 
 ## Results
 
-RESULTS_TABLE
+| | K3 Capital sBOLD | Uniswap v4 |
+|---|---|---|
+| Pass 1 input | 90,678 tokens | 267,198 tokens |
+| Pass 1 time | 358 s (low effort) | 1,125 s (high effort) |
+| Findings judged | 37 | 291 |
+| Quotes verified verbatim | 36 of 37 | 236 of 291 |
+| Final verdicts | 11 STILL LIVE, 4 CHANGED, 22 FIXED | 91 STILL LIVE, 27 CHANGED, 149 FIXED, 24 not deployed |
+| Holdover pass | 24 FIXED re-checked, 2 overturned | 155 FIXED re-checked, 6 overturned, 2 blocked by the verification gate |
+
+Ground truth (4 hand-checked findings):
+
+| Finding | Expected | Pass 1 | Pass 1 + holdover pass | Retrieval baseline |
+|---|---|---|---|---|
+| K3 CS-SBOLD-001 | CHANGED | FIXED ✗ | CHANGED ✓ | STILL LIVE ✗ |
+| K3 CS-SBOLD-013 | FIXED | FIXED ✓ | FIXED ✓ | CHANGED ✗ |
+| Uniswap dynamic LP fee event | STILL LIVE | ✓ | ✓ | ✓ |
+| Uniswap collectProtocolFees event | STILL LIVE | ✓ | ✓ | ✓ |
+| Score | | 3/4 | 4/4 | 2/4 |
+
+What these numbers show and don't show:
+- Pass 1 marked the K3 headline finding FIXED, because the reentrancy path the audit described is closed. The holdover pass was written after that miss, so its 4/4 is tuned on this set and isn't an independent result.
+- On Uniswap, the holdover pass overturned 8 of 155 FIXED verdicts. One I checked by hand is right: OpenZeppelin N-11 (state variable visibility) is marked resolved, but deployed `CurrencyReserves.sol` line 11 still declares `bytes32 constant RESERVES_OF_SLOT` with no visibility. Two cited code that isn't deployed. The verification gate now blocks any overturn whose own quotes don't verify, so those two keep their pass 1 verdict.
+- The baseline sees about 4K tokens per finding. It failed both K3 items: it couldn't see that the guard exists elsewhere, and it misread a fixed override as a partial fix.
+- 55 Uniswap quotes didn't verify, mostly audit quotes that the PDF layout broke across columns. Those findings are shown with a ✗ mark, not hidden.
 
 Raw model output for every run is in `data/runs/*/content*.txt`, and parsed, verified results are in `data/runs/*/result.json`.
 

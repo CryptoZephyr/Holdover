@@ -355,7 +355,9 @@
    ],
    "rechecked": 24,
    "overturned": 2,
-   "run_at": "2026-12-16T19:03:44Z"
+   "run_at": "2026-12-16T19:03:44Z",
+   "overturned_unconfirmed": 0,
+   "overturned_confirmed": 2
   }
  },
  "findings": [
@@ -472,7 +474,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     61,
+     66
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/BaseSBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -522,7 +535,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     69,
+     69
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -572,7 +596,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     377,
+     378
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -618,7 +653,18 @@
       "verified": false
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     56,
+     56
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/QuoteLogic.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -668,7 +714,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     120,
+     121
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -718,7 +775,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     23,
+     23
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -785,7 +853,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     59,
+     62
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -835,7 +914,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     50,
+     50
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -898,7 +988,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     56,
+     58
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -948,7 +1049,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     73,
+     74
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -998,7 +1110,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     373,
+     378
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1048,7 +1171,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     51,
+     52
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SpLogic.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1098,7 +1232,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     270,
+     274
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1148,7 +1293,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     53,
+     53
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/helpers/TransientStorage.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1198,7 +1354,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     164,
+     166
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1248,7 +1415,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     307,
+     307
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1315,7 +1493,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     106,
+     108
+    ],
+    "address_ok": true,
+    "resolved_file": "@openzeppelin/contracts/token/ERC20/extensions/ERC4626.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1382,7 +1571,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     387,
+     391
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1428,7 +1628,14 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1478,7 +1685,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     33,
+     34
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/logic/SwapLogic.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1545,7 +1763,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     307,
+     307
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1612,7 +1841,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     14,
+     14
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/libraries/helpers/Constants.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1703,7 +1943,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     191,
+     194
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
@@ -1770,7 +2021,18 @@
       "verified": true
      }
     }
-   ]
+   ],
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     172,
+     172
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/sBold.sol",
+    "verified": true
+   }
   },
   {
    "audit": "chainsecurity",
