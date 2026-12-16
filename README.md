@@ -13,6 +13,12 @@ Each verdict comes with an exact audit quote, the deployed file and lines, and t
 
 Built for the Subquadratic Contextmaxxing Competition. #BuiltWithSavant
 
+There are three ways to use it:
+
+- **Check your protocol** (`/try` on the web app): paste contract addresses and a chain id, upload audit PDFs or paste https links, and bring your own SubQ key. Progress streams live and the results table can be downloaded as JSON.
+- **Gallery** (the home page): saved runs for K3, Uniswap v4, Morpho Blue, Permit2 and Liquity V2, both repeat runs each, readable without a key.
+- **Command line**: `bin/holdover 0x... --audits report.pdf https://...`, the same code as the web backend.
+
 ## Why it needs long context
 
 "Audited by X" gets read as "safe", but audit reports, repos and deployed bytecode drift apart. To say a finding is fixed you have to show the weak code is gone from every deployed contract, and to say it's still live you have to find it wherever it moved. Retrieval only returns code that looks like the query, so it can't prove that something is absent. Holdover puts every audit and every deployed source file in one Savant request (up to 4M tokens) and asks for a verdict on every finding at once.
@@ -42,7 +48,7 @@ Built for the Subquadratic Contextmaxxing Competition. #BuiltWithSavant
 
 ## Frozen method
 
-The prompts, holdover pass and verification gate were frozen at commit `4e0f72e`. The held-out labels for Morpho Blue and Permit2 in `pipeline/ground_truth.json` (`"set": "heldout"`) were committed before any Savant run on those protocols. Check the commit order with `git log`.
+The prompts, holdover pass and verification gate were frozen at commit `4e0f72e`. The web version moved the holdover pass into a function (`challenge.holdover_pass`) and lets `savant.run` take the key as an argument, so the backend and CLI call the same code. The prompt text, verdict rules and gate logic didn't change. The held-out labels for Morpho Blue and Permit2 in `pipeline/ground_truth.json` (`"set": "heldout"`) were committed before any Savant run on those protocols. Check the commit order with `git log`.
 
 ## Results
 
@@ -131,26 +137,65 @@ Two streams were cut by a connection reset (K3 at high effort, Morpho pass 1). B
 
 ## Run it
 
-Requirements: Python 3.11+, `pdftotext` (poppler-utils), Node 20+.
+Requirements: Python 3.11+, `pdftotext` (poppler-utils), Node 20+. The backend and CLI use only the Python standard library.
+
+### Command line
 
 ```bash
 export SUBQ_API_KEY=...            # from console.subq.ai, never commit it
+bin/holdover 0x000000000022D473030F116dDEE9F6B43aC78BA3 \
+  --audits "https://raw.githubusercontent.com/Uniswap/permit2/main/audits/Chainsecurity%20Audit.pdf" \
+  --chain 1 --effort low --out permit2.json
+```
+
+It prints one line per finding (verdict, gate status, audit id, title, deployed file and line) and saves the full result as JSON. `--audits` takes local PDF, HTML or text files and https links.
+
+### Web app locally
+
+```bash
+PORT=8000 python3 pipeline/server.py                   # backend
+NEXT_PUBLIC_HOLDOVER_API=http://localhost:8000 npm run dev   # frontend, open /try
+npm test                                               # all Python tests
+```
+
+### Reproduce the saved runs and scores
+
+```bash
 cd pipeline
 python3 build_corpus.py k3-sbold uniswap-v4
 python3 run_case.py --effort=low k3-sbold k3-sbold     # pass 1, about 6 minutes
 python3 challenge.py k3-sbold k3-sbold                 # holdover pass
 python3 baseline.py k3-sbold                           # retrieval baseline
 python3 make_scores.py
-cd .. && npm install && npm run dev                    # the results page
-npm test                                               # pipeline unit tests
 ```
 
-To check another protocol, add it to `pipeline/cases.json` with its chain id, addresses and audit URLs.
+`run2.sh` reruns all five cases into `*-r2` folders for the repeat test.
+
+## Backend and your SubQ key
+
+The web form sends the key to the backend with the run, as part of the request body. The backend:
+
+- uses it only in the Authorization header of that run's two Savant requests, and drops it when the run ends;
+- never writes it to disk or logs: the request log holds only method, path and status, and every progress message, error and log line goes through `guards.scrub`, which removes the key and anything shaped like a bearer token;
+- maps SubQ's 401/403 to a plain "key rejected" message.
+
+Link fetches are guarded in `pipeline/guards.py`: https on port 443 only, every resolved address must be public (no private, loopback, link-local, metadata or reserved ranges), each redirect is checked again, 20 MB cap, 30 second timeout. Other limits: 6 contracts, 12 documents, 6M characters of prompt, 64 MB request body, 2 runs at a time. Contracts must be verified on Sourcify. Known gap: the address check runs before the connection, so a DNS answer that changes between the check and the connect isn't caught.
+
+The tests in `pipeline/tests/test_web.py` cover key scrubbing, the fetch guards, input errors and a full mocked run through the HTTP server (Sourcify and Savant mocked), including the gate blocking an unverified overturn and the key never appearing in responses or logs.
+
+## Deploy
+
+Deploys are manual. The backend goes on Render because a run streams for 5 to 15 minutes, longer than Vercel functions allow.
+
+1. Render: New, Blueprint, pick this repo. `render.yaml` builds the `Dockerfile` (Python plus poppler) as a free web service with `/health` as the health check. Set `ALLOWED_ORIGINS` to the Vercel URL. A free instance sleeps when idle and takes about a minute to wake, so open `/health` before a demo.
+2. Vercel: import the repo as a Next.js project and set `NEXT_PUBLIC_HOLDOVER_API` to the Render URL, for example `https://holdover-api.onrender.com`. Redeploy after changing it.
+3. Check: open `/try`, run a small case such as Permit2 with the ChainSecurity link above.
 
 ## Limits
 
 - Verdicts are model output. A verified quote proves the text exists, not that the verdict is right, so read the evidence.
-- Savant reasons for 5 to 20 minutes per run. The web page shows saved runs and replays their recorded progress instead of calling the API live.
+- Savant reasons for 5 to 20 minutes per run. The gallery replays recorded progress. Live checks on `/try` take that long too.
+- Holdover doesn't find audits for you. Finding every audit of a protocol automatically isn't solved, so you give it the reports.
 - The ground truth is small: 11 hand-checked findings across 4 protocols, 7 of them held out.
 - Only Sourcify-verified contracts are supported for now.
 

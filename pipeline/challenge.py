@@ -22,17 +22,18 @@ Findings to re-check:
 Output ONLY JSON: {{"findings":[{{"audit":"...","finding_id":"...","verdict":"FIXED|CHANGED|STILL LIVE","mechanisms":[{{"named_in_audit":"exact audit words","status":"unchanged|changed|removed","file":"...","code_quote":"..."}}],"address":"0x...","file":"file of the main surviving or fixing code","code_quote":"main proving lines","audit_quote":"exact audit sentence naming the weak mechanism","reason":"one or two sentences"}}]}}"""
 
 
-def main(run_name, case_ids, effort="low"):
-    corpora = [json.load(open(os.path.join(DATA, c, "corpus.json"))) for c in case_ids]
-    merged = {"documents": [d for c in corpora for d in c["documents"]],
-              "contracts": [k for c in corpora for k in c["contracts"]]}
-    run_dir = os.path.join(DATA, "runs", run_name)
-    res = json.load(open(os.path.join(run_dir, "result.json")))
+def holdover_pass(res, merged, effort="low", log_dir=None, key=None, progress=None):
+    """Run the holdover pass on a pass-1 result in place, then apply the gate."""
     fixed = [f for f in res["findings"] if f["verdict"] == "FIXED"]
+    if not fixed:
+        res["meta"]["pass2"] = {"rechecked": 0, "overturned": 0, "overturned_confirmed": 0, "overturned_unconfirmed": 0}
+        return res["meta"]["pass2"]
     items = "\n".join(f"- {f['audit']} {f['finding_id']} \"{f['title']}\" (audit status: {f.get('audit_status')})" for f in fixed)
     p = prompt.build(merged).rsplit(prompt.INSTRUCTIONS, 1)[0] + TASK.format(items=items)
-    r = savant.run(p, os.path.join(run_dir, "stream-pass2.jsonl"), effort)
-    open(os.path.join(run_dir, "content-pass2.txt"), "w").write(r["content"])
+    log = os.path.join(log_dir, "stream-pass2.jsonl") if log_dir else None
+    r = savant.run(p, log, effort, progress=progress, key=key)
+    if log_dir:
+        open(os.path.join(log_dir, "content-pass2.txt"), "w").write(r["content"])
     out = savant.parse_json(r["content"])["findings"]
     by_id = {(f["audit"], f["finding_id"]): f for f in out}
     changed = 0
@@ -58,6 +59,16 @@ def main(run_name, case_ids, effort="low"):
     res["meta"]["pass2"] = meta
     gate.apply(res)
     res["meta"]["verified"] = sum(f["check"]["verified"] for f in res["findings"])
+    return meta
+
+
+def main(run_name, case_ids, effort="low"):
+    corpora = [json.load(open(os.path.join(DATA, c, "corpus.json"))) for c in case_ids]
+    merged = {"documents": [d for c in corpora for d in c["documents"]],
+              "contracts": [k for c in corpora for k in c["contracts"]]}
+    run_dir = os.path.join(DATA, "runs", run_name)
+    res = json.load(open(os.path.join(run_dir, "result.json")))
+    meta = holdover_pass(res, merged, effort, log_dir=run_dir)
     json.dump(res, open(os.path.join(run_dir, "result.json"), "w"), indent=1)
     print(json.dumps({k: v for k, v in meta.items() if k != "timeline"}, indent=1))
 

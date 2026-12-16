@@ -29,3 +29,11 @@ th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--rule); v
 .stats b { display: block; font-size: 22px; }
 details summary { cursor: pointer; }
 @media (max-width: 720px) { h1 { font-size: 30px; } .grid { grid-template-columns: 1fr; } }
+.form { display: grid; gap: 14px; }
+.form label { display: grid; gap: 4px; font-weight: 600; }
+.form input, .form textarea, .form select { font: inherit; font-weight: 400; padding: 8px; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--ink); }
+.form textarea.mono, .form input.mono { font-family: var(--mono); font-size: 13px; }
+.btn { font: inherit; padding: 8px 16px; border-radius: 6px; border: 1px solid var(--ink); background: var(--ink); color: var(--sheet); cursor: pointer; margin-right: 8px; }
+.btn:disabled { opacity: .6; cursor: wait; }
+.btn.ghost { background: var(--sheet); color: var(--ink); border-color: var(--rule); padding: 4px 10px; }
+.nav { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }

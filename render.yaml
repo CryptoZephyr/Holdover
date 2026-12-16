@@ -1,0 +1,14 @@
+# Render Blueprint for the Holdover backend. Deploying it is a manual step (see README).
+services:
+  - type: web
+    name: holdover-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: false
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://YOUR-VERCEL-APP.vercel.app
+      - key: HOLDOVER_MAX_RUNS
+        value: "2"

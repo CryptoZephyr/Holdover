@@ -13,7 +13,7 @@ def fetch_bytes(url):
 def pdf_text(data):
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(data); f.flush()
-        out = subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, check=True)
+        out = subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, check=True, timeout=90)
     return out.stdout.decode("utf-8", "replace")
 
 
