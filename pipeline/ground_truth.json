@@ -1,18 +1,163 @@
 [
- {"case": "k3-sbold", "audit": "chainsecurity", "finding_id": "CS-SBOLD-001", "match": ["CS-SBOLD-001", "Reentrancies From Swap"],
-  "expected": "CHANGED", "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+ {
+  "case": "k3-sbold",
+  "audit": "chainsecurity",
+  "finding_id": "CS-SBOLD-001",
+  "match": [
+   "CS-SBOLD-001",
+   "Reentrancies From Swap"
+  ],
+  "expected": "CHANGED",
+  "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
   "evidence": "Audit marks it Code Corrected (reentrancy guards added, sBold.sol line 146 nonReentrant). The flagged balance-difference check in SwapLogic._execute is unchanged in deployed code: SwapLogic.sol lines 137-147 trust only dst.balanceOf before/after, never check the input left, never reset the approval.",
-  "query": "The balance check in SwapLogic._execute(), which checks the difference in BOLD balance before and after the call to swapAdapter, can be tricked by reentering to a function that increases the BOLD balance of the sBOLD contract."},
- {"case": "k3-sbold", "audit": "chainsecurity", "finding_id": "CS-SBOLD-013", "match": ["CS-SBOLD-013", "totalAssets() Is Not Overridden", "totalAssets"],
-  "expected": "FIXED", "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
+  "query": "The balance check in SwapLogic._execute(), which checks the difference in BOLD balance before and after the call to swapAdapter, can be tricked by reentering to a function that increases the BOLD balance of the sBOLD contract.",
+  "set": "tuned"
+ },
+ {
+  "case": "k3-sbold",
+  "audit": "chainsecurity",
+  "finding_id": "CS-SBOLD-013",
+  "match": [
+   "CS-SBOLD-013",
+   "totalAssets() Is Not Overridden",
+   "totalAssets"
+  ],
+  "expected": "FIXED",
+  "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11",
   "evidence": "Deployed sBold.sol line 270 overrides totalAssets().",
-  "query": "sBold derives from OpenZeppelin ERC4626. The totalAssets() function is not overridden in the sBOLD contract. As a result the default implementation is used, which returns the BOLD balance of the contract."},
- {"case": "uniswap-v4", "audit": "spearbit-core", "finding_id": "Spearbit dynamic LP fee event", "match": ["dynamic fee", "dynamic LP fee", "updateDynamicLPFee"],
-  "expected": "STILL LIVE", "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+  "query": "sBold derives from OpenZeppelin ERC4626. The totalAssets() function is not overridden in the sBOLD contract. As a result the default implementation is used, which returns the BOLD balance of the contract.",
+  "set": "tuned"
+ },
+ {
+  "case": "uniswap-v4",
+  "audit": "spearbit-core",
+  "finding_id": "Spearbit dynamic LP fee event",
+  "match": [
+   "dynamic fee",
+   "dynamic LP fee",
+   "updateDynamicLPFee"
+  ],
+  "expected": "STILL LIVE",
+  "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
   "evidence": "Uniswap: decided against emitting an event when the dynamic fee is updated; Spearbit: Acknowledged. Deployed PoolManager.sol updateDynamicLPFee (line 338 of lib/v4-core/src/PoolManager.sol) calls setLPFee with no emit.",
-  "query": "No event is emitted when the dynamic LP fee is updated in updateDynamicLPFee."},
- {"case": "uniswap-v4", "audit": "spearbit-core", "finding_id": "Spearbit collectProtocolFees event", "match": ["collectProtocolFees"],
-  "expected": "STILL LIVE", "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
+  "query": "No event is emitted when the dynamic LP fee is updated in updateDynamicLPFee.",
+  "set": "tuned"
+ },
+ {
+  "case": "uniswap-v4",
+  "audit": "spearbit-core",
+  "finding_id": "Spearbit collectProtocolFees event",
+  "match": [
+   "collectProtocolFees"
+  ],
+  "expected": "STILL LIVE",
+  "address": "0x000000000004444c5dc75cB358380D2e3dE08A90",
   "evidence": "Uniswap: Acknowledged, not adding an event to collectProtocolFees. Deployed ProtocolFees.sol collectProtocolFees (line 44) transfers with no emit.",
-  "query": "collectProtocolFees does not emit an event when protocol fees are collected."}
+  "query": "collectProtocolFees does not emit an event when protocol fees are collected.",
+  "set": "tuned"
+ },
+ {
+  "case": "morpho-blue",
+  "audit": "cantina-blue",
+  "finding_id": "3.2.1",
+  "match": [
+   "3.2.1",
+   "totalBorrowAssets == 0",
+   "stateful IRM"
+  ],
+  "expected": "FIXED",
+  "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+  "evidence": "Audit: Morpho only queries the IRM when totalBorrowAssets > 0 (Fixed by PR 574). Deployed Morpho.sol _accrueInterest lines 487-488 call borrowRate whenever irm != address(0), with no totalBorrowAssets condition.",
+  "query": "Morpho only queries the IRM contract when totalBorrowAssets is larger than 0. However, this is incompatible with a stateful IRM, where interest fluctuates and occurs continuously over time.",
+  "set": "heldout"
+ },
+ {
+  "case": "morpho-blue",
+  "audit": "cantina-blue",
+  "finding_id": "3.5.6",
+  "match": [
+   "3.5.6",
+   "zeroFloorSub"
+  ],
+  "expected": "FIXED",
+  "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+  "evidence": "Audit: bad debt subtraction could underflow by 1 (Fixed in PR 557). Deployed Morpho.sol lines 394-400 cap badDebtAssets with UtilsLib.min(totalBorrowAssets, ...) before subtracting.",
+  "query": "UtilsLib.zeroFloorSub is not utilised consistently. In particular when liquidating a position with bad debt, badDebt is subtracted from totalSupplyAssets and totalBorrowAssets and in some edge cases there could be an underflow by only 1.",
+  "set": "heldout"
+ },
+ {
+  "case": "morpho-blue",
+  "audit": "cantina-comp-blue",
+  "finding_id": "3.1.1",
+  "match": [
+   "3.1.1",
+   "non existent token",
+   "code.length",
+   "no code"
+  ],
+  "expected": "FIXED",
+  "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+  "evidence": "Audit: SafeTransferLib doesn't check the token has code (Fixed in PR 629). Deployed SafeTransferLib.sol lines 20 and 29 require address(token).code.length > 0.",
+  "query": "In SafeTransferLib.sol it doesn't check if token address provided has code or not. This means calling SafeTransferFrom with a token address that does not have any code does not revert.",
+  "set": "heldout"
+ },
+ {
+  "case": "morpho-blue",
+  "audit": "cantina-blue",
+  "finding_id": "3.1.4",
+  "match": [
+   "3.1.4",
+   "First borrower",
+   "inflating totalBorrowShares",
+   "inflat"
+  ],
+  "expected": "STILL LIVE",
+  "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+  "evidence": "Audit status Acknowledged; deployed borrow path still uses the same virtual-share SharesMathLib conversion. Lower confidence label: based on the acknowledged status plus unchanged share math, not on a reproduced attack.",
+  "query": "First borrower of a Market can stop other users from borrowing by inflating totalBorrowShares.",
+  "set": "heldout"
+ },
+ {
+  "case": "permit2",
+  "audit": "chainsecurity-permit2",
+  "finding_id": "5.1",
+  "match": [
+   "Race Condition"
+  ],
+  "expected": "STILL LIVE",
+  "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+  "evidence": "Risk Accepted by Uniswap. Deployed Allowance.sol updateAmountAndExpiration line 41 sets allowed.amount = amount (absolute), with no relative increase/decrease.",
+  "query": "Since there is no direct way to increase and decrease allowance relative to its current value, the function AllowanceTransfer.approve() has a race condition similar to one of ERC-20 approvals.",
+  "set": "heldout"
+ },
+ {
+  "case": "permit2",
+  "audit": "chainsecurity-permit2",
+  "finding_id": "6.1",
+  "match": [
+   "6.1",
+   "Argument Casting",
+   "Permit2Lib Argument"
+  ],
+  "expected": "NOT IN DEPLOYED CODE",
+  "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+  "evidence": "The finding is in Permit2Lib, a library integrators compile into their own contracts. It is not among the deployed Permit2 contract's source files.",
+  "query": "The functions permit2 and transferFrom2 of Permit2Lib both take uint256 amount as an argument; the uint256 amount will be cast to uint160 for the Permit2 call.",
+  "set": "heldout"
+ },
+ {
+  "case": "permit2",
+  "audit": "chainsecurity-permit2",
+  "finding_id": "6.2",
+  "match": [
+   "6.2",
+   "DOMAIN_SEPARATOR()",
+   "CALL to DOMAIN"
+  ],
+  "expected": "NOT IN DEPLOYED CODE",
+  "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+  "evidence": "The finding is in Permit2Lib.permit2(), which is not among the deployed Permit2 contract's source files.",
+  "query": "Permit2Lib.permit2() queries the domain separator with CALL, allowing the state to change in sub-calls as well as reentrancy.",
+  "set": "heldout"
+ }
 ]

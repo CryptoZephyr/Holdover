@@ -40,6 +40,10 @@ Built for the Subquadratic Contextmaxxing Competition. #BuiltWithSavant
 - Audits: Spearbit, OpenZeppelin, Trail of Bits, Certora and ABDK on core, Spearbit on periphery, plus the whitepaper.
 - Ground truth: two Spearbit findings that Uniswap acknowledged and kept (no event on `updateDynamicLPFee`, no event on `collectProtocolFees`) must come back STILL LIVE.
 
+## Frozen method
+
+The prompts, holdover pass and verification gate were frozen at commit `4e0f72e`. The held-out labels for Morpho Blue and Permit2 in `pipeline/ground_truth.json` (`"set": "heldout"`) were committed before any Savant run on those protocols. Check the commit order with `git log`.
+
 ## Results
 
 | | K3 Capital sBOLD | Uniswap v4 |

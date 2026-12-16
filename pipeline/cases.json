@@ -3,28 +3,127 @@
     "name": "Uniswap v4",
     "role": "clean control",
     "contracts": [
-      {"chain": 1, "address": "0x000000000004444c5dc75cB358380D2e3dE08A90"},
-      {"chain": 1, "address": "0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e"}
+      {
+        "chain": 1,
+        "address": "0x000000000004444c5dc75cB358380D2e3dE08A90"
+      },
+      {
+        "chain": 1,
+        "address": "0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e"
+      }
     ],
     "documents": [
-      {"id": "spearbit-core", "title": "Spearbit, Uniswap v4-core (draft)", "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/DRAFT_Spearbit_audit_core.pdf"},
-      {"id": "oz-core", "title": "OpenZeppelin, Uniswap v4-core", "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/OpenZeppelin_audit_core.pdf"},
-      {"id": "tob-core", "title": "Trail of Bits, Uniswap v4-core", "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/TrailOfBits_audit_core.pdf"},
-      {"id": "certora-core", "title": "Certora, Uniswap v4-core (draft)", "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/DRAFT_Certora_audit_core.pdf"},
-      {"id": "abdk-core", "title": "ABDK, Uniswap v4-core (draft)", "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/DRAFT_ABDK_audit_core.pdf"},
-      {"id": "spearbit-periphery", "title": "Spearbit, Uniswap v4-periphery (draft)", "url": "https://raw.githubusercontent.com/Uniswap/v4-periphery/main/audits/DRAFT_Spearbit_audit_periphery.pdf"},
-      {"id": "whitepaper", "title": "Uniswap v4 whitepaper", "url": "https://app.uniswap.org/whitepaper-v4.pdf"}
+      {
+        "id": "spearbit-core",
+        "title": "Spearbit, Uniswap v4-core (draft)",
+        "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/DRAFT_Spearbit_audit_core.pdf"
+      },
+      {
+        "id": "oz-core",
+        "title": "OpenZeppelin, Uniswap v4-core",
+        "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/OpenZeppelin_audit_core.pdf"
+      },
+      {
+        "id": "tob-core",
+        "title": "Trail of Bits, Uniswap v4-core",
+        "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/TrailOfBits_audit_core.pdf"
+      },
+      {
+        "id": "certora-core",
+        "title": "Certora, Uniswap v4-core (draft)",
+        "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/DRAFT_Certora_audit_core.pdf"
+      },
+      {
+        "id": "abdk-core",
+        "title": "ABDK, Uniswap v4-core (draft)",
+        "url": "https://raw.githubusercontent.com/Uniswap/v4-core/main/docs/security/audits/DRAFT_ABDK_audit_core.pdf"
+      },
+      {
+        "id": "spearbit-periphery",
+        "title": "Spearbit, Uniswap v4-periphery (draft)",
+        "url": "https://raw.githubusercontent.com/Uniswap/v4-periphery/main/audits/DRAFT_Spearbit_audit_periphery.pdf"
+      },
+      {
+        "id": "whitepaper",
+        "title": "Uniswap v4 whitepaper",
+        "url": "https://app.uniswap.org/whitepaper-v4.pdf"
+      }
     ]
   },
   "k3-sbold": {
     "name": "K3 Capital sBOLD",
     "role": "exploited Nov 18 2026 (about $3.43M)",
     "contracts": [
-      {"chain": 1, "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11"}
+      {
+        "chain": 1,
+        "address": "0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11"
+      }
     ],
     "documents": [
-      {"id": "chainsecurity", "title": "ChainSecurity, K3 Capital sBOLD", "url": "https://reports.chainsecurity.com/K3Capital/ChainSecurity_K3Capital_SBOLD_Audit.pdf"},
-      {"id": "dedaub", "title": "Dedaub, K3 Capital sBOLD (May 19 2025)", "url": "https://dedaub.com/audits/k3-capital/sbold-may-19-2025/"}
+      {
+        "id": "chainsecurity",
+        "title": "ChainSecurity, K3 Capital sBOLD",
+        "url": "https://reports.chainsecurity.com/K3Capital/ChainSecurity_K3Capital_SBOLD_Audit.pdf"
+      },
+      {
+        "id": "dedaub",
+        "title": "Dedaub, K3 Capital sBOLD (May 19 2025)",
+        "url": "https://dedaub.com/audits/k3-capital/sbold-may-19-2025/"
+      }
+    ]
+  },
+  "morpho-blue": {
+    "name": "Morpho Blue",
+    "role": "held-out test",
+    "contracts": [
+      {
+        "chain": 1,
+        "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb"
+      }
+    ],
+    "documents": [
+      {
+        "id": "oz-blue",
+        "title": "OpenZeppelin, Morpho Blue and Speed Jump IRM (2023-10-13)",
+        "url": "https://raw.githubusercontent.com/morpho-org/morpho-blue/main/audits/2023-10-13-morpho-blue-and-speed-jump-irm-open-zeppelin.pdf"
+      },
+      {
+        "id": "cantina-blue",
+        "title": "Cantina managed review, Morpho Blue (2023-11-13)",
+        "url": "https://raw.githubusercontent.com/morpho-org/morpho-blue/main/audits/2023-11-13-morpho-blue-cantina-managed-review.pdf"
+      },
+      {
+        "id": "cantina-comp-blue",
+        "title": "Cantina competition, Morpho Blue (2024-01-05)",
+        "url": "https://raw.githubusercontent.com/morpho-org/morpho-blue/main/audits/2024-01-05-morpho-blue-cantina-competition.pdf"
+      },
+      {
+        "id": "whitepaper-blue",
+        "title": "Morpho Blue whitepaper",
+        "url": "https://raw.githubusercontent.com/morpho-org/morpho-blue/main/morpho-blue-whitepaper.pdf"
+      }
+    ]
+  },
+  "permit2": {
+    "name": "Uniswap Permit2",
+    "role": "held-out test",
+    "contracts": [
+      {
+        "chain": 1,
+        "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3"
+      }
+    ],
+    "documents": [
+      {
+        "id": "abdk-permit2",
+        "title": "ABDK, Permit2",
+        "url": "https://raw.githubusercontent.com/Uniswap/permit2/main/audits/ABDKAudit.pdf"
+      },
+      {
+        "id": "chainsecurity-permit2",
+        "title": "ChainSecurity, Permit2",
+        "url": "https://raw.githubusercontent.com/Uniswap/permit2/main/audits/Chainsecurity%20Audit.pdf"
+      }
     ]
   }
 }
