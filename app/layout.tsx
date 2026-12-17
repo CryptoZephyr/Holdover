@@ -1,37 +1,37 @@
 import "./globals.css";
 import type { ReactNode } from "react";
-import { JetBrains_Mono, Schibsted_Grotesk } from "next/font/google";
+import { Fragment_Mono, Instrument_Sans, Newsreader } from "next/font/google";
 
-const sans = Schibsted_Grotesk({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], display: "swap", variable: "--font-sans" });
-const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "600"], display: "swap", variable: "--font-mono" });
+const serif = Newsreader({ subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"], display: "swap", variable: "--font-serif" });
+const sans = Instrument_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700"], display: "swap", variable: "--font-sans" });
+const mono = Fragment_Mono({ subsets: ["latin"], weight: ["400"], display: "swap", variable: "--font-mono" });
 
 export const metadata = {
   title: "Holdover: audited isn't fixed",
   description: "Checks every audit finding against the code actually deployed onchain, in one SubQ Savant request, with every quote verified.",
 };
-export const viewport = { width: "device-width", initialScale: 1, themeColor: "#14212E" };
+export const viewport = { width: "device-width", initialScale: 1, themeColor: "#F7F2E8" };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
+    <html lang="en" className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <header className="band">
           <div className="wrap band-in">
-            <a href="/" className="wordmark" aria-label="Holdover home">HOLDOVER</a>
+            <a href="/" className="wordmark" aria-label="Holdover home">Holdover</a>
             <nav aria-label="Main">
               <a href="/#scores">Scores</a>
               <a href="/#protocols">Gallery</a>
               <a href="/try" className="nav-cta">Check a protocol</a>
             </nav>
           </div>
-          <div className="wrap caseline meta">Docket · 5 protocols · 15 labelled findings · SubQ Savant 1.4 · 4M-token context</div>
         </header>
         <main id="main">{children}</main>
         <footer className="foot">
           <div className="wrap foot-grid">
             <div>
-              <div className="wordmark sm">HOLDOVER</div>
+              <div className="wordmark sm">Holdover</div>
               <p>Every audit finding, checked against the code that is deployed today. Built for the Subquadratic Contextmaxxing Competition. #BuiltWithSavant</p>
             </div>
             <div>

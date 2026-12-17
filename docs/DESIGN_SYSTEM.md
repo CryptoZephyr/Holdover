@@ -1,6 +1,6 @@
 # Holdover design system
 
-Status: written 17 Dec 2026, after the first UI was rejected for being generic and hard to read. This replaces the old ledger sheet. The method follows Tommy's earlier systems (Fuse, Bulkhead, Tach and the Frontend Design System README). Their palettes, fonts and identities are not reused.
+Status: revised 17 Dec 2026. The first two UIs were rejected as generic, dense and hard to read on a phone. Tommy picked the case-file direction (mockup B) over a poster direction, and asked for better code cards. Sections 4 to 6 and 8 below describe that direction. The method follows Tommy's earlier systems (Fuse, Bulkhead, Tach and the Frontend Design System README). Their palettes, fonts and identities are not reused.
 
 ## Constraints any design must respect
 
@@ -25,58 +25,54 @@ If a screen doesn't help a reader count verdicts, check one verdict's evidence, 
 
 ## 3. Principles
 
-1. **The ruling comes first, then the exhibits.** Each finding row reads ruling (verdict), docket id, title. Expanding it shows Exhibit A (the audit quote) beside Exhibit B (the deployed lines).
+1. **The ruling comes first, then the exhibits.** Each finding row reads ruling (verdict), finding id, title. Expanding it shows what the audit said beside what the deployed code says.
 2. **Status is word plus icon plus colour.** STILL LIVE uses a filled warning triangle, CHANGED a half-filled circle, FIXED a check in a circle, and NOT IN DEPLOYED CODE a dashed circle. The shapes differ so the four read apart in greyscale.
 3. **Numbers are objects.** Counts and scores are set large in tabular mono with small labels, so columns line up and can be compared down a page.
 4. **Verified is a seal, not a footnote.** "Quotes verified" carries a seal icon and sits in the row header. An unverified finding says so in the row and in the exhibit.
 5. **Show both runs, rank neither.** Run 1 and Run 2 are equal tabs and equal columns.
 6. **Alignment over boxes.** Thin rules, a visible column grid and type weight separate information. Boxes are used only for the exhibits, because they are quotations.
 
-## 4. Identity: the evidence docket
+## 4. Identity: the case file
 
-Holdover rules on audit findings the way a court docket lists cases: a numbered entry, a ruling and exhibits. That gives it an identity of its own, away from dashboards and away from crypto neon.
+Holdover reads like an investigation write-up: a serif headline states what happened, the auditor's sentence is quoted like testimony, and the deployed code sits under it as the evidence. A ruling is an ink stamp. This keeps it away from dashboards and crypto neon, and lets the story lead with the evidence right under it.
 
-Signature elements, at least one on every screen:
+Signature elements:
 
-1. **Docket band:** the dark top band with the HOLDOVER wordmark set in tight uppercase display type and a mono case line, for example `DOCKET · 5 PROTOCOLS · 15 LABELLED FINDINGS`.
-2. **Ruling stamp:** a rectangular verdict badge with icon, uppercase word and a 2px rule in the verdict colour on its tint. Square corners, like a rubber stamp.
-3. **Exhibit pair:** Exhibit A (audit text) and Exhibit B (deployed code with real line numbers in a gutter), each headed by a mono label and the verification seal. Side by side on desktop, stacked on phones.
-4. **Tally strip:** the four verdict counts as large tabular numbers with stamp icons, at the top of every protocol and every live result.
+1. **Serif claim:** "Audited isn't *fixed.*" with the last word in red italic, and a headline per case ("The report said Code Corrected. The check it flagged never changed.") with the quoted words underlined in red tint.
+2. **Ink stamp:** the verdict as a slightly rotated stamp with icon and word, in the verdict colour.
+3. **Testimony and evidence:** the audit sentence in large italic serif with a red rule, then the code card.
+4. **Code card:** a light paper card, not a dark terminal panel. A caption bar names the file with its line range and links the contract address. Lines wrap instead of scrolling sideways, real line numbers sit in a gutter, comments are dimmed, and the verification seal sits under the card.
 
 ## 5. Colour: 60 / 30 / 10
 
 | Share | Token | Hex | Use |
 |---|---|---|---|
-| 60% | `--paper` | `#EEF0EC` | page background, a cool archive grey-green |
-| 60% | `--sheet` | `#FAFBF8` | rows, exhibits, inputs |
-| 30% | `--docket` | `#14212E` | top band, footer, table header rows, selected tab |
-| 30% | `--ink` | `#111A22` | text, 15.3:1 on paper |
-| 30% | `--ink-2` | `#46525C` | secondary text, 7.0:1 on paper, 7.7:1 on sheet |
-| 30% | `--rule` | `#D3D8D2` | 1px rules and grid lines, decorative only |
-| 10% | `--accent` | `#2B44D6` | primary button fill (white text 7.2:1), focus ring, active tab rule, score bars for Holdover |
-| 10% | `--accent-text` | `#2338B5` | links, 7.9:1 on paper |
+| 60% | `--bg` | `#F7F2E8` | warm paper background |
+| 60% | `--paper` | `#FFFCF5` | case document, rows, forms |
+| 60% | `--code` | `#FBF6EC` | code card |
+| 30% | `--ink` | `#1F1A14` | text and primary buttons, 15.5:1 on bg |
+| 30% | `--ink-2` | `#5F574C` | secondary text and line numbers, 6.4:1 on bg |
+| 30% | `--line` / `--line-2` | `#E3D9C8` / `#CFC3AE` | rules and borders, decorative |
+| 10% | `--red` | `#B3301B` | the accent: "fixed." in the claim, quote rules, active tab, focus ring, Holdover's score bar. 5.6:1 on bg |
 
-On the docket band, text is `#EEF0EC` (14.2:1) and secondary text `#A9B6C2` (7.9:1). The accent on docket uses `#9DB0FF` (7.8:1).
+Verdict tokens sit outside the split and appear only with their word and icon:
 
-Verdict tokens sit outside the 60/30/10 split. They are data, used only on stamps, tally icons and the 2px rule of an expanded row.
-
-| Verdict | Icon | Text and rule | Tint | Contrast on tint / sheet |
+| Verdict | Icon | Colour | Tint | Contrast on bg / paper |
 |---|---|---|---|---|
-| STILL LIVE | filled triangle | `#B11F1F` | `#FCEBEA` | 5.9 / 6.6 |
-| CHANGED | half circle | `#8A4A00` | `#FDF0DC` | 6.1 / 6.6 |
-| FIXED | check circle | `#1C6B3E` | `#E6F3EA` | 5.7 / 6.3 |
-| NOT IN DEPLOYED CODE | dashed circle | `#4A5560` | `#E9ECEF` | 6.4 / 7.3 |
-
-The accent is blue so it can never be mistaken for a verdict colour.
+| STILL LIVE | triangle | `#A3261A` | `#FBE7E3` | 6.6 / 7.2 |
+| CHANGED | half circle | `#8A4A00` | `#FBEEDB` | 6.2 / 6.7 |
+| FIXED | check circle | `#2D6A3E` | `#E5F1E7` | 5.8 / 6.3 |
+| NOT IN DEPLOYED CODE | dashed circle | `#55606B` | `#ECEDEE` | 5.8 / 6.3 |
 
 ## 6. Type
 
-Self-hosted with `next/font/google` (downloaded at build, served from our own domain, `display: swap`).
+Self-hosted with `next/font/google`, `display: swap`.
 
-- **Display and UI: Schibsted Grotesk** (400 to 800). An editorial grotesk with a high x-height. It reads well at 15px in dense rows and has real weight at 64px. It isn't one of the default product fonts (Inter, Geist), so the page doesn't look like a template.
-- **Data and code: JetBrains Mono** (400, 600). Clear 0/O and 1/l/I for addresses and hashes, tabular figures for counts and scores, and code ligatures turned off so quoted Solidity is exact.
+- **Newsreader** (serif, optical sizes) for headlines, case titles, finding titles, big numbers and quoted audit text. It reads like reporting.
+- **Instrument Sans** for body text and UI. Open and very legible at 15 to 17px.
+- **Fragment Mono** for code, addresses and ids. Ligatures off, so quoted Solidity is exact.
 
-Scale (phone / desktop): hero 44 / 80, h2 28 / 40, h3 20 / 24, body 16 / 16, row title 15 / 16, metadata 11 / 12 (mono, uppercase, 0.12em tracking), numbers in tallies 32 / 44 mono.
+Scale (phone / desktop): claim 56 / 96, h2 34 / 44, case headline 30 / 40, finding title 19, body 17, quote 21, code 12.5 / 13.5.
 
 ## 7. Spacing and layout
 
@@ -90,7 +86,7 @@ Scale (phone / desktop): hero 44 / 80, h2 28 / 40, h3 20 / 24, body 16 / 16, row
 - **No shadcn/ui or Tailwind.** shadcn's defaults would pull the look back to a stock template, and this app has about ten components. Radix gives the behaviour, and our CSS gives the identity.
 - **No syntax-highlighting library for quoted code.** Highlight colours would compete with the verdict colours. Code shows in mono with a line-number gutter taken from the verifier's real line numbers, and that's what readers check.
 
-Components: DocketBand, Footer, VerdictStamp, Tally, ScoreBoard (method by set by run, with bars), FindingList (verdict filter, search, accordion rows), Exhibit (audit and code variants), GateNote, StageList (live progress), EmptyState, ErrorState.
+Components: Header, Footer, VerdictStamp, Tally, ScoreBoard (method by set by run, with bars), FindingList (verdict filter, search, accordion rows), Exhibit (audit and code variants), GateNote, StageList (live progress), EmptyState, ErrorState.
 
 ## 9. Motion
 
@@ -98,7 +94,7 @@ Only to explain state: accordion open (150ms height and opacity), progress bar f
 
 ## 10. Accessibility
 
-AA contrast for every text pair above. Focus ring 2px `--accent` with 2px offset, `#9DB0FF` on the docket band. Every stamp has its word. Tally icons are `aria-hidden` next to their words. Live progress is announced through `aria-live="polite"`, errors through `role="alert"`. Touch targets are at least 44px tall.
+AA contrast for every text pair above. Focus ring 2px `--red` with 3px offset. Every stamp has its word. Tally icons are `aria-hidden` next to their words. Live progress is announced through `aria-live="polite"`, errors through `role="alert"`. Touch targets are at least 44px tall.
 
 ## 11. States
 
@@ -110,7 +106,7 @@ AA contrast for every text pair above. Focus ring 2px `--accent` with 2px offset
 ## 12. What we chose not to do
 
 - No dashboard cards grid, charts for decoration or dark crypto neon.
-- No terminal styling, even though there is a CLI. The CLI is documented in the README.
+- No terminal styling or dark code panels, even though there is a CLI. Code sits on paper like the rest of the evidence.
 - No pill buttons, glow, gradients or blurred shadows.
 - No count-up animations.
 - No pre-selected "best run". No em dashes in UI copy.

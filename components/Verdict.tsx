@@ -9,11 +9,11 @@ const META: Record<string, { cls: string; Icon: any; short: string }> = {
 
 export const verdictMeta = (v: string) => META[v] ?? META["NOT IN DEPLOYED CODE"];
 
-export function Stamp({ v, small }: { v: string; small?: boolean }) {
+export function Stamp({ v, small, big }: { v: string; small?: boolean; big?: boolean }) {
   const m = verdictMeta(v);
   return (
-    <span className={`stamp ${m.cls}${small ? " sm" : ""}`}>
-      <m.Icon aria-hidden size={small ? 13 : 15} strokeWidth={2.4} />
+    <span className={`stamp ${m.cls}${small ? " sm" : ""}${big ? " big" : ""}`}>
+      <m.Icon aria-hidden size={small ? 13 : big ? 18 : 15} strokeWidth={2.4} />
       {v}
     </span>
   );

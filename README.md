@@ -195,7 +195,7 @@ The tests in `pipeline/tests/test_web.py` cover key scrubbing, the fetch guards,
 
 ## Design
 
-The interface follows `docs/DESIGN_SYSTEM.md`: an evidence docket where each ruling is a stamp with its word, icon and colour, and each finding opens into the audit quote beside the deployed lines. The home page shows the scores and the gallery, `/gallery/<protocol>` shows every finding of both runs, and `/try` runs a live check.
+The interface follows `docs/DESIGN_SYSTEM.md`: a case file where each ruling is an ink stamp with its word, icon and colour, and each finding opens into the audit sentence beside a code card of the deployed lines. The home page shows the scores and the gallery, `/gallery/<protocol>` shows every finding of both runs, and `/try` runs a live check.
 
 ## Deploy
 
