@@ -202,12 +202,9 @@ The tests in `pipeline/tests/test_web.py` cover key scrubbing, the fetch guards,
 - Bytecode-level checks. Holdover compares against verified source, not decompiled bytecode.
 - Claims beyond the labels. No accuracy figure is quoted beyond the 15 labelled findings.
 
-## Decisions, bar and prizes
+## Credits
 
-- [docs/DECISIONS.md](docs/DECISIONS.md): every major choice, with options, criteria and references, plus what was reused and what is new.
-- [docs/BAR_AND_PRIZES.md](docs/BAR_AND_PRIZES.md): the nearest competing entries, where Holdover is stronger and weaker, the prize map and the submission checklist.
-
-Credits: SubQ Savant, Sourcify, poppler (`pdftotext`), Next.js, Radix UI, lucide-react, and Newsreader, Instrument Sans and Fragment Mono under their own licenses.
+SubQ Savant, Sourcify, poppler (`pdftotext`), Next.js, Radix UI, lucide-react, and Newsreader, Instrument Sans and Fragment Mono under their own licenses.
 
 ## Design
 
