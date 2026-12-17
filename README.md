@@ -202,6 +202,13 @@ The tests in `pipeline/tests/test_web.py` cover key scrubbing, the fetch guards,
 - Bytecode-level checks. Holdover compares against verified source, not decompiled bytecode.
 - Claims beyond the labels. No accuracy figure is quoted beyond the 15 labelled findings.
 
+## Decisions, bar and prizes
+
+- [docs/DECISIONS.md](docs/DECISIONS.md): every major choice, with options, criteria and references, plus what was reused and what is new.
+- [docs/BAR_AND_PRIZES.md](docs/BAR_AND_PRIZES.md): the nearest competing entries, where Holdover is stronger and weaker, the prize map and the submission checklist.
+
+Credits: SubQ Savant, Sourcify, poppler (`pdftotext`), Next.js, Radix UI, lucide-react, and Newsreader, Instrument Sans and Fragment Mono under their own licenses.
+
 ## Design
 
 The interface follows `docs/DESIGN_SYSTEM.md`: a case file where each ruling is an ink stamp with its word, icon and colour, and each finding opens into the audit sentence beside a code card of the deployed lines. The home page shows the scores and the gallery, `/gallery/<protocol>` shows every finding of both runs, and `/try` runs a live check.
