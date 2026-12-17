@@ -1,13 +1,13 @@
 # Holdover design system
 
-Status: revised 17 Dec 2026. The first two UIs were rejected as generic, dense and hard to read on a phone. Tommy picked the case-file direction (mockup B) over a poster direction, and asked for better code cards. Sections 4 to 6 and 8 below describe that direction. The method follows Tommy's earlier systems (Fuse, Bulkhead, Tach and the Frontend Design System README). Their palettes, fonts and identities are not reused.
+Status: revised 17 Dec 2026. The first two UIs were rejected as generic, dense and hard to read on a phone. The case-file direction was picked over a poster direction, with clearer code cards. Sections 4 to 6 and 8 below describe that direction.
 
 ## Constraints any design must respect
 
 - Every verdict is shown with its word and its icon, as well as its colour. Colour is never the only signal.
 - A verdict is never shown without its evidence one tap away: the audit quote, the deployed file and lines, the contract address, and whether a script found both quotes word for word.
 - Scores are shown for both repeat runs side by side. Neither run is styled as the main one.
-- Mobile first. Tommy reviews on a phone, and judges often open links on one. Everything works at 360px wide without sideways scrolling of the page.
+- Mobile first. Reviews happen on a phone, and judges often open links on one. Everything works at 360px wide without sideways scrolling of the page.
 - WCAG 2.2 AA contrast, full keyboard use and visible focus.
 - The user's SubQ key handling is stated on the form, in plain words.
 
