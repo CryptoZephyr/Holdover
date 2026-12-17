@@ -10,7 +10,7 @@ Live app: https://holdover-blond.vercel.app · Check a protocol: https://holdove
 
 "Audited by ChainSecurity" gets read as "safe". But an audit is a snapshot. Teams fix findings in ways that block the attack the auditor described while leaving the weak code in place, mark findings "acknowledged" and ship them, and deploy code that has drifted from the audited commit. Users and integrators who deposit on the strength of an audit badge carry that risk, and so do the auditors whose names are on the report.
 
-K3 Capital's sBOLD vault lost about $3.43M on Nov 18 2026. ChainSecurity had flagged the vault's swap balance check as Critical (CS-SBOLD-001) and the report marks it "Code Corrected". The fix added reentrancy guards. The deployed code still has the balance check the auditor named. That isn't a claim that the audit predicted the hack: per the post-mortem as reported by rekt.news, the exploit used a different route through the same swap logic. It is a finding that was marked fixed while the weak mechanism stayed live.
+K3 Capital's sBOLD vault lost about $3.43M on Nov 18 2026. ChainSecurity had flagged the vault's swap balance check as Critical (CS-SBOLD-001) and the report marks it "Code Corrected". The fix added reentrancy guards. The deployed code still has the balance check the auditor named. That isn't a claim that the audit predicted the hack: per K3's post-mortem as reported by [rekt.news](https://rekt.news/k3-capital-rekt/), the attacker used the vault's public `swap()` with a fake input token and a leftover router approval, so the swap counted BOLD arriving without checking that the collateral left. That is the same swap logic, reached by a different route than the reentrancy the audit described. It is a finding that was marked fixed while the weak mechanism stayed live.
 
 What exists today falls short in three ways. Audit reports state their own status labels, and nobody re-checks them against what is deployed. Static analysers check code against generic patterns, not against what a specific auditor said about it. And search-based AI tools retrieve code that looks like the question, so they can show that something is present but not that it's gone.
 
@@ -132,7 +132,7 @@ Run 2 differs from run 1 only in Morpho 3.5.6, which pass 1 and Holdover got rig
 **K3 Capital sBOLD** (exploited Nov 18 2026, about $3.43M). Vault `0x50Bd66D59911F5e086Ec87aE43C811e0D059DD11`.
 - Audits: ChainSecurity and Dedaub.
 - ChainSecurity's CS-SBOLD-001 (Critical, marked "Code Corrected") says the BOLD balance-difference check in `SwapLogic._execute()` "can be tricked". The fix added reentrancy guards. The deployed `_execute()` still trusts only the output balance difference.
-- Holdover's verdict is CHANGED: the flagged check survived the fix. This is not a claim that the audit predicted the hack. Per the K3 post-mortem as reported by rekt.news, the exploit used a different route through the same swap logic.
+- Holdover's verdict is CHANGED: the flagged check survived the fix. This is not a claim that the audit predicted the hack. Per the K3 post-mortem as reported by [rekt.news](https://rekt.news/k3-capital-rekt/), the exploit went through the same `swap()` path by a different route: a fake input token and a leftover router approval, not reentrancy.
 - Exploit txs: `0xa61572b54e50694bd72ae0f9bef5746dc4c74e66569c173a1a29a85176c92c5c`, `0x915c73684bd3f15e94570fcbe20347947b7a38d994dbffd4c275d6609fee02cb`.
 
 **Uniswap v4** (clean control).
