@@ -64,7 +64,7 @@ export default function Home() {
       </section>
 
       <section className="wrap section" id="protocols">
-        <h2>Five protocols, two runs each</h2>
+        <h2>Six protocols, saved runs</h2>
         <p className="muted measure">Saved runs you can read without a key. Tap a folder to open it, then tap a run for every finding and its evidence.</p>
         <Folders cases={folderCases()} />
       </section>

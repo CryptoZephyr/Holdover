@@ -1,0 +1,652 @@
+{
+ "meta": {
+  "usage": {
+   "prompt_tokens": 28133,
+   "completion_tokens": 12448,
+   "total_tokens": 40581,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 10105
+   }
+  },
+  "latency_s": 197.5,
+  "first_content_s": 172,
+  "model": "subq-savant-1.4",
+  "effort": "low",
+  "events": 3362,
+  "timeline": [
+   [
+    8,
+    100,
+    0
+   ],
+   [
+    11.4,
+    200,
+    0
+   ],
+   [
+    17,
+    300,
+    0
+   ],
+   [
+    24,
+    400,
+    0
+   ],
+   [
+    27.2,
+    500,
+    0
+   ],
+   [
+    33.3,
+    600,
+    0
+   ],
+   [
+    39.6,
+    700,
+    0
+   ],
+   [
+    46.1,
+    800,
+    0
+   ],
+   [
+    54.9,
+    900,
+    0
+   ],
+   [
+    59.3,
+    1000,
+    0
+   ],
+   [
+    64.3,
+    1100,
+    0
+   ],
+   [
+    69.8,
+    1200,
+    0
+   ],
+   [
+    74.4,
+    1300,
+    0
+   ],
+   [
+    80.4,
+    1400,
+    0
+   ],
+   [
+    86.8,
+    1500,
+    0
+   ],
+   [
+    92.5,
+    1600,
+    0
+   ],
+   [
+    97.7,
+    1700,
+    0
+   ],
+   [
+    105,
+    1800,
+    0
+   ],
+   [
+    107.9,
+    1900,
+    0
+   ],
+   [
+    114.9,
+    2000,
+    0
+   ],
+   [
+    120.2,
+    2100,
+    0
+   ],
+   [
+    126.4,
+    2200,
+    0
+   ],
+   [
+    131.4,
+    2300,
+    0
+   ],
+   [
+    137.2,
+    2400,
+    0
+   ],
+   [
+    145.5,
+    2500,
+    0
+   ],
+   [
+    152.5,
+    2600,
+    0
+   ],
+   [
+    158.2,
+    2700,
+    0
+   ],
+   [
+    163.4,
+    2800,
+    0
+   ],
+   [
+    167.6,
+    2900,
+    0
+   ],
+   [
+    175.1,
+    3000,
+    756
+   ],
+   [
+    179.8,
+    3100,
+    2678
+   ],
+   [
+    184.3,
+    3200,
+    4377
+   ],
+   [
+    192.3,
+    3300,
+    7081
+   ]
+  ],
+  "prompt_chars": 105428,
+  "findings": 11,
+  "verified": 11,
+  "run_at": "2026-12-17T08:47:46Z",
+  "contracts": [
+   {
+    "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "chain": 1,
+    "contract": "Safe"
+   }
+  ],
+  "documents": [
+   {
+    "id": "safe-audit-report-1-4-0",
+    "title": "Safe_Audit_Report_1_4_0.pdf",
+    "url": "https://raw.githubusercontent.com/safe-global/safe-smart-account/main/docs/Safe_Audit_Report_1_4_0.pdf"
+   }
+  ],
+  "pass2": {
+   "usage": {
+    "prompt_tokens": 27980,
+    "completion_tokens": 2474,
+    "total_tokens": 30454,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2252
+    }
+   },
+   "latency_s": 67.6,
+   "first_content_s": 61.6,
+   "effort": "low",
+   "events": 2475,
+   "timeline": [
+    [
+     2.9,
+     100,
+     0
+    ],
+    [
+     6.3,
+     200,
+     0
+    ],
+    [
+     8.2,
+     300,
+     0
+    ],
+    [
+     11,
+     400,
+     0
+    ],
+    [
+     13.5,
+     500,
+     0
+    ],
+    [
+     15.4,
+     600,
+     0
+    ],
+    [
+     18.9,
+     700,
+     0
+    ],
+    [
+     21.6,
+     800,
+     0
+    ],
+    [
+     24.9,
+     900,
+     0
+    ],
+    [
+     28.2,
+     1000,
+     0
+    ],
+    [
+     31.1,
+     1100,
+     0
+    ],
+    [
+     33.3,
+     1200,
+     0
+    ],
+    [
+     35.9,
+     1300,
+     0
+    ],
+    [
+     38.1,
+     1400,
+     0
+    ],
+    [
+     40.3,
+     1500,
+     0
+    ],
+    [
+     44,
+     1600,
+     0
+    ],
+    [
+     46.1,
+     1700,
+     0
+    ],
+    [
+     48,
+     1800,
+     0
+    ],
+    [
+     50.4,
+     1900,
+     0
+    ],
+    [
+     53.6,
+     2000,
+     0
+    ],
+    [
+     57.1,
+     2100,
+     0
+    ],
+    [
+     59.5,
+     2200,
+     0
+    ],
+    [
+     62.5,
+     2300,
+     137
+    ],
+    [
+     65.6,
+     2400,
+     467
+    ]
+   ],
+   "rechecked": 1,
+   "overturned": 0,
+   "run_at": "2026-12-17T08:48:54Z",
+   "overturned_unconfirmed": 0,
+   "overturned_confirmed": 0
+  }
+ },
+ "findings": [
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "M1",
+   "title": "Broken guard can cause DoS",
+   "severity": "Medium",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/Safe.sol",
+   "code_quote": "        address guard = getGuard();\n        {\n            if (guard != address(0)) {\n                Guard(guard).checkTransaction(",
+   "audit_quote": "If one of these two functions is broken or just reverts, it can cause DoS for the whole Safe.",
+   "reason": "The guard is still called before execution, and setGuard remains self-authorized, so a reverting guard can still block the Safe transaction needed to replace it.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     174,
+     177
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/Safe.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "M2",
+   "title": "Lack of contract check",
+   "severity": "Medium",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/common/SecuredTokenTransfer.sol",
+   "code_quote": "            let success := call(sub(gas(), 10000), token, 0, add(data, 0x20), mload(data), 0, 0x20)\n            switch returndatasize()\n            case 0 {\n                transferred := success\n            }",
+   "audit_quote": "It uses a low-level call to a predefined function selector \"transfer(address,uint256)\" on the token’s address. However, if the address is not a contract, a low-level call returns 1, because no revert happens inside the call.",
+   "reason": "SecuredTokenTransfer still performs the low-level call without checking that the token address has code; the added documentation does not change runtime behavior.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     25,
+     29
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/common/SecuredTokenTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "L1",
+   "title": "Error-prone proxy constructor",
+   "severity": "Low",
+   "audit_status": "Acknowledged",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/Safe.sol",
+   "code_quote": "    constructor() {\n        /**\n         * By setting the threshold it is not possible to call setup anymore,\n         * so we create a Safe with 0 owners and threshold 1.\n         * This is an unusable Safe, perfect for the singleton\n         */\n        threshold = 1;\n    }",
+   "audit_quote": "The constructor of the SafeProxy contract does not use robust verification for singleton address. Only the check for zero address is performed.",
+   "reason": "SafeProxy.sol is not part of the deployed source provided. The deployed Safe constructor takes no singleton address and only sets the threshold, so the flagged proxy constructor is not present.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     73,
+     80
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/Safe.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W1",
+   "title": "Usage of delegatecalls",
+   "severity": "Warning",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/base/ModuleManager.sol",
+   "code_quote": "        if (to != address(0)) {\n            require(isContract(to), \"GS002\");\n            // Setup has to complete successfully or transaction fails.\n            require(execute(to, 0, data, Enum.Operation.DelegateCall, type(uint256).max), \"GS000\");\n        }",
+   "audit_quote": "The setup function can be viewed as a point of centralization as it is called before the owners are set. What is more, the setup function can also result in a delegatecall.",
+   "reason": "setupModules still delegatecalls to the caller-supplied `to` during setup, and Executor still exposes delegatecall for executeTransaction paths.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     35,
+     39
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/ModuleManager.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W2",
+   "title": "Fallback handler can be set to address(this)",
+   "severity": "Warning",
+   "audit_status": "Fixed",
+   "verdict": "FIXED",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/base/FallbackManager.sol",
+   "code_quote": "        require(handler != address(this), \"GS400\");",
+   "audit_quote": "The fallback handler in the contract FallbackManager can be set to address(this) by Safe. It could bypass the Safe’s authorized modifier in exceptional cases.",
+   "reason": "internalSetFallbackHandler now rejects address(this), closing the described path.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     34,
+     34
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/FallbackManager.sol",
+    "verified": true
+   },
+   "pass1": {
+    "verdict": "FIXED",
+    "file": "contracts/base/FallbackManager.sol",
+    "code_quote": "        require(handler != address(this), \"GS400\");",
+    "audit_quote": "The fallback handler in the contract FallbackManager can be set to address(this) by Safe. It could bypass the Safe’s authorized modifier in exceptional cases.",
+    "reason": "internalSetFallbackHandler now rejects address(this), closing the described path."
+   },
+   "pass1_check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     34,
+     34
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/FallbackManager.sol",
+    "verified": true
+   },
+   "mechanisms": [
+    {
+     "named_in_audit": "Fallback handler can be set to address(this)",
+     "status": "changed",
+     "file": "contracts/base/FallbackManager.sol",
+     "code_quote": "require(handler != address(this), \"GS400\");",
+     "check": {
+      "audit_quote_ok": true,
+      "code_quote_ok": true,
+      "lines": [
+       34,
+       34
+      ],
+      "address_ok": true,
+      "resolved_file": "contracts/base/FallbackManager.sol",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W3",
+   "title": "Removed owner's stored hash",
+   "severity": "Warning",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/Safe.sol",
+   "code_quote": "    function approveHash(bytes32 hashToApprove) external {\n        require(owners[msg.sender] != address(0), \"GS030\");\n        approvedHashes[msg.sender][hashToApprove] = 1;\n        emit ApproveHash(hashToApprove, msg.sender);\n    }",
+   "audit_quote": "However, when one of the owners is removed, the hash of the message he/she approved before remains stored. This fact violates the condition that only owners can make message approvals.",
+   "reason": "removeOwner still does not clear approvedHashes for the removed owner; documentation was added but storage behavior is unchanged.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     342,
+     346
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/Safe.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W4",
+   "title": "Singleton address at slot 0",
+   "severity": "Warning",
+   "audit_status": "Acknowledged",
+   "verdict": "CHANGED",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/common/Singleton.sol",
+   "code_quote": "    // singleton always has to be the first declared variable to ensure the same location as in the Proxy contract.\n    // It should also always be ensured the address is stored alone (uses a full word)\n    address private singleton;",
+   "audit_quote": "This is prone to error as it requires that the singleton variable is always the first declared variable in the contract. If not, a slot collision can happen, and the address can get overwritten.",
+   "reason": "SafeProxy.sol is not in the deployed source, but the deployed Safe still stores `singleton` as the first slot-0 variable using the same proxy-coupled layout; no unstructured-storage change is present.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     10,
+     12
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/common/Singleton.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W5",
+   "title": "Call to disableModule can be frontrun",
+   "severity": "Warning",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/base/ModuleManager.sol",
+   "code_quote": "    function disableModule(address prevModule, address module) public authorized {\n        // Validate module address and check that it corresponds to module index.\n        require(module != address(0) && module != SENTINEL_MODULES, \"GS101\");\n        require(modules[prevModule] == module, \"GS103\");\n        modules[prevModule] = modules[module];\n        modules[module] = address(0);",
+   "audit_quote": "However, the disabled transaction can be front-run by a malicious module. Because the module can perform state changes in the Safe it also can entirely mitigate the effect of the disableModule call.",
+   "reason": "disableModule is still an ordinary transaction that a malicious enabled module can front-run with its own Safe state changes; the design remains unchanged.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     63,
+     68
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/ModuleManager.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W6",
+   "title": "Threshold can be set too high",
+   "severity": "Warning",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/base/OwnerManager.sol",
+   "code_quote": "    function changeThreshold(uint256 _threshold) public authorized {\n        // Validate that threshold is smaller than number of owners.\n        require(_threshold <= ownerCount, \"GS201\");\n        // There has to be at least one Safe owner.\n        require(_threshold >= 1, \"GS202\");\n        threshold = _threshold;",
+   "audit_quote": "The threshold can be set to arbitrarily high values if it is lower than the number of owners.",
+   "reason": "No gas-based or absolute upper bound was added; the only upper bound remains ownerCount.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     119,
+     124
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/OwnerManager.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "I1",
+   "title": "Code and comment inconsistency",
+   "severity": "Info",
+   "audit_status": "Partially fixed",
+   "verdict": "CHANGED",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/Safe.sol",
+   "code_quote": "        uint8 v;\n        bytes32 r;\n        bytes32 s;\n        uint256 i;",
+   "audit_quote": "Even though the compiler assigns a zero value to the variables, it is a good practice not to mix the two approaches.",
+   "reason": "The ModuleManager comment was corrected, but Safe.sol still leaves `v` uninitialized while other declarations explicitly assign zero, so the inconsistency is only partially addressed.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     280,
+     283
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/Safe.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "I2",
+   "title": "Require should be assert",
+   "severity": "Info",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/base/OwnerManager.sol",
+   "code_quote": "        require(threshold == 0, \"GS200\");",
+   "audit_quote": "The require statement is used instead of better suited assert at several places in the code.",
+   "reason": "The invariant check in setupOwners still uses require, and the module setup check remains require as well; the team chose not to change it.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     31,
+     31
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/OwnerManager.sol",
+    "verified": true
+   }
+  }
+ ]
+}

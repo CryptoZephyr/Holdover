@@ -1,0 +1,1077 @@
+{
+ "meta": {
+  "usage": {
+   "prompt_tokens": 28063,
+   "completion_tokens": 13136,
+   "total_tokens": 41199,
+   "prompt_tokens_details": {
+    "cached_tokens": 27520
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 10789
+   }
+  },
+  "latency_s": 314.0,
+  "first_content_s": 265.6,
+  "model": "subq-savant-1.4",
+  "effort": "low",
+  "events": 13137,
+  "timeline": [
+   [
+    2.4,
+    100,
+    0
+   ],
+   [
+    4.4,
+    200,
+    0
+   ],
+   [
+    6.5,
+    300,
+    0
+   ],
+   [
+    9.5,
+    400,
+    0
+   ],
+   [
+    11.5,
+    500,
+    0
+   ],
+   [
+    13.3,
+    600,
+    0
+   ],
+   [
+    16.5,
+    700,
+    0
+   ],
+   [
+    18.7,
+    800,
+    0
+   ],
+   [
+    20.7,
+    900,
+    0
+   ],
+   [
+    22.6,
+    1000,
+    0
+   ],
+   [
+    24.5,
+    1100,
+    0
+   ],
+   [
+    26.3,
+    1200,
+    0
+   ],
+   [
+    28.3,
+    1300,
+    0
+   ],
+   [
+    30.1,
+    1400,
+    0
+   ],
+   [
+    32.5,
+    1500,
+    0
+   ],
+   [
+    35.1,
+    1600,
+    0
+   ],
+   [
+    36.9,
+    1700,
+    0
+   ],
+   [
+    38.9,
+    1800,
+    0
+   ],
+   [
+    40.7,
+    1900,
+    0
+   ],
+   [
+    42.6,
+    2000,
+    0
+   ],
+   [
+    44.9,
+    2100,
+    0
+   ],
+   [
+    46.7,
+    2200,
+    0
+   ],
+   [
+    49.4,
+    2300,
+    0
+   ],
+   [
+    51.5,
+    2400,
+    0
+   ],
+   [
+    53.4,
+    2500,
+    0
+   ],
+   [
+    55.8,
+    2600,
+    0
+   ],
+   [
+    57.6,
+    2700,
+    0
+   ],
+   [
+    60.6,
+    2800,
+    0
+   ],
+   [
+    62.8,
+    2900,
+    0
+   ],
+   [
+    64.5,
+    3000,
+    0
+   ],
+   [
+    66.7,
+    3100,
+    0
+   ],
+   [
+    69.3,
+    3200,
+    0
+   ],
+   [
+    71.7,
+    3300,
+    0
+   ],
+   [
+    73.7,
+    3400,
+    0
+   ],
+   [
+    75.5,
+    3500,
+    0
+   ],
+   [
+    77.9,
+    3600,
+    0
+   ],
+   [
+    82.3,
+    3700,
+    0
+   ],
+   [
+    84.0,
+    3800,
+    0
+   ],
+   [
+    85.9,
+    3900,
+    0
+   ],
+   [
+    87.7,
+    4000,
+    0
+   ],
+   [
+    89.6,
+    4100,
+    0
+   ],
+   [
+    94.4,
+    4200,
+    0
+   ],
+   [
+    96.3,
+    4300,
+    0
+   ],
+   [
+    99.0,
+    4400,
+    0
+   ],
+   [
+    101.3,
+    4500,
+    0
+   ],
+   [
+    103.4,
+    4600,
+    0
+   ],
+   [
+    106.1,
+    4700,
+    0
+   ],
+   [
+    108.2,
+    4800,
+    0
+   ],
+   [
+    112.4,
+    4900,
+    0
+   ],
+   [
+    114.9,
+    5000,
+    0
+   ],
+   [
+    119.1,
+    5100,
+    0
+   ],
+   [
+    121.7,
+    5200,
+    0
+   ],
+   [
+    124.9,
+    5300,
+    0
+   ],
+   [
+    127.8,
+    5400,
+    0
+   ],
+   [
+    132.4,
+    5500,
+    0
+   ],
+   [
+    136.3,
+    5600,
+    0
+   ],
+   [
+    140.7,
+    5700,
+    0
+   ],
+   [
+    144.1,
+    5800,
+    0
+   ],
+   [
+    147.2,
+    5900,
+    0
+   ],
+   [
+    149.9,
+    6000,
+    0
+   ],
+   [
+    152.7,
+    6100,
+    0
+   ],
+   [
+    157.0,
+    6200,
+    0
+   ],
+   [
+    159.5,
+    6300,
+    0
+   ],
+   [
+    162.1,
+    6400,
+    0
+   ],
+   [
+    165.0,
+    6500,
+    0
+   ],
+   [
+    168.2,
+    6600,
+    0
+   ],
+   [
+    170.6,
+    6700,
+    0
+   ],
+   [
+    173.4,
+    6800,
+    0
+   ],
+   [
+    175.5,
+    6900,
+    0
+   ],
+   [
+    177.9,
+    7000,
+    0
+   ],
+   [
+    181.9,
+    7100,
+    0
+   ],
+   [
+    184.3,
+    7200,
+    0
+   ],
+   [
+    186.8,
+    7300,
+    0
+   ],
+   [
+    189.4,
+    7400,
+    0
+   ],
+   [
+    191.6,
+    7500,
+    0
+   ],
+   [
+    193.8,
+    7600,
+    0
+   ],
+   [
+    197.1,
+    7700,
+    0
+   ],
+   [
+    199.3,
+    7800,
+    0
+   ],
+   [
+    201.4,
+    7900,
+    0
+   ],
+   [
+    203.7,
+    8000,
+    0
+   ],
+   [
+    205.9,
+    8100,
+    0
+   ],
+   [
+    208.5,
+    8200,
+    0
+   ],
+   [
+    210.8,
+    8300,
+    0
+   ],
+   [
+    213.0,
+    8400,
+    0
+   ],
+   [
+    215.3,
+    8500,
+    0
+   ],
+   [
+    217.6,
+    8600,
+    0
+   ],
+   [
+    219.9,
+    8700,
+    0
+   ],
+   [
+    222.1,
+    8800,
+    0
+   ],
+   [
+    224.6,
+    8900,
+    0
+   ],
+   [
+    226.5,
+    9000,
+    0
+   ],
+   [
+    229.5,
+    9100,
+    0
+   ],
+   [
+    231.6,
+    9200,
+    0
+   ],
+   [
+    234.0,
+    9300,
+    0
+   ],
+   [
+    236.3,
+    9400,
+    0
+   ],
+   [
+    238.2,
+    9500,
+    0
+   ],
+   [
+    240.2,
+    9600,
+    0
+   ],
+   [
+    242.2,
+    9700,
+    0
+   ],
+   [
+    244.3,
+    9800,
+    0
+   ],
+   [
+    246.2,
+    9900,
+    0
+   ],
+   [
+    249.2,
+    10000,
+    0
+   ],
+   [
+    251.4,
+    10100,
+    0
+   ],
+   [
+    253.4,
+    10200,
+    0
+   ],
+   [
+    256.0,
+    10300,
+    0
+   ],
+   [
+    258.0,
+    10400,
+    0
+   ],
+   [
+    260.0,
+    10500,
+    0
+   ],
+   [
+    262.0,
+    10600,
+    0
+   ],
+   [
+    263.8,
+    10700,
+    0
+   ],
+   [
+    265.6,
+    10800,
+    29
+   ],
+   [
+    267.6,
+    10900,
+    337
+   ],
+   [
+    269.9,
+    11000,
+    752
+   ],
+   [
+    272.0,
+    11100,
+    1110
+   ],
+   [
+    273.8,
+    11200,
+    1470
+   ],
+   [
+    275.6,
+    11300,
+    1850
+   ],
+   [
+    277.5,
+    11400,
+    2148
+   ],
+   [
+    279.4,
+    11500,
+    2587
+   ],
+   [
+    281.2,
+    11600,
+    2927
+   ],
+   [
+    283.1,
+    11700,
+    3387
+   ],
+   [
+    285.0,
+    11800,
+    3728
+   ],
+   [
+    287.4,
+    11900,
+    4125
+   ],
+   [
+    289.9,
+    12000,
+    4429
+   ],
+   [
+    292.4,
+    12100,
+    4866
+   ],
+   [
+    294.1,
+    12200,
+    5216
+   ],
+   [
+    296.2,
+    12300,
+    5579
+   ],
+   [
+    298.3,
+    12400,
+    5964
+   ],
+   [
+    300.5,
+    12500,
+    6408
+   ],
+   [
+    302.4,
+    12600,
+    6754
+   ],
+   [
+    304.3,
+    12700,
+    7182
+   ],
+   [
+    306.3,
+    12800,
+    7609
+   ],
+   [
+    308.5,
+    12900,
+    7968
+   ],
+   [
+    311.5,
+    13000,
+    8386
+   ],
+   [
+    313.4,
+    13100,
+    8763
+   ]
+  ],
+  "prompt_chars": 105428,
+  "findings": 11,
+  "verified": 9,
+  "run_at": "2026-12-17T09:34:54Z",
+  "contracts": [
+   {
+    "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "chain": 1,
+    "contract": "Safe"
+   }
+  ],
+  "documents": [
+   {
+    "id": "safe-audit-report-1-4-0",
+    "title": "Safe_Audit_Report_1_4_0.pdf",
+    "url": "https://raw.githubusercontent.com/safe-global/safe-smart-account/main/docs/Safe_Audit_Report_1_4_0.pdf"
+   }
+  ],
+  "pass2": {
+   "usage": {
+    "prompt_tokens": 27980,
+    "completion_tokens": 2003,
+    "total_tokens": 29983,
+    "prompt_tokens_details": {
+     "cached_tokens": 27904
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1792
+    }
+   },
+   "latency_s": 41.7,
+   "first_content_s": 37.5,
+   "effort": "low",
+   "events": 2004,
+   "timeline": [
+    [
+     2.4,
+     100,
+     0
+    ],
+    [
+     4.3,
+     200,
+     0
+    ],
+    [
+     6.2,
+     300,
+     0
+    ],
+    [
+     8.3,
+     400,
+     0
+    ],
+    [
+     10.1,
+     500,
+     0
+    ],
+    [
+     12.1,
+     600,
+     0
+    ],
+    [
+     14.0,
+     700,
+     0
+    ],
+    [
+     15.8,
+     800,
+     0
+    ],
+    [
+     18.0,
+     900,
+     0
+    ],
+    [
+     19.8,
+     1000,
+     0
+    ],
+    [
+     22.3,
+     1100,
+     0
+    ],
+    [
+     24.4,
+     1200,
+     0
+    ],
+    [
+     26.8,
+     1300,
+     0
+    ],
+    [
+     29.3,
+     1400,
+     0
+    ],
+    [
+     31.1,
+     1500,
+     0
+    ],
+    [
+     32.9,
+     1600,
+     0
+    ],
+    [
+     34.9,
+     1700,
+     0
+    ],
+    [
+     37.6,
+     1800,
+     20
+    ],
+    [
+     40.0,
+     1900,
+     364
+    ],
+    [
+     41.7,
+     2000,
+     748
+    ]
+   ],
+   "rechecked": 1,
+   "overturned": 0,
+   "run_at": "2026-12-17T09:35:36Z",
+   "overturned_unconfirmed": 0,
+   "overturned_confirmed": 0
+  }
+ },
+ "findings": [
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "M1",
+   "title": "Broken guard can cause DoS",
+   "severity": "Medium",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/Safe.sol",
+   "code_quote": "        address guard = getGuard();\n        {\n            if (guard != address(0)) {\n                Guard(guard).checkTransaction(",
+   "audit_quote": "If one of these two functions is broken or just reverts, it can cause DoS for the whole Safe.",
+   "reason": "The deployed execTransaction still calls the guard before and after execution, and setGuard remains a self-authorized call, so a reverting guard can still block recovery.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     174,
+     177
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/Safe.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "M2",
+   "title": "Lack of contract check",
+   "severity": "Medium",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/common/SecuredTokenTransfer.sol",
+   "code_quote": "    function transferToken(address token, address receiver, uint256 amount) internal returns (bool transferred) {\n        // 0xa9059cbb - keccack(\"transfer(address,uint256)\")\n        bytes memory data = abi.encodeWithSelector(0xa9059cbb, receiver, amount);\n        // solhint-disable-next-line no-inline-assembly\n        assembly {\n            // We write the return value to scratch space.\n            // See https://docs.soliditylang.org/en/v0.7.6/internals/layout_in_memory.html#layout-in-memory\n            let success := call(sub(gas(), 10000), token, 0, add(data, 0x20), mload(data), 0, 0x20)",
+   "audit_quote": "Especially for a delegate call, it is important to check whether the address is a contract.",
+   "reason": "The deployed low-level call path still performs no extcodesize/contract check; documentation was added, but the code weakness remains.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     18,
+     25
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/common/SecuredTokenTransfer.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "L1",
+   "title": "Error-prone proxy constructor",
+   "severity": "Low",
+   "audit_status": "Acknowledged",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/proxies/SafeProxy.sol",
+   "code_quote": "",
+   "audit_quote": "The constructor of the SafeProxy contract does not use robust verification for singleton address. Only the check for zero address is performed.",
+   "reason": "SafeProxy.sol is not part of the deployed source provided, so the flagged proxy constructor cannot be assessed from the deployed code.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W1",
+   "title": "Usage of delegatecalls",
+   "severity": "Warning",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/base/Executor.sol",
+   "code_quote": "        if (operation == Enum.Operation.DelegateCall) {\n            // solhint-disable-next-line no-inline-assembly\n            assembly {\n                success := delegatecall(txGas, to, add(data, 0x20), mload(data), 0, 0)",
+   "audit_quote": "The delegatecall can also be triggered from executeTransaction or executeTransactionFromModule. Such calls are inherently dangerous as they can transform the contract\u2019s storage into an inconsistent state.",
+   "reason": "The deployed Executor still exposes delegatecall for module and owner-driven execution, and setupModules still uses delegatecall during setup.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     28,
+     31
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/Executor.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W2",
+   "title": "Fallback handler can be set to address(this)",
+   "severity": "Warning",
+   "audit_status": "Fixed",
+   "verdict": "FIXED",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/base/FallbackManager.sol",
+   "code_quote": "        require(handler != address(this), \"GS400\");",
+   "audit_quote": "The fallback handler in the contract FallbackManager can be set to address(this) by Safe. It could bypass the Safe\u2019s authorized modifier in exceptional cases.",
+   "reason": "The deployed internalSetFallbackHandler explicitly rejects address(this), closing the flagged path.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     34,
+     34
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/FallbackManager.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W3",
+   "title": "Removed owner's stored hash",
+   "severity": "Warning",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/Safe.sol",
+   "code_quote": "    function approveHash(bytes32 hashToApprove) external {\n        require(owners[msg.sender] != address(0), \"GS030\");\n        approvedHashes[msg.sender][hashToApprove] = 1;\n        emit ApproveHash(hashToApprove, msg.sender);\n    }",
+   "audit_quote": "However, when one of the owners is removed, the hash of the message he/she approved before remains stored. This fact violates the condition that only owners can make message approvals.",
+   "reason": "Approved hashes are still stored permanently and removeOwner does not clear them; the deployed code only adds documentation.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     342,
+     346
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/Safe.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W4",
+   "title": "Singleton address at slot 0",
+   "severity": "Warning",
+   "audit_status": "Acknowledged",
+   "verdict": "NOT IN DEPLOYED CODE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/proxies/SafeProxy.sol",
+   "code_quote": "",
+   "audit_quote": "The SafeProxy contract uses the proxy pattern to delegate calls to the logic contract. The address of the logic contract is stored at slot 0.",
+   "reason": "SafeProxy.sol is not among the deployed source blocks provided, so the slot-0 proxy storage issue is not present in the deployed code shown.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": false,
+    "lines": null,
+    "address_ok": true,
+    "verified": false
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W5",
+   "title": "Call to disableModule can be frontrun",
+   "severity": "Warning",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/base/ModuleManager.sol",
+   "code_quote": "    function disableModule(address prevModule, address module) public authorized {\n        // Validate module address and check that it corresponds to module index.\n        require(module != address(0) && module != SENTINEL_MODULES, \"GS101\");\n        require(modules[prevModule] == module, \"GS103\");\n        modules[prevModule] = modules[module];\n        modules[module] = address(0);\n        emit DisabledModule(module);\n    }",
+   "audit_quote": "However, the disabled transaction can be front-run by a malicious module. Because the module can perform state changes in the Safe it also can entirely mitigate the effect of the disableModule call.",
+   "reason": "The deployed disableModule logic is unchanged and still relies on a linked-list state that an enabled malicious module can alter before the disable transaction executes.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     63,
+     70
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/ModuleManager.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "W6",
+   "title": "Threshold can be set too high",
+   "severity": "Warning",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/base/OwnerManager.sol",
+   "code_quote": "    function changeThreshold(uint256 _threshold) public authorized {\n        // Validate that threshold is smaller than number of owners.\n        require(_threshold <= ownerCount, \"GS201\");\n        // There has to be at least one Safe owner.\n        require(_threshold >= 1, \"GS202\");\n        threshold = _threshold;",
+   "audit_quote": "However, there is an implicit limit for the threshold imposed by the block gas limit. If the threshold is set too high, supplying enough signatures will not be possible because of the gas limit.",
+   "reason": "The deployed changeThreshold still only checks 1 <= threshold <= ownerCount and imposes no gas-aware upper bound.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     119,
+     124
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/OwnerManager.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "I1",
+   "title": "Code and comment inconsistency",
+   "severity": "Info",
+   "audit_status": "Partially fixed",
+   "verdict": "CHANGED",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/Safe.sol",
+   "code_quote": "        address currentOwner;\n        uint8 v;\n        bytes32 r;\n        bytes32 s;",
+   "audit_quote": "Even though the compiler assigns a zero value to the variables, it is a good practice not to mix the two approaches. In the contract ModuleManager the code comment at line #160 refers to the variable currentModule, which does not exist in the code.",
+   "reason": "The ModuleManager comment now refers to next, but the initialization inconsistency remains: Safe.sol still declares uint8 v; uninitialized while ModuleManager explicitly initializes moduleCount = 0.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     279,
+     282
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/Safe.sol",
+    "verified": true
+   }
+  },
+  {
+   "audit": "safe-audit-report-1-4-0",
+   "finding_id": "I2",
+   "title": "Require should be assert",
+   "severity": "Info",
+   "audit_status": "Acknowledged",
+   "verdict": "STILL LIVE",
+   "address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+   "file": "contracts/base/OwnerManager.sol",
+   "code_quote": "        require(threshold == 0, \"GS200\");",
+   "audit_quote": "The require statement is used instead of better suited assert at several places in the code. The require statement checks conditions that are not supposed to happen during regular operation.",
+   "reason": "The deployed setupOwners still uses require for an invariant-style check, and setupModules likewise still uses require for its sentinel invariant.",
+   "check": {
+    "audit_quote_ok": true,
+    "code_quote_ok": true,
+    "lines": [
+     31,
+     31
+    ],
+    "address_ok": true,
+    "resolved_file": "contracts/base/OwnerManager.sol",
+    "verified": true
+   }
+  }
+ ]
+}
