@@ -110,12 +110,14 @@ def build_corpus(chain, addresses, docs, emit=lambda *a, **k: None):
 def analyze(corpus, key=None, effort="low", emit=lambda *a, **k: None, log_dir=None):
     p = prompt.build(corpus)
     emit("savant", f"Pass 1: Savant reads {len(p):,} characters in one request", chars=len(p))
-    tick = lambda t, n: emit("savant", f"Pass 1: {t:.0f}s, {n} stream events", elapsed=round(t), events=n)
-    r = savant.run(p, os.path.join(log_dir, "stream.jsonl") if log_dir else None, effort, progress=tick, key=key)
+    tick = lambda t, n: emit("savant", f"Savant is reading and reasoning ({n:,} stream events so far)", elapsed=round(t), events=n)
+    first = lambda t: emit("savant", f"Savant finished reasoning after {t:.0f}s and is writing its rulings")
+    r = savant.run(p, os.path.join(log_dir, "stream.jsonl") if log_dir else None, effort, progress=tick, key=key, on_first=first)
     try:
         findings = savant.parse_json(r["content"])["findings"]
     except (ValueError, KeyError):
         raise RuntimeError("Savant's answer was not the expected JSON. Try the run again.")
+    emit("savant", f"Savant returned {len(findings)} rulings in {r['latency_s']:.0f}s")
     emit("quotes", f"Checking {len(findings)} findings' quotes against the audits and deployed code")
     for f in findings:
         f["check"] = verify.check(f, corpus)
@@ -126,8 +128,8 @@ def analyze(corpus, key=None, effort="low", emit=lambda *a, **k: None, log_dir=N
                 documents=[{"id": d["id"], "title": d["title"], "url": d["url"]} for d in corpus["documents"]])
     res = {"meta": meta, "findings": findings}
     n_fixed = sum(f["verdict"] == "FIXED" for f in findings)
-    emit("holdover", f"Holdover pass: re-checking {n_fixed} FIXED verdicts against each weak mechanism the auditor named")
-    tick2 = lambda t, n: emit("holdover", f"Holdover pass: {t:.0f}s, {n} stream events", elapsed=round(t), events=n)
+    emit("holdover", f"Holdover pass: re-checking {n_fixed} FIXED verdicts against each weak mechanism the auditor named" if n_fixed else "Holdover pass: no FIXED verdicts to re-check, skipped")
+    tick2 = lambda t, n: emit("holdover", f"Holdover pass is reasoning ({n:,} stream events so far)", elapsed=round(t), events=n)
     challenge.holdover_pass(res, corpus, effort="low", log_dir=log_dir, key=key, progress=tick2)
     p2 = res["meta"]["pass2"]
     emit("quotes", f"Gate: {p2.get('overturned_confirmed', 0)} overturns confirmed by verified quotes, {p2.get('overturned_unconfirmed', 0)} blocked")

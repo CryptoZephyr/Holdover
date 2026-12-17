@@ -268,3 +268,24 @@ legend { font: 500 24px var(--serif); padding: 0; margin-bottom: 12px; color: va
 @media (max-width: 420px) { .code { font-size: 12.5px; } .code .ln { grid-template-columns: 42px 1fr; } }
 .chips, .case-nav { scrollbar-width: none; }
 .chips::-webkit-scrollbar, .case-nav::-webkit-scrollbar { display: none; }
+/* live run log */
+.livelog { margin-top: 14px; background: var(--code); border: 1px solid var(--line-2); border-radius: 10px; overflow: hidden; }
+.livelog header { display: flex; align-items: center; gap: 12px; padding: 10px 14px; background: var(--paper); border-bottom: 1px solid var(--line); }
+.ll-title { display: inline-flex; align-items: center; gap: 8px; font: 500 20px var(--serif); }
+.ll-meta { font-size: 12px; color: var(--ink-2); margin-left: auto; }
+.livelog .linkbtn { min-height: 36px; font-size: 14px; }
+.live-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--red); animation: pulse 1.2s ease-in-out infinite; }
+.ll-lines { list-style: none; margin: 0; padding: 8px 0; max-height: 300px; overflow-y: auto; overscroll-behavior: contain; scroll-behavior: smooth; }
+.ll { display: grid; grid-template-columns: 54px 74px 1fr; gap: 8px; padding: 4px 14px; font-size: 14px; line-height: 1.45; align-items: baseline; }
+.ll-t { white-space: nowrap; font-size: 12px; color: var(--ink-2); text-align: right; font-variant-numeric: tabular-nums; }
+.ll-s { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); }
+.ll-s.s-savant, .ll-s.s-holdover { color: var(--red); }
+.ll-s.s-quotes { color: var(--fixed); }
+.ll-m { word-break: break-word; }
+.ll.new { animation: slidein .35s ease-out; background: var(--hl); }
+.ll.waiting .ll-m { color: var(--ink-2); font-style: italic; }
+.dots i { font-style: normal; animation: blink 1.4s infinite; }
+.dots i:nth-child(2) { animation-delay: .2s; } .dots i:nth-child(3) { animation-delay: .4s; }
+@keyframes blink { 0%, 80%, 100% { opacity: .2; } 40% { opacity: 1; } }
+@keyframes slidein { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (max-width: 420px) { .ll { grid-template-columns: 58px 1fr; } .ll-s { grid-column: 2; grid-row: 1; } .ll-m { grid-column: 2; } .ll-t { grid-row: 1 / span 2; } }

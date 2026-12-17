@@ -90,9 +90,10 @@ class EndToEnd(unittest.TestCase):
     def setUp(self):
         self.old = (sourcify.fetch, savant.run)
         self.calls = []
-        def fake_run(prompt, log_path, effort="high", progress=None, key=None):
+        def fake_run(prompt, log_path, effort="high", progress=None, key=None, on_first=None):
             self.calls.append(key)
             if progress: progress(3.0, 200)
+            if on_first: on_first(2.0)
             out = PASS1 if len(self.calls) == 1 else PASS2
             return {"content": json.dumps(out), "usage": {"prompt_tokens": 100}, "latency_s": 3.0, "first_content_s": 1.0,
                     "model": "subq-savant-1.4", "effort": effort, "events": 200, "timeline": []}

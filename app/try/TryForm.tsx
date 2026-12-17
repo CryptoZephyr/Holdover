@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { AlertOctagon, Download, KeyRound, Loader2, Play, X } from "lucide-react";
 import FindingList from "@/components/FindingList";
+import LiveLog, { type LogLine } from "@/components/LiveLog";
 import { Tally } from "@/components/Verdict";
 import { tally, type Run as Result } from "@/lib/types";
 
@@ -24,7 +25,7 @@ export default function TryForm() {
   const [files, setFiles] = useState<File[]>([]);
   const [effort, setEffort] = useState("low");
   const [running, setRunning] = useState(false);
-  const [log, setLog] = useState<{ stage: string; message: string; t: number }[]>([]);
+  const [log, setLog] = useState<LogLine[]>([]);
   const [stage, setStage] = useState("");
   const [t, setT] = useState(0);
   const [error, setError] = useState("");
@@ -63,7 +64,7 @@ export default function TryForm() {
           const ev = /^event: (.*)$/m.exec(block)?.[1]; const data = /^data: (.*)$/m.exec(block)?.[1];
           if (!ev || !data) continue;
           const d = JSON.parse(data);
-          if (ev === "progress") { setStage(d.stage); setT(d.t); setLog((l) => [...l.filter((x) => !(x.stage === d.stage && d.elapsed !== undefined && /\d+s,/.test(x.message))), d]); }
+          if (ev === "progress") { setStage(d.stage); setT(d.t); setLog((l) => { const last = l[l.length - 1]; return d.elapsed !== undefined && last && last.elapsed !== undefined && last.stage === d.stage ? [...l.slice(0, -1), d] : [...l, d]; }); }
           else if (ev === "tick") { setStage(d.stage); setT(d.t); }
           else if (ev === "result") { setResult(d); done = true; }
           else if (ev === "error") { setError(d.message); done = true; }
@@ -141,9 +142,11 @@ export default function TryForm() {
               );
             })}
           </ol>
-          <details className="log"><summary className="meta">Full log</summary><ul className="mono">{log.map((l, i) => <li key={i}>{l.t < 1 ? "under 1s" : `${l.t}s`} {l.message}</li>)}</ul></details>
+          
         </section>
       )}
+
+      {(running || log.length > 0) && <LiveLog lines={log} running={running} t={t} stage={stage} />}
 
       {error && <div className="error" role="alert"><AlertOctagon aria-hidden size={20} /><div><b>Run stopped.</b> {error}</div></div>}
 

@@ -7,7 +7,7 @@ URL = os.environ.get("SUBQ_BASE_URL", "https://api.subq.ai/v1") + "/chat/complet
 MODEL = os.environ.get("SUBQ_MODEL", "subq-savant-1.4")
 
 
-def run(prompt, log_path, effort="high", progress=None, key=None):
+def run(prompt, log_path, effort="high", progress=None, key=None, on_first=None):
     body = {"model": MODEL, "stream": True, "stream_options": {"include_usage": True},
             "reasoning_effort": effort, "messages": [{"role": "user", "content": prompt}]}
     key = key or os.environ.get("SUBQ_API_KEY", "")
@@ -36,7 +36,10 @@ def run(prompt, log_path, effort="high", progress=None, key=None):
             for ch in j.get("choices", []):
                 piece = ch.get("delta", {}).get("content")
                 if piece:
-                    first = first or time.time() - t0
+                    if first is None:
+                        first = time.time() - t0
+                        if on_first:
+                            on_first(first)
                     text.append(piece)
             if events % 100 == 0:
                 timeline.append([round(time.time() - t0, 1), events, sum(map(len, text))])
