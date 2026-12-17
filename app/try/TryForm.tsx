@@ -6,7 +6,7 @@ import { Tally } from "@/components/Verdict";
 import { tally, type Run as Result } from "@/lib/types";
 
 const API = process.env.NEXT_PUBLIC_HOLDOVER_API ?? "http://localhost:8000";
-const STAGES: [string, string, string][] = [["code", "Fetch deployed code", "Verified source from Sourcify"], ["docs", "Read the audits", "PDF and HTML to text"], ["savant", "Savant pass 1", "Reads everything in one request, usually 2 to 6 minutes"], ["holdover", "Holdover pass", "Re-checks every FIXED verdict"], ["quotes", "Check quotes", "Every quote matched word for word"]];
+const STAGES: [string, string, string][] = [["code", "Fetch deployed code", "Verified source from Sourcify"], ["docs", "Read the audits", "PDF and HTML to text"], ["savant", "Savant pass 1", "Reads everything in one request, usually under a minute to a few minutes"], ["holdover", "Holdover pass", "Re-checks every FIXED verdict"], ["quotes", "Check quotes", "Every quote matched word for word"]];
 const MAX_MB = 20;
 
 const toB64 = (file: File) => new Promise<string>((ok, bad) => {
@@ -141,7 +141,7 @@ export default function TryForm() {
               );
             })}
           </ol>
-          <details className="log"><summary className="meta">Full log</summary><ul className="mono">{log.map((l, i) => <li key={i}>{l.t}s {l.message}</li>)}</ul></details>
+          <details className="log"><summary className="meta">Full log</summary><ul className="mono">{log.map((l, i) => <li key={i}>{l.t < 1 ? "under 1s" : `${l.t}s`} {l.message}</li>)}</ul></details>
         </section>
       )}
 

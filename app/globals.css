@@ -266,3 +266,5 @@ legend { font: 500 24px var(--serif); padding: 0; margin-bottom: 12px; color: va
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 .code code.cm { color: var(--ink-2); font-style: italic; }
 @media (max-width: 420px) { .code { font-size: 12.5px; } .code .ln { grid-template-columns: 42px 1fr; } }
+.chips, .case-nav { scrollbar-width: none; }
+.chips::-webkit-scrollbar, .case-nav::-webkit-scrollbar { display: none; }
