@@ -2,7 +2,7 @@
 
 Audited isn't fixed.
 
-Live app: https://holdover-blond.vercel.app · Check a protocol: https://holdover-blond.vercel.app/try · Demo video: YOUTUBE_LINK_HERE
+Live app: https://holdover-blond.vercel.app · Check a protocol: https://holdover-blond.vercel.app/try · Demo video: https://drive.google.com/file/d/1WOhRsC4TpdfFpXZreXqMdBgC1GaIBTot/view (the run is sped up from a real 162 s run)
 
 ## The problem
 
