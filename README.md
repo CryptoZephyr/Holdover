@@ -4,6 +4,8 @@ Audited isn't fixed.
 
 Live app: https://holdover-blond.vercel.app · Check a protocol: https://holdover-blond.vercel.app/try · Demo video: https://drive.google.com/file/d/1WOhRsC4TpdfFpXZreXqMdBgC1GaIBTot/view (the run is sped up from a real 162 s run)
 
+![Holdover home page](docs/img/home.png)
+
 ## The problem
 
 "Audited by ChainSecurity" gets read as "safe". But an audit is a snapshot. Teams fix findings in ways that block the attack the auditor described while leaving the weak code in place, mark findings "acknowledged" and ship them, and deploy code that has drifted from the audited commit. Users and integrators who deposit on the strength of an audit badge carry that risk, and so do the auditors whose names are on the report.
@@ -25,6 +27,8 @@ Each ruling carries the exact audit sentence, the deployed file and lines, and t
 
 ## How it works
 
+![A ruling: the audit's sentence beside the deployed lines](docs/img/ruling.png)
+
 1. **Fetch.** `pipeline/sourcify.py` pulls verified source for each address from Sourcify and keeps only the files the compilation target imports. (Bundles hold stale copies: the Uniswap v4 PoolManager bundle has 179 files and three copies of `PoolManager.sol`, and only 44 files are compiled.) `pipeline/documents.py` turns audit PDFs and pages into text.
 2. **Full-context pass.** `pipeline/run_case.py` sends every audit and every deployed file, with line numbers, to SubQ Savant (`subq-savant-1.4`, 4M-token context) in one streaming request, and asks for a ruling on every finding. Proving that weak code is gone needs the whole codebase in view, which retrieval can't give.
 3. **Holdover pass.** `pipeline/challenge.py` re-reads the same corpus and re-checks every finding pass 1 called FIXED. It lists each weak mechanism the auditor named and quotes what the deployed code does there now. Pass 1 tends to accept a fix once the described attack path is blocked. This pass catches fixes that leave the flagged check in place.
@@ -34,11 +38,22 @@ The web backend (`pipeline/server.py`) and the command line (`bin/holdover`) bot
 
 ## Use it yourself
 
+You need a SubQ API key first:
+
+1. Go to https://console.subq.ai and sign up or log in.
+2. Open the menu, then API Keys, and press Generate new API key. Give it a name and copy the key. You only see it once.
+
+Then run a check:
+
 1. Open https://holdover-blond.vercel.app/try. If it's the first visit in a while, give the backend a minute to wake.
 2. Paste the deployed contract addresses and chain id, then upload the audit PDFs or paste their https links.
-3. Paste your SubQ API key and press Run Holdover. Progress streams for 2 to 10 minutes. Open any ruling to see its exhibits, and download the JSON.
+3. Paste your SubQ API key and press Run Holdover. Progress streams while it runs, usually 3 to 20 minutes depending on audit size and effort. Low effort on a single audit, like Safe below, takes about 4 to 5 minutes. Open any ruling to see its exhibits, and download the JSON.
 
-No key? The home page gallery has saved runs for all five protocols below, both runs each.
+![The /try form](docs/img/try.png)
+
+No key? The gallery at https://holdover-blond.vercel.app/gallery has saved runs for all six protocols below, two runs each. Open a folder, then a run, to see every finding and its evidence.
+
+![The gallery, one folder per protocol](docs/img/gallery.png)
 
 ## Evidence
 
@@ -134,6 +149,7 @@ After the method was frozen, we ran the live site on a protocol it had never see
 - Coverage: all 11 of the report's findings came back, and all 11 passed the quote check. Each audit status matched the report's own table.
 - Verdicts: 7 STILL LIVE, 2 CHANGED, 1 FIXED and 1 NOT IN DEPLOYED CODE. W2, the one finding Safe fixed, came back FIXED with the real `require(handler != address(this), "GS400")` line, and the holdover pass kept it. L1 is about the proxy, which wasn't part of the input, so NOT IN DEPLOYED CODE is right.
 - Known miss: W4 (singleton at slot 0) was labelled CHANGED, but its own reason says the layout didn't change, which describes STILL LIVE. Its quotes are real, so the gate passed it. The gate checks that quoted text exists. It doesn't check that the verdict agrees with the reason.
+- Run 2 (`data/runs/safe-r2`, from the command line with the same inputs): Savant read 28,063 tokens and took 314 s for pass 1. 10 of 11 verdicts matched run 1, and 9 of 11 findings passed the quote check against 11 of 11 in run 1. W4 differed again: run 2 called it NOT IN DEPLOYED CODE, citing `SafeProxy.sol`, which wasn't part of the input. Both runs missed the right answer, STILL LIVE.
 
 ## Rerun it yourself
 
@@ -191,7 +207,7 @@ The tests in `pipeline/tests/test_web.py` cover key scrubbing, the fetch guards,
 - Rulings are model output. A verified quote proves the text exists in the audit and the deployed code, not that the ruling is right. Read the exhibits.
 - The labelled set is small: 15 hand-checked findings across 5 protocols, 11 of them held out. It can't show a general accuracy edge over retrieval, and it doesn't.
 - Runs vary: one ruling flipped between runs, coverage on Uniswap fell from 291 to 165 findings, and the K3 evidence quote changed.
-- Savant reasons for 2 to 20 minutes per run, and long streams sometimes drop and need a retry.
+- Savant reasons for about 3 to 20 minutes per run, and long streams sometimes drop and need a retry.
 - Only contracts verified on Sourcify are supported, and you supply the audits.
 
 ## What we chose not to build
@@ -208,13 +224,13 @@ SubQ Savant, Sourcify, poppler (`pdftotext`), Next.js, Radix UI, lucide-react, a
 
 ## Design
 
-The interface follows `docs/DESIGN_SYSTEM.md`: a case file where each ruling is an ink stamp with its word, icon and colour, and each finding opens into the audit sentence beside a code card of the deployed lines. The home page shows the scores and the gallery, `/gallery/<protocol>` shows every finding of both runs, and `/try` runs a live check.
+The interface follows `docs/DESIGN_SYSTEM.md`: a case file where each ruling is an ink stamp with its word, icon and colour, and each finding opens into the audit sentence beside a code card of the deployed lines. The home page shows the scores and the K3 case, `/gallery` holds one folder per protocol, `/gallery/<protocol>/run/<n>` shows every finding of one run, and `/try` runs a live check.
 
 ## Deploy
 
 Currently live: the web app on Vercel at https://holdover-blond.vercel.app and the backend on Render at https://holdover-api.onrender.com (`/health`). To deploy your own copy:
 
-Deploys are manual. The backend goes on Render because a run streams for 5 to 15 minutes, longer than Vercel functions allow.
+The web app redeploys on Vercel on every push to main. The backend has auto-deploy off, so redeploy it by hand from the Render dashboard. The backend goes on Render because a run can stream for 20 minutes, longer than Vercel functions allow.
 
 1. Render: New, Blueprint, pick this repo. `render.yaml` builds the `Dockerfile` (Python plus poppler) as a free web service with `/health` as the health check. Set `ALLOWED_ORIGINS` to the Vercel URL. A free instance sleeps when idle and takes about a minute to wake, so open `/health` before a demo.
 2. Vercel: import the repo as a Next.js project and set `NEXT_PUBLIC_HOLDOVER_API` to the Render URL, for example `https://holdover-api.onrender.com`. Redeploy after changing it.
