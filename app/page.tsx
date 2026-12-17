@@ -1,19 +1,11 @@
 import { ArrowRight } from "lucide-react";
 import { Exhibits } from "@/components/Exhibit";
 import ScoreBoard from "@/components/ScoreBoard";
+import Folders from "@/components/Folders";
+import { folderCases } from "@/lib/folders";
 import { Stamp, verdictMeta } from "@/components/Verdict";
 import { loadCases, loadRun, loadScores, tally } from "@/lib/data";
 
-function Counts({ counts }: { counts: Record<string, number> }) {
-  return (
-    <span className="counts">
-      {["STILL LIVE", "CHANGED", "FIXED", "NOT IN DEPLOYED CODE"].map((v) => {
-        const m = verdictMeta(v);
-        return <span key={v} className={`count ${m.cls}`}><m.Icon aria-hidden size={14} strokeWidth={2.4} /><b>{counts[v] ?? 0}</b> {m.short.toLowerCase()}</span>;
-      })}
-    </span>
-  );
-}
 
 export default function Home() {
   const cases = loadCases();
@@ -73,23 +65,8 @@ export default function Home() {
 
       <section className="wrap section" id="protocols">
         <h2>Five protocols, two runs each</h2>
-        <p className="muted measure">Saved runs you can read without a key. Open one for every finding and its evidence.</p>
-        <ul className="protos">
-          {Object.entries(cases).map(([id, c]: [string, any]) => {
-            const runs = [loadRun(id), loadRun(`${id}-r2`)];
-            return (
-              <li key={id}>
-                <a href={`/gallery/${id}`} className="proto">
-                  <span className="proto-name">{c.name}<ArrowRight aria-hidden size={20} /></span>
-                  <span className="muted small">{c.role}</span>
-                  {runs.map((r, n) => r && (
-                    <span key={n} className="proto-run"><span className="mono small">Run {n + 1}</span><Counts counts={tally(r.findings)} /></span>
-                  ))}
-                </a>
-              </li>
-            );
-          })}
-        </ul>
+        <p className="muted measure">Saved runs you can read without a key. Tap a folder to open it, then tap a run for every finding and its evidence.</p>
+        <Folders cases={folderCases()} />
       </section>
 
       <section className="wrap section">

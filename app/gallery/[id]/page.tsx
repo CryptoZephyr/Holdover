@@ -20,7 +20,7 @@ export default async function CasePage({ params }: { params: Promise<{ id: strin
   const runs = [loadRun(id), loadRun(`${id}-r2`)].filter(Boolean) as NonNullable<ReturnType<typeof loadRun>>[];
   return (
     <div className="wrap section first">
-      <nav className="crumbs meta" aria-label="Breadcrumb"><a href="/#protocols">Gallery</a> / {c.name}</nav>
+      <nav className="crumbs meta" aria-label="Breadcrumb"><a href="/gallery">Gallery</a> / {c.name}</nav>
       <div className="sec-head">
         <span className="meta">{c.role}</span>
         <h1 className="h1-case">{c.name}</h1>
@@ -32,7 +32,7 @@ export default async function CasePage({ params }: { params: Promise<{ id: strin
       <div className="case-nav meta">
         {Object.entries(cases).map(([k, v]: [string, any]) => <a key={k} href={`/gallery/${k}`} aria-current={k === id ? "page" : undefined}>{v.name}</a>)}
       </div>
-      {runs.length ? <RunTabs runs={runs} /> : <div className="empty">No saved run for this protocol yet.</div>}
+      {runs.length ? <RunTabs runs={runs} id={id} /> : <div className="empty">No saved run for this protocol yet.</div>}
     </div>
   );
 }

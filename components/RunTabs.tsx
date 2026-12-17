@@ -4,7 +4,7 @@ import { tally, type Run } from "@/lib/types";
 import FindingList from "./FindingList";
 import { Tally } from "./Verdict";
 
-export default function RunTabs({ runs }: { runs: Run[] }) {
+export default function RunTabs({ runs, id }: { runs: Run[]; id?: string }) {
   return (
     <>
       <div className="runs-compare">
@@ -13,6 +13,7 @@ export default function RunTabs({ runs }: { runs: Run[] }) {
             <div className="run-h"><span className="meta">Run {i + 1}</span>
               <span className="meta">{Math.round(r.meta.latency_s ?? 0)}s · {(r.meta.prompt_tokens ?? 0).toLocaleString()} tokens read · effort {r.meta.effort}</span></div>
             <Tally counts={tally(r.findings)} total={r.findings.length} verified={r.meta.verified} />
+            {id && <a className="small" href={`/gallery/${id}/run/${i + 1}`}>Open run {i + 1} on its own page</a>}
             {r.meta.pass2 && <p className="meta p2">Holdover pass re-checked {r.meta.pass2.rechecked} FIXED verdicts: {r.meta.pass2.confirmed ?? 0} overturned with verified quotes, {r.meta.pass2.blocked ?? 0} blocked by the gate.</p>}
           </div>
         ))}

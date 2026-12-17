@@ -289,3 +289,41 @@ legend { font: 500 24px var(--serif); padding: 0; margin-bottom: 12px; color: va
 @keyframes blink { 0%, 80%, 100% { opacity: .2; } 40% { opacity: 1; } }
 @keyframes slidein { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (max-width: 420px) { .ll { grid-template-columns: 58px 1fr; } .ll-s { grid-column: 2; grid-row: 1; } .ll-m { grid-column: 2; } .ll-t { grid-row: 1 / span 2; } }
+
+/* gallery folders */
+.folders { margin: 16px 0 0; border-top: 1px solid var(--line-2); }
+.folder { border-bottom: 1px solid var(--line-2); }
+.folder-h { margin: 0; font: inherit; }
+.folder-tab { all: unset; box-sizing: border-box; width: 100%; display: flex; gap: 14px; align-items: center; padding: 18px 4px; min-height: 56px; cursor: pointer; color: var(--ink); -webkit-tap-highlight-color: transparent; }
+.folder-tab:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; border-radius: 6px; }
+.folder-ic { color: var(--red); display: grid; }
+.folder-ic svg { grid-area: 1 / 1; transition: opacity .15s; }
+.folder-ic .ic-open, .folder[data-state="open"] .ic-closed { opacity: 0; }
+.folder[data-state="open"] .ic-open { opacity: 1; }
+.folder-text { display: grid; gap: 2px; min-width: 0; flex: 1; }
+.folder-name { font: 500 24px/1.15 var(--serif); }
+.folder-tab:hover .folder-name { color: var(--red); }
+.folder-count { white-space: nowrap; }
+.folder-tab .chev { flex: none; color: var(--ink-2); transition: transform .2s; }
+.folder[data-state="open"] .chev { transform: rotate(180deg); }
+.folder-body { overflow: hidden; }
+.folder-body[data-state="open"] { animation: folder-open .2s ease-out; }
+.folder-body[data-state="closed"] { animation: folder-close .15s ease-in; }
+@keyframes folder-open { from { height: 0; opacity: 0; } to { height: var(--radix-accordion-content-height); opacity: 1; } }
+@keyframes folder-close { from { height: var(--radix-accordion-content-height); } to { height: 0; } }
+@media (prefers-reduced-motion: reduce) { .folder-body, .folder-ic svg, .folder-tab .chev { animation: none !important; transition: none; } }
+.folder-runs { list-style: none; margin: 0 0 0 18px; padding: 0 0 8px 18px; border-left: 2px solid var(--line-2); display: grid; gap: 10px; }
+.folder-run { display: grid; gap: 8px; padding: 14px 16px; background: var(--paper); border: 1px solid var(--line-2); border-radius: 10px; text-decoration: none; color: var(--ink); }
+.folder-run:hover, .folder-run:focus-visible { border-color: var(--red); }
+.folder-run-h { display: flex; gap: 6px 12px; align-items: baseline; flex-wrap: wrap; }
+.folder-run-h .mono { font-weight: 600; }
+.folder-run-h svg { margin-left: auto; color: var(--red); align-self: center; }
+.folder-compare { display: inline-block; margin: 4px 0 18px 36px; padding: 8px 0; }
+.back { display: inline-flex; align-items: center; gap: 6px; margin: 4px 0 12px; padding: 8px 0; }
+@media (max-width: 640px) {
+  .folder-tab { gap: 12px; }
+  .folder-count { display: none; }
+  .folder-name { font-size: 21px; }
+  .folder-runs { margin-left: 8px; padding-left: 12px; }
+  .folder-compare { margin-left: 22px; }
+}

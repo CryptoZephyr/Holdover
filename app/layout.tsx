@@ -22,7 +22,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <a href="/" className="wordmark" aria-label="Holdover home">Holdover</a>
             <nav aria-label="Main">
               <a href="/#scores">Scores</a>
-              <a href="/#protocols">Gallery</a>
+              <a href="/gallery">Gallery</a>
               <a href="/try" className="nav-cta">Check a protocol</a>
             </nav>
           </div>
@@ -37,7 +37,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <div>
               <div className="meta">Read</div>
               <a href="/#scores">Scores against hand-checked labels</a>
-              <a href="/#protocols">Gallery of saved runs</a>
+              <a href="/gallery">Gallery of saved runs</a>
               <a href="/try">Check your own protocol</a>
             </div>
             <div>
