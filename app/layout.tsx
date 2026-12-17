@@ -29,25 +29,19 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </header>
         <main id="main">{children}</main>
         <footer className="foot">
-          <div className="wrap foot-grid">
-            <div>
-              <div className="wordmark sm">Holdover</div>
-              <p>Every audit finding, checked against the code that is deployed today. Built for the Subquadratic Contextmaxxing Competition. #BuiltWithSavant</p>
-            </div>
-            <div>
-              <div className="meta">Read</div>
-              <a href="/#scores">Scores against hand-checked labels</a>
-              <a href="/gallery">Gallery of saved runs</a>
-              <a href="/try">Check your own protocol</a>
-            </div>
-            <div>
-              <div className="meta">Sources</div>
-              <a href="https://sourcify.dev">Deployed code from Sourcify</a>
-              <a href="https://subq.ai">Reasoning by SubQ Savant</a>
-              <span>MIT licence · CryptoZephyr 2026</span>
-            </div>
+          <div className="wrap foot-row">
+            <p className="foot-line">Every audit finding, checked against the code deployed today. #BuiltWithSavant</p>
+            <nav className="foot-links" aria-label="Footer">
+              <a href="/#scores">Scores</a>
+              <a href="/gallery">Gallery</a>
+              <a href="/try">Check a protocol</a>
+              <a href="https://github.com/CryptoZephyr/Holdover">Code</a>
+              <a href="https://subq.ai">SubQ Savant</a>
+              <a href="https://sourcify.dev">Sourcify</a>
+            </nav>
           </div>
-          <div className="wrap foot-note meta">Verdicts are model output with every quote checked by code. A verified quote proves the text exists, not that the verdict is right. Not financial or security advice.</div>
+          <div className="wrap foot-note">Verdicts are model output with every quote checked by code. A verified quote proves the text exists, not that the verdict is right. Not financial or security advice. MIT licence · CryptoZephyr 2026</div>
+          <div className="foot-mark" aria-hidden="true">Holdover</div>
         </footer>
       </body>
     </html>
