@@ -6,6 +6,12 @@ import Counts from "./Counts";
 export type FolderRun = { n: number; seconds: number; tokens: number; total: number; counts: Record<string, number> };
 export type FolderCase = { id: string; name: string; role: string; runs: FolderRun[] };
 
+function summary(c: FolderCase) {
+  const r = c.runs[0];
+  const k = r.counts;
+  return [`${r.total} findings`, `${k["STILL LIVE"] ?? 0} still live`, `${k.CHANGED ?? 0} changed`, `${k.FIXED ?? 0} fixed`, `${c.runs.length} ${c.runs.length === 1 ? "run" : "runs"}`].join(" · ");
+}
+
 export default function Folders({ cases }: { cases: FolderCase[] }) {
   return (
     <Accordion.Root type="multiple" className="folders">
@@ -18,8 +24,8 @@ export default function Folders({ cases }: { cases: FolderCase[] }) {
                 <span className="folder-text">
                   <span className="folder-name">{c.name}</span>
                   <span className="muted small">{c.role}</span>
+                  {c.runs[0] && <span className="folder-sum mono">{summary(c)}</span>}
                 </span>
-                <span className="meta folder-count">{c.runs.length} {c.runs.length === 1 ? "run" : "runs"}</span>
                 <ChevronDown aria-hidden size={20} className="chev" />
               </Accordion.Trigger>
             </h3>
