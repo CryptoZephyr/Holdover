@@ -128,7 +128,7 @@ def analyze(corpus, key=None, effort="low", emit=lambda *a, **k: None, log_dir=N
                 documents=[{"id": d["id"], "title": d["title"], "url": d["url"]} for d in corpus["documents"]])
     res = {"meta": meta, "findings": findings}
     n_fixed = sum(f["verdict"] == "FIXED" for f in findings)
-    emit("holdover", f"Holdover pass: re-checking {n_fixed} FIXED verdicts against each weak mechanism the auditor named" if n_fixed else "Holdover pass: no FIXED verdicts to re-check, skipped")
+    emit("holdover", f"Holdover pass: re-checking {n_fixed} FIXED verdict{"" if n_fixed == 1 else "s"} against each weak mechanism the auditor named" if n_fixed else "Holdover pass: no FIXED verdicts to re-check, skipped")
     tick2 = lambda t, n: emit("holdover", f"Holdover pass is reasoning ({n:,} stream events so far)", elapsed=round(t), events=n)
     challenge.holdover_pass(res, corpus, effort="low", log_dir=log_dir, key=key, progress=tick2)
     p2 = res["meta"]["pass2"]

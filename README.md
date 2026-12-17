@@ -126,6 +126,15 @@ Run 2 differs from run 1 only in Morpho 3.5.6, which pass 1 and Holdover got rig
 - Ground truth: two Spearbit findings that Uniswap acknowledged and kept (no event on `updateDynamicLPFee`, no event on `collectProtocolFees`) must come back STILL LIVE.
 
 
+### Live test on a new protocol: Safe 1.4.1
+
+After the method was frozen, we ran the live site on a protocol it had never seen, with no labels written ahead of time. Inputs: the Safe 1.4.1 singleton `0x41675C099F32341bf84BFc5382aF534df5C7461a` on Ethereum and Ackee Blockchain's Safe 1.4.0 audit PDF, at low effort.
+
+- Run time: 4m 26s in total. Savant read 28,133 tokens and spent 172 s reasoning before it wrote, and the holdover pass took 68 s.
+- Coverage: all 11 of the report's findings came back, and all 11 passed the quote check. Each audit status matched the report's own table.
+- Verdicts: 7 STILL LIVE, 2 CHANGED, 1 FIXED and 1 NOT IN DEPLOYED CODE. W2, the one finding Safe fixed, came back FIXED with the real `require(handler != address(this), "GS400")` line, and the holdover pass kept it. L1 is about the proxy, which wasn't part of the input, so NOT IN DEPLOYED CODE is right.
+- Known miss: W4 (singleton at slot 0) was labelled CHANGED, but its own reason says the layout didn't change, which describes STILL LIVE. Its quotes are real, so the gate passed it. The gate checks that quoted text exists. It doesn't check that the verdict agrees with the reason.
+
 ## Rerun it yourself
 
 The method was frozen at commit `4e0f72e` (prompts, holdover pass, quote gate). Held-out labels went in before their runs: `eee7561` for Morpho Blue and Permit2, `ea1fbd1` for Liquity V2. Check the order with `git log --oneline`. Run 2 was added in `af1c4fd`. Later commits moved the holdover pass into a function (`challenge.holdover_pass`) and let `savant.run` take the key as an argument so the web backend and CLI share it. The prompt text, verdict rules and gate didn't change.
