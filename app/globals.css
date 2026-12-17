@@ -237,6 +237,7 @@ legend { font: 500 24px var(--serif); padding: 0; margin-bottom: 12px; color: va
 .foot a { color: #D9CFBF; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
 .foot a:hover, .foot a:focus-visible { color: var(--bg); text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 4px; }
 .foot-note { border-top: 1px solid #3A322A; margin-top: 18px; padding-top: 14px; font-size: 13px; color: #A99E8E; }
+.foot-note a { display: inline; min-height: 0; text-decoration: underline; text-underline-offset: 3px; color: inherit; }
 .foot-mark { font: italic 600 clamp(80px, 23vw, 340px)/0.8 var(--serif); letter-spacing: -.04em; color: var(--bg); text-align: center; white-space: nowrap; margin: 0.32em 0 -0.16em; user-select: none; }
 .foot-mark::first-letter { color: var(--red); }
 
